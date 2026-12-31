@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>مستورد M3U والدمج التلقائي للسيرفرات</title>
+  <style>
+    :root {
+      --bg1: #0E7C8F; --bg2: #199FB1; --bg3: #0B5876;
+      --card: rgba(7, 45, 59, 0.88); --cyan: #22D3EE;
+      --pink: #EC4899; --border: rgba(255,255,255,0.16);
+      --muted: rgba(255,255,255,0.75);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(160deg, var(--bg1), var(--bg2), var(--bg3));
+      color: #fff; padding: 18px 12px 48px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    h1 { text-align: center; font-size: 22px; margin-bottom: 6px; }
+    .sub { text-align: center; font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 16px; margin-bottom: 14px;
+    }
+    label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; color: #E6F9FC; }
+    input[type="text"], input[type="password"], input[type="file"] {
+      width: 100%; padding: 11px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.1);
+      color: #fff; font-size: 14px; direction: ltr; text-align: left;
+    }
+    .btn {
+      border: none; border-radius: 12px; padding: 12px 16px;
+      font-size: 14px; font-weight: 700; cursor: pointer; width: 100%;
+    }
+    .btn-cyan { background: var(--cyan); color: #042F3A; }
+    .btn-pink { background: var(--pink); color: #fff; }
+    .btn-sec { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid var(--border); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+    .stats { font-size: 14px; line-height: 1.7; color: #BBF7D0; }
+    .group-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 8px 10px; border-radius: 10px; background: rgba(255,255,255,0.06);
+      margin-top: 6px; font-size: 13px;
+    }
+    #log {
+      margin-top: 12px; font-size: 13px; line-height: 1.6;
+      white-space: pre-wrap; direction: rtl; color: #E6F9FC;
+    }
+    a.back { display: inline-block; color: var(--cyan); font-size: 13px; margin-bottom: 12px; text-decoration: none; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="admin.html">→ العودة إلى لوحة الإدارة</a>
+  <h1>مستورد M3U والدمج التلقائي للسيرفرات</h1>
+  <p class="sub">ارفع ملف .m3u أو .m3u8 ليتم تقسيمه حسب الدول/الشبكات ودمج القنوات المكررة كسيرفرات (1، 2، 3...)</p>
+
+  <div class="card">
+    <label for="token">GitHub Token (يُحفظ محلياً في متصفحك فقط)</label>
+    <input id="token" type="password" placeholder="الصق التوكن هنا">
+  </div>
+
+  <div class="card">
+    <label for="m3uFile">الخيار 1: اختر ملف .m3u أو .m3u8 من جهازك</label>
+    <input id="m3uFile" type="file" accept=".m3u,.m3u8,.txt">
+
+    <label for="m3uUrl" style="margin-top:12px">الخيار 2: أو أدخل رابط M3U مباشر</label>
+    <input id="m3uUrl" type="text" placeholder="https://example.com/playlist.m3u">
+
+    <div class="row">
+      <button class="btn btn-sec" onclick="processInput()">تحليل ودمج السيرفرات</button>
+      <button class="btn btn-cyan" id="uploadBtn" disabled onclick="uploadCatalog()">رفع catalog/ إلى GitHub</button>
+    </div>
+  </div>
+
+  <div class="card" id="previewCard" style="display:none">
+    <div class="stats" id="statsBox"></div>
+    <div id="groupsBox"></div>
+    <div id="log"></div>
+  </div>
+</div>
+
+<script>
+const repoBase = "https://api.github.com/repos/senjaw7/dramalive-assets/contents/";
+const tokenKey = "edustream_gh_token";
+const tokenEl = document.getElementById("token");
+const saved = localStorage.getItem(tokenKey);
+if (saved) tokenEl.value = saved;
+tokenEl.addEventListener("input", () => localStorage.setItem(tokenKey, tokenEl.value.trim()));
+
+const headers = () => ({
+  Authorization: "Bearer " + tokenEl.value.trim(),
+  Accept: "application/vnd.github+json"
+});
+
+const encodeJson = obj => btoa(unescape(encodeURIComponent(JSON.stringify(obj, null, 2))));
+const palette = ["#1565C0", "#6A1B9A", "#00838F", "#AD1457", "#2E7D32", "#EF6C00"];
+
+let preparedIndex = null;
+let preparedGroups = {}; // slug -> array of merged channels
+
+function slugify(str) {
+  return (str || "general")
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9\u0600-\u06ff]+/g, "_")
+    .replace(/^_+|_+$/g, "") || "general";
+}
+
+function detectQuality(rawTitle) {
+  const t = rawTitle.toLowerCase();
+  if (t.includes("2160") || t.includes("4k")) return "4K";
+  if (t.includes("1080") || t.includes("fhd")) return "FHD";
+  if (t.includes("720") || t.includes(" hd")) return "HD";
+  if (t.includes("576") || t.includes("540") || t.includes("480") || t.includes("360") || t.includes(" sd")) return "SD";
+  return "HLS";
+}
+
+function normalizeChannelName(rawTitle) {
+  return rawTitle
+    .replace(/\([^)]*\)/g, " ")     // remove (1080p), (720p), (576p)
+    .replace(/\[[^\]]*\]/g, " ")    // remove [Geo-blocked], [Not 24/7]
+    .replace(/\b(fhd|uhd|hd|sd|4k|1080p|720p|576p|540p|480p|360p)\b/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function parseAndMergeM3u(text) {
+  const lines = text.split(/\r?\n/);
+  const groups = {}; // slug -> { title, channelsMap: Map<normKey, channel> }
+
+  let rawTitle = "", logo = "", group = "General", referrer = null, agent = null;
+  let totalStreams = 0;
+
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (line.startsWith("#EXTINF")) {
+      rawTitle = line.substring(line.lastIndexOf(",") + 1).trim();
+      const l = line.match(/tvg-logo="([^"]*)"/);
+      const g = line.match(/group-title="([^"]*)"/);
+      logo = l ? l[1] : "";
+      group = (g && g[1].trim()) ? g[1].trim() : "General";
+    } else if (line.startsWith("#EXTVLCOPT:http-referrer=")) {
+      referrer = line.substring(line.indexOf("=") + 1).trim();
+    } else if (line.startsWith("#EXTVLCOPT:http-user-agent=")) {
+      agent = line.substring(line.indexOf("=") + 1).trim();
+    } else if (/^https?:\/\//i.test(line) && rawTitle) {
+      totalStreams++;
+      const groupTitle = group.split(";")[0].trim() || "General";
+      const slug = slugify(groupTitle);
+      if (!groups[slug]) {
+        groups[slug] = { id: slug, title: groupTitle, map: new Map() };
+      }
+
+      const cleanTitle = normalizeChannelName(rawTitle) || rawTitle;
+      const key = cleanTitle.toLowerCase();
+      const quality = detectQuality(rawTitle);
+
+      if (!groups[slug].map.has(key)) {
+        const idx = groups[slug].map.size;
+        groups[slug].map.set(key, {
+          id: `${slug}_${idx}`,
+          categoryId: slug,
+          title: cleanTitle,
+          group: groupTitle,
+          logoUrl: logo,
+          accentColor: palette[idx % palette.length],
+          sources: []
+        });
+      }
+
+      const ch = groups[slug].map.get(key);
+      if (!ch.logoUrl && logo) ch.logoUrl = logo;
+      const alreadyExists = ch.sources.some(s => s.streamUrl === line);
+      if (!alreadyExists && ch.sources.length < 10) {
+        ch.sources.push({
+          index: ch.sources.length + 1,
+          label: quality,
+          streamUrl: line,
+          httpReferrer: referrer,
+          userAgent: agent
+        });
+      }
+
+      rawTitle = ""; logo = ""; group = "General"; referrer = null; agent = null;
+    }
+  }
+
+  preparedGroups = {};
+  const categories = [];
+  let totalMergedChannels = 0;
+
+  Object.values(groups).forEach((g, idx) => {
+    const list = Array.from(g.map.values());
+    preparedGroups[g.id] = list;
+    totalMergedChannels += list.length;
+    categories.push({
+      id: g.id,
+      title: g.title,
+      color: palette[idx % palette.length],
+      channelCount: list.length,
+      order: idx + 1
+    });
+  });
+
+  preparedIndex = {
+    version: Date.now(),
+    totalCategories: categories.length,
+    totalChannels: totalMergedChannels,
+    categories
+  };
+
+  return { totalStreams, totalMergedChannels, categories };
+}
+
+async function processInput() {
+  const file = document.getElementById("m3uFile").files[0];
+  const url = document.getElementById("m3uUrl").value.trim();
+  const card = document.getElementById("previewCard");
+  const stats = document.getElementById("statsBox");
+  const gbox = document.getElementById("groupsBox");
+  const log = document.getElementById("log");
+
+  card.style.display = "block";
+  log.textContent = "جاري التحليل...";
+
+  try {
+    let text = "";
+    if (file) {
+      text = await file.text();
+    } else if (url) {
+      const r = await fetch(url);
+      text = await r.text();
+    } else {
+      log.textContent = "اختر ملف M3U أو أدخل رابط أولاً.";
+      return;
+    }
+
+    const res = parseAndMergeM3u(text);
+    stats.innerHTML = `✅ تم تحليل <b>${res.totalStreams}</b> رابط → دمجت إلى <b>${res.totalMergedChannels}</b> قناة موحدة داخل <b>${res.categories.length}</b> باقة/دولة.`;
+    gbox.innerHTML = res.categories.slice(0, 30).map(c => `
+      <div class="group-row">
+        <span>${c.title}</span>
+        <span>${c.channelCount} قناة</span>
+      </div>
+    `).join("") + (res.categories.length > 30 ? `<div class="group-row"><span>... وباقي ${res.categories.length - 30} باقة</span><span>جاهزة</span></div>` : "");
+    log.textContent = "جاهز للرفع إلى GitHub Pages (catalog/index.json + catalog/*.json).";
+    document.getElementById("uploadBtn").disabled = false;
+  } catch (e) {
+    log.textContent = "خطأ أثناء التحليل: " + e.message;
+  }
+}
+
+async function putGitHubFile(path, obj, msg) {
+  let sha = "";
+  const check = await fetch(repoBase + path, { headers: headers() });
+  if (check.ok) {
+    const existing = await check.json();
+    sha = existing.sha;
+  }
+  const body = { message: msg, content: encodeJson(obj) };
+  if (sha) body.sha = sha;
+  const res = await fetch(repoBase + path, {
+    method: "PUT",
+    headers: headers(),
+    body: JSON.stringify(body)
+  });
+  if (!res.ok) {
+    const err = await res.json();
+    throw new Error(`${path}: ${err.message || res.status}`);
+  }
+}
+
+async function uploadCatalog() {
+  const log = document.getElementById("log");
+  if (!tokenEl.value.trim()) { log.textContent = "أدخل GitHub Token أولاً."; return; }
+  if (!preparedIndex) { log.textContent = "اضغط تحليل أولاً."; return; }
+
+  document.getElementById("uploadBtn").disabled = true;
+  try {
+    log.textContent = "جاري رفع catalog/index.json ...";
+    await putGitHubFile("catalog/index.json", preparedIndex, "Update catalog index");
+
+    const slugs = Object.keys(preparedGroups);
+    for (let i = 0; i < slugs.length; i++) {
+      const slug = slugs[i];
+      log.textContent = `جاري رفع (${i + 1}/${slugs.length}): catalog/${slug}.json ...`;
+      await putGitHubFile(`catalog/${slug}.json`, preparedGroups[slug], `Update catalog ${slug}`);
+    }
+    log.textContent = "✅ تم رفع الكتالوج كامل إلى GitHub Pages بنجاح!";
+  } catch (e) {
+    log.textContent = "❌ فشل الرفع: " + e.message;
+  } finally {
+    document.getElementById("uploadBtn").disabled = false;
+  }
+}
+</script>
+</body>
+</html>
