@@ -1,5 +1,30 @@
 {
   "background_url": "https://raw.githubusercontent.com/senjaw7/dramalive-assets/main/background.webp",
   "background_tv_url": "https://raw.githubusercontent.com/senjaw7/dramalive-assets/main/background-tv.webp",
-  "announcement": "Bonne Année 2027"
+  "announcement": "Bonne Année 2027",
+  "banner_enabled": true,
+  "tiles": [
+    { "id": "fav", "title": "المفضلة", "type": "special", "color": "#E53935", "enabled": true, "order": 1 },
+    { "id": "popular", "title": "الأكثر مشاهدة", "type": "special", "color": "#546E7A", "enabled": true, "order": 2 },
+    { "id": "ma", "title": "المغرب", "type": "country", "color": "#C1272D", "enabled": true, "order": 3 },
+    { "id": "religious", "title": "إسلامية", "type": "category", "color": "#165D31", "enabled": true, "order": 4 },
+    { "id": "education", "title": "تعليم", "type": "category", "color": "#1E88E5", "enabled": true, "order": 5 },
+    { "id": "news", "title": "أخبار", "type": "category", "color": "#D32F2F", "enabled": true, "order": 6 },
+    { "id": "documentary", "title": "وثائقي", "type": "category", "color": "#6D4C41", "enabled": true, "order": 7 },
+    { "id": "science", "title": "علوم", "type": "category", "color": "#8E24AA", "enabled": false, "order": 8 },
+    { "id": "kids", "title": "أطفال", "type": "category", "color": "#FF9800", "enabled": false, "order": 9 },
+    { "id": "dz", "title": "الجزائر", "type": "country", "color": "#006233", "enabled": false, "order": 10 },
+    { "id": "tn", "title": "تونس", "type": "country", "color": "#E70013", "enabled": false, "order": 11 },
+    { "id": "eg", "title": "مصر", "type": "country", "color": "#CE1126", "enabled": false, "order": 12 },
+    { "id": "sa", "title": "السعودية", "type": "country", "color": "#165D31", "enabled": false, "order": 13 },
+    { "id": "ae", "title": "الإمارات", "type": "country", "color": "#00732F", "enabled": false, "order": 14 },
+    { "id": "qa", "title": "قطر", "type": "country", "color": "#8A1538", "enabled": false, "order": 15 },
+    { "id": "fr", "title": "فرنسا", "type": "country", "color": "#0055A4", "enabled": false, "order": 16 },
+    { "id": "es", "title": "إسبانيا", "type": "country", "color": "#AA151B", "enabled": false, "order": 17 },
+    { "id": "gb", "title": "بريطانيا", "type": "country", "color": "#012169", "enabled": false, "order": 18 },
+    { "id": "us", "title": "أمريكا", "type": "country", "color": "#3C3B6E", "enabled": false, "order": 19 },
+    { "id": "de", "title": "ألمانيا", "type": "country", "color": "#DD0000", "enabled": false, "order": 20 },
+    { "id": "it", "title": "إيطاليا", "type": "country", "color": "#008C45", "enabled": false, "order": 21 },
+    { "id": "tr", "title": "تركيا", "type": "country", "color": "#E30A17", "enabled": false, "order": 22 }
+  ]
 }
