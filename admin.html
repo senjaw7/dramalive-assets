@@ -1,48 +1,365 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>إدارة DramaLive</title>
-<body style="font-family:sans-serif;max-width:600px;margin:20px auto;padding:16px">
-<h2>إدارة DramaLive</h2>
-<label>GitHub Token</label>
-<input id="token" type="password" style="width:100%;padding:12px" placeholder="الصق التوكن هنا، ما تشاركوش مع حتى واحد">
-<br><br>
-<button onclick="loadConfig()">قراءة الإعدادات</button>
-<br><br>
-<label>رابط خلفية الهاتف</label>
-<input id="bg" style="width:100%;padding:12px">
-<br><br>
-<label>رابط خلفية TV</label>
-<input id="bgtv" style="width:100%;padding:12px">
-<br><br>
-<label>الإعلان</label>
-<input id="ann" style="width:100%;padding:12px">
-<br><br>
-<button onclick="saveConfig()" style="padding:14px 24px">حفظ في GitHub</button>
-<p id="msg"></p>
-<script>
-const api="https://api.github.com/repos/senjaw7/dramalive-assets/contents/config.json";
-let sha="";
-const headers=()=>({Authorization:"Bearer "+token.value,Accept:"application/vnd.github+json"});
-async function loadConfig(){
-  const r=await fetch(api,{headers:headers()});
-  const d=await r.json(); sha=d.sha;
-  const c=JSON.parse(decodeURIComponent(escape(atob(d.content))));
-  bg.value=c.background_url||""; bgtv.value=c.background_tv_url||""; ann.value=c.announcement||"";
-  msg.textContent=r.ok?"تمت القراءة ✅":"خطأ: "+d.message;
-}
-async function saveConfig(){
-  if(!sha) await loadConfig();
-  const content=btoa(unescape(encodeURIComponent(JSON.stringify({
-    background_url:bg.value,background_tv_url:bgtv.value,announcement:ann.value
-  },null,2))));
-  const r=await fetch(api,{method:"PUT",headers:headers(),
-    body:JSON.stringify({message:"Update config",content,sha})});
-  const d=await r.json();
-  msg.textContent=r.ok?"تحفظات ✅":"خطأ: "+d.message;
-  if(r.ok) sha=d.content.sha;
-}
-</script>
-</body>
-</html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>لوحة إدارة التطبيق</title>
+  <style>
+    :root {
+      --teal-top: #0E7C8F;
+      --teal-mid: #199FB1;
+      --teal-bottom: #0B5876;
+      --card-bg: rgba(7, 45, 59, 0.82);
+      --cyan: #22D3EE;
+      --cyan-dark: #0891B2;
+      --pink: #EC4899;
+      --text: #FFFFFF;
+      --muted: rgba(255, 255, 255, 0.72);
+      --border: rgba(255, 255, 255, 0.16);
+      --input-bg: rgba(255, 255, 255, 0.10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(160deg, var(--teal-top), var(--teal-mid), var(--teal-bottom));
+      color: var(--text);
+      padding: 20px 14px 40px;
+    }
+
+    .container {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .header p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #E6F9FC;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input:not([type]) {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--input-bg);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+      direction: ltr;
+      text-align: left;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input.rtl-input {
+      direction: rtl;
+      text-align: right;
+    }
+
+    input::placeholder {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    input:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.22);
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .remember input {
+      accent-color: var(--cyan);
+      width: 16px;
+      height: 16px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.1s, opacity 0.2s, background 0.2s;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .btn-primary {
+      width: 100%;
+      background: linear-gradient(135deg, var(--cyan), var(--cyan-dark));
+      color: #042F3A;
+      font-size: 15px;
+      padding: 14px;
+      box-shadow: 0 6px 18px rgba(34, 211, 238, 0.28);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-link {
+      background: transparent;
+      color: var(--cyan);
+      border: 1px dashed rgba(34, 211, 238, 0.45);
+      padding: 8px 12px;
+      font-size: 12px;
+      border-radius: 10px;
+      margin-top: 8px;
+    }
+
+    .field-group { margin-bottom: 16px; }
+    .field-group:last-child { margin-bottom: 0; }
+
+    .preview-box {
+      margin-top: 8px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.25);
+      display: none;
+    }
+
+    .preview-box img {
+      display: block;
+      width: 100%;
+      max-height: 180px;
+      object-fit: cover;
+    }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      margin-bottom: 12px;
+    }
+
+    .toggle-row span {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 26px;
+    }
+
+    .switch input { opacity: 0; width: 0; height: 0; }
+
+    .slider {
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      transition: 0.25s;
+      cursor: pointer;
+    }
+
+    .slider::before {
+      content: "";
+      position: absolute;
+      height: 20px;
+      width: 20px;
+      left: 3px;
+      bottom: 3px;
+      background: #fff;
+      border-radius: 50%;
+      transition: 0.25s;
+    }
+
+    .switch input:checked + .slider { background: var(--cyan); }
+    .switch input:checked + .slider::before { transform: translateX(22px); }
+
+    #msg {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 12px;
+      border-radius: 12px;
+      display: none;
+    }
+
+    #msg.ok {
+      display: block;
+      background: rgba(34, 197, 94, 0.2);
+      border: 1px solid rgba(34, 197, 94, 0.5);
+      color: #BBF7D0;
+    }
+
+    #msg.err {
+      display: block;
+      background: rgba(239, 68, 68, 0.22);
+      border: 1px solid rgba(239, 68, 68, 0.55);
+      color: #FECACA;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>لوحة إدارة الإعدادات</h1>
+      <p>التحكم في الخلفيات والإعلان مباشرة عبر GitHub Pages</p>
+    </div>
+
+    <div class="card">
+      <div class="section-title">1. الاتصال بـ GitHub</div>
+      <label for="token">GitHub Token</label>
+      <input id="token" type="password" placeholder="الصق التوكن هنا (لا تشاركه مع أحد)">
+      <div class="row">
+        <label class="remember">
+          <input id="rememberToken" type="checkbox">
+          حفظ التوكن في هذا المتصفح فقط
+        </label>
+        <button class="btn btn-secondary" id="loadBtn" onclick="loadConfig()">قراءة الإعدادات</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">2. الخلفيات (الهاتف والتلفاز)</div>
+
+      <div class="field-group">
+        <label for="bg">رابط خلفية الهاتف</label>
+        <input id="bg" type="text" placeholder="https://senjaw7.github.io/dramalive-assets/background.webp" oninput="updatePreview('bg','prevBg')">
+        <div class="preview-box" id="prevBgWrap"><img id="prevBg" alt="معاينة خلفية الهاتف"></div>
+      </div>
+
+      <div class="field-group">
+        <label for="bgtv">رابط خلفية TV</label>
+        <input id="bgtv" type="text" placeholder="https://senjaw7.github.io/dramalive-assets/background-tv.webp" oninput="updatePreview('bgtv','prevTv')">
+        <div class="preview-box" id="prevTvWrap"><img id="prevTv" alt="معاينة خلفية TV"></div>
+      </div>
+
+      <button class="btn btn-link" type="button" onclick="usePagesUrls()">تحويل الروابط إلى GitHub Pages (أسرع)</button>
+    </div>
+
+    <div class="card">
+      <div class="section-title">3. شريط الإعلان</div>
+      <div class="toggle-row">
+        <span>إظهار الإعلان داخل التطبيق</span>
+        <label class="switch">
+          <input id="bannerEnabled" type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <label for="ann">نص الإعلان</label>
+      <input id="ann" class="rtl-input" type="text" placeholder="مثال: Bonne Année 2027">
+    </div>
+
+    <button class="btn btn-primary" id="saveBtn" onclick="saveConfig()">حفظ التعديلات في GitHub</button>
+    <div id="msg"></div>
+  </div>
+
+  <script>
+    const api = "https://api.github.com/repos/senjaw7/dramalive-assets/contents/config.json";
+    const pagesBase = "https://senjaw7.github.io/dramalive-assets/";
+    const tokenKey = "edustream_gh_token";
+    let sha = "";
+
+    const tokenEl = document.getElementById("token");
+    const rememberEl = document.getElementById("rememberToken");
+    const bgEl = document.getElementById("bg");
+    const bgtvEl = document.getElementById("bgtv");
+    const annEl = document.getElementById("ann");
+    const bannerEnabledEl = document.getElementById("bannerEnabled");
+    const msgEl = document.getElementById("msg");
+
+    // Restore saved token from local browser storage only
+    const saved = localStorage.getItem(tokenKey);
+    if (saved) {
+      tokenEl.value = saved;
+      rememberEl.checked = true;
+    }
+
+    rememberEl.addEventListener("change", () => {
+      if (!rememberEl.checked) localStorage.removeItem(tokenKey);
+      else if (tokenEl.value.trim()) localStorage.setItem(tokenKey, tokenEl.value.trim());
+    });
+
+    tokenEl.addEventListener("input", () => {
+      if (rememberEl.checked) localStorage.setItem(tokenKey, tokenEl.value.trim());
+    });
+
+    const headers = () => ({
+      Authorization: "Bearer " + tokenEl.value.trim(),
+      Accept: "application/vnd.github+json"
+    });
+
+    function showMsg(text, ok = true) {
+      msgEl.textContent = text;
+      msgEl.className = ok ? "ok" : "err";
+    }
+
+    function updatePreview(inputId, imgId) {
+      const url = document.getElementById(inputId).value.trim();
+      const img = document.getElementById(imgId);
+      const wrap = document.getElementById(imgId + "Wrap");
+      if (url && /^https?:\/\//i.test(url)) {
+        img.src = url;
+        wrap.style.display =
