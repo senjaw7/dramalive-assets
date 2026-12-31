@@ -13,7 +13,10 @@
           "url": "https://316hls.wns.live/hls/stream.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -28,7 +31,10 @@
           "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -43,7 +49,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -58,7 +67,10 @@
           "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -73,7 +85,10 @@
           "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -88,7 +103,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -103,7 +121,10 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -118,7 +139,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -133,7 +157,9 @@
           "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": "https://rotana.net/"
+          "referrer": "https://rotana.net/",
+          "lastChecked": "2026-12-31",
+          "status": "blocked"
         }
       ]
     },
@@ -148,7 +174,10 @@
           "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -163,7 +192,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -178,7 +210,10 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -193,7 +228,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -208,7 +246,10 @@
           "url": "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -223,7 +264,10 @@
           "url": "https://stream.addresses-sat.com/Alwesam/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -238,7 +282,10 @@
           "url": "https://live-discovery.asharq.com/asharq.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -253,7 +300,10 @@
           "url": "https://live-documentary.asharq.com/asharq.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -268,7 +318,10 @@
           "url": "https://live-news.asharq.com/asharq.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -283,7 +336,10 @@
           "url": "https://live-radio.asharq.com/asharq.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -298,7 +354,10 @@
           "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -313,7 +372,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -328,7 +390,10 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -343,7 +408,10 @@
           "url": "https://stream.cisk.tech/drpal/index.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -358,7 +426,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -373,7 +444,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -388,7 +462,10 @@
           "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -403,7 +480,10 @@
           "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -418,7 +498,10 @@
           "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -433,7 +516,10 @@
           "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -448,7 +534,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -463,7 +552,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -478,7 +570,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -493,7 +588,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -508,7 +606,10 @@
           "url": "http://185.9.2.18/chid_327/index.m3u8",
           "quality": "576p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -523,7 +624,10 @@
           "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -538,7 +642,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -553,7 +660,10 @@
           "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
           "quality": "576p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -568,7 +678,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -583,7 +696,9 @@
           "url": "https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "blocked"
         }
       ]
     },
@@ -598,7 +713,10 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -613,7 +731,10 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -628,7 +749,10 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -643,7 +767,10 @@
           "url": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -658,7 +785,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -673,7 +803,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -688,7 +821,10 @@
           "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -703,7 +839,10 @@
           "url": "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -718,7 +857,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -733,7 +875,10 @@
           "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -748,7 +893,10 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
           "quality": "540p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -763,7 +911,10 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
           "quality": "540p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -778,7 +929,10 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
           "quality": "540p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -793,7 +947,9 @@
           "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": "https://rotana.net/"
+          "referrer": "https://rotana.net/",
+          "lastChecked": "2026-12-31",
+          "status": "blocked"
         }
       ]
     },
@@ -808,7 +964,9 @@
           "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": "https://rotana.net/"
+          "referrer": "https://rotana.net/",
+          "lastChecked": "2026-12-31",
+          "status": "blocked"
         }
       ]
     },
@@ -823,7 +981,10 @@
           "url": "rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -838,7 +999,9 @@
           "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": "https://rotana.net/"
+          "referrer": "https://rotana.net/",
+          "lastChecked": "2026-12-31",
+          "status": "blocked"
         }
       ]
     },
@@ -853,7 +1016,10 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
           "quality": "540p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -868,7 +1034,10 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -883,7 +1052,10 @@
           "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -898,7 +1070,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -913,7 +1088,10 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -928,7 +1106,10 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     }

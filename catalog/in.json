@@ -2645,7 +2645,10 @@
           "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -2660,7 +2663,10 @@
           "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
           "quality": "HD",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -10445,7 +10451,10 @@
           "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

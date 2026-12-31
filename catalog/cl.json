@@ -2578,7 +2578,9 @@
           "url": "http://205.235.6.29:8000/play/a0xa/index.m3u8",
           "quality": "480p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "blocked"
         }
       ]
     },
@@ -2593,7 +2595,10 @@
           "url": "http://181.78.79.131:8000/play/a0q9",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -2608,7 +2613,10 @@
           "url": "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8",
           "quality": "HD",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

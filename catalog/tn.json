@@ -13,7 +13,10 @@
           "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -28,7 +31,10 @@
           "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -43,7 +49,10 @@
           "url": "https://tv.elyssatv.com/live/master.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -58,7 +67,10 @@
           "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     }

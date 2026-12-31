@@ -2698,7 +2698,10 @@
           "url": "https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -2713,7 +2716,10 @@
           "url": "https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -2728,7 +2734,10 @@
           "url": "https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

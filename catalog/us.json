@@ -3538,7 +3538,10 @@
           "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -3553,7 +3556,10 @@
           "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -3583,7 +3589,10 @@
           "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -5525,7 +5534,10 @@
           "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -5540,7 +5552,10 @@
           "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -8990,7 +9005,10 @@
           "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -10610,7 +10628,10 @@
           "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -10625,7 +10646,10 @@
           "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -11015,7 +11039,10 @@
           "url": "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -11030,7 +11057,10 @@
           "url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -11045,7 +11075,10 @@
           "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
           "quality": "HD",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -11960,7 +11993,10 @@
           "url": "https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -15710,7 +15746,10 @@
           "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
           "quality": "576p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -17990,7 +18029,10 @@
           "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -21565,7 +21607,10 @@
           "url": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -21595,7 +21640,10 @@
           "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -25525,7 +25573,10 @@
           "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -25540,7 +25591,10 @@
           "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -26155,7 +26209,10 @@
           "url": "https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -28472,7 +28529,10 @@
           "url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8",
           "quality": "360p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -28727,7 +28787,10 @@
           "url": "https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -28742,7 +28805,10 @@
           "url": "https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -28877,7 +28943,10 @@
           "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -30317,7 +30386,10 @@
           "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -30437,7 +30509,10 @@
           "url": "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

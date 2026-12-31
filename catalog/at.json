@@ -238,7 +238,10 @@
           "url": "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8",
           "quality": "Auto",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

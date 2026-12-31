@@ -178,7 +178,9 @@
           "url": "https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8",
           "quality": "480p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "blocked"
         }
       ]
     },

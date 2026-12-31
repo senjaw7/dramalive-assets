@@ -1963,7 +1963,10 @@
           "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },

@@ -628,7 +628,10 @@
           "url": "https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },

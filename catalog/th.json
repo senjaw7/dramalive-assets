@@ -808,7 +808,10 @@
           "url": "https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8",
           "quality": "240p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

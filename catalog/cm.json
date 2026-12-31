@@ -133,7 +133,10 @@
           "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
           "quality": "SD",
           "userAgent": "",
-          "referrer": "https://crtv.cm/live/crtv-sport"
+          "referrer": "https://crtv.cm/live/crtv-sport",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

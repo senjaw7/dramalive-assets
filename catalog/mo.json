@@ -73,7 +73,10 @@
           "url": "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },

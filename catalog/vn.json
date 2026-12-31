@@ -433,7 +433,10 @@
           "url": "http://antm.dynu.net:14285/rtp/232.84.1.208:9222",
           "quality": "HD",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -448,7 +451,10 @@
           "url": "http://antm.dynu.net:14285/rtp/232.84.1.220:9294",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },

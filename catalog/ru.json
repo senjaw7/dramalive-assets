@@ -868,7 +868,10 @@
           "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
           "quality": "720p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "ok",
+          "failCount": 0
         }
       ]
     },
@@ -1963,7 +1966,10 @@
           "url": "http://46.32.176.50/extremesport/index.m3u8",
           "quality": "576p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
@@ -5833,7 +5839,10 @@
           "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
-          "referrer": ""
+          "referrer": "",
+          "lastChecked": "2026-12-31",
+          "status": "dead",
+          "failCount": 1
         }
       ]
     },
