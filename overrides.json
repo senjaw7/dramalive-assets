@@ -1,1 +1,15 @@
-
+{
+  "overrides": {
+    "2M (576p)": {
+      "logo_url": "https://senjaw7.github.io/dramalive-assets/logos/2m.webp",
+      "extra_sources": [
+        { "label": "HD", "streamUrl": "https://your-legal-server.com/2m_hd.m3u8" },
+        { "label": "SD", "streamUrl": "https://your-legal-server.com/2m_sd.m3u8" }
+      ]
+    },
+    "Medi1TV Maghreb (1080p)": {
+      "logo_url": "https://senjaw7.github.io/dramalive-assets/logos/medi1.webp",
+      "extra_sources": []
+    }
+  }
+}
