@@ -1,0 +1,96 @@
+{
+  "id": "mq",
+  "name": "MQ",
+  "channels": [
+    {
+      "id": "mq_fusion_tv",
+      "name": "FUSION TV",
+      "logo": "https://i.imgur.com/WMrYEgH.png",
+      "group": "Martinique",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mq_identite_tele_caraibes_548p",
+      "name": "Identite Tele Caraibes (548p)",
+      "logo": "https://i.imgur.com/Atsf6Cd.png",
+      "group": "Martinique",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vdo2.pro-fhi.net:3769/stream/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mq_tele_zoukla",
+      "name": "Tele Zoukla",
+      "logo": "https://i.imgur.com/lWYKgPC.png",
+      "group": "Martinique",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vdo.pro-fhi.net:3228/stream/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mq_tv_famille",
+      "name": "TV Famille",
+      "logo": "https://i.imgur.com/Kbfihk5.png",
+      "group": "Martinique",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mq_viaatv",
+      "name": "ViaATV",
+      "logo": "https://i.imgur.com/Ua6rOXo.png",
+      "group": "Martinique",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer01.myvideoplace.tv/streamer02/hls/ATV_DIRECT_EV_111018.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mq_zitata_tv",
+      "name": "Zitata TV",
+      "logo": "https://i.imgur.com/KJmefse.png",
+      "group": "Martinique",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.zitata.tv/direct-hls/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

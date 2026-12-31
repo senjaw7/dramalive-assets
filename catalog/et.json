@@ -1,0 +1,51 @@
+{
+  "id": "et",
+  "name": "ET",
+  "channels": [
+    {
+      "id": "et_addis_tv",
+      "name": "Addis TV",
+      "logo": "https://i.imgur.com/kqHWrZ9.png",
+      "group": "Ethiopia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "et_mereja_tv",
+      "name": "Mereja TV",
+      "logo": "https://i.imgur.com/PaAacxF.png",
+      "group": "Ethiopia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://g4wlkqp8l23a-hls-live.5centscdn.com/MerejaTV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "et_nesiha_tv",
+      "name": "Nesiha TV",
+      "logo": "https://i.imgur.com/rqEyzjE.png",
+      "group": "Ethiopia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.cisk.tech/nasihatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

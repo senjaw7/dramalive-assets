@@ -1,0 +1,2616 @@
+{
+  "id": "id",
+  "name": "ID",
+  "channels": [
+    {
+      "id": "id_afbtv_kupang",
+      "name": "AFBTV Kupang",
+      "logo": "https://i.postimg.cc/bJpyzPbB/afbtv.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://afbtv.siar.us/live/afbtv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://afbtvkupang.com/"
+        }
+      ]
+    },
+    {
+      "id": "id_ahsan_tv",
+      "name": "Ahsan TV",
+      "logo": "https://i.imgur.com/dZdUbYd.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_aktv",
+      "name": "AKTV",
+      "logo": "https://i.imgur.com/DUY5WXf.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://akativi.siar.us/live/akativi.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://aktvuhfdigital.tv/Livestream/aktv"
+        }
+      ]
+    },
+    {
+      "id": "id_al_wafa_tarim",
+      "name": "Al Wafa Tarim",
+      "logo": "https://i.ibb.co/3yfMjmf/logo-3.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_al_bahjah_tv",
+      "name": "Al-Bahjah TV",
+      "logo": "https://i.imgur.com/52dlDZk.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://202.150.161.117:8000/play/AlBahjahTV",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_al_iman_tv_indonesia",
+      "name": "Al-Iman TV (Indonesia)",
+      "logo": "https://i.imgur.com/Qj1EFf1.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.aliman.id/aliman/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_ashiil_tv",
+      "name": "Ashiil TV",
+      "logo": "https://i.imgur.com/bTktkcr.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_astha_tv",
+      "name": "Astha TV",
+      "logo": "https://asthatv.com/wp-content/uploads/2026/02/Logo-Astha.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://asthatv.com/"
+        }
+      ]
+    },
+    {
+      "id": "id_astro_blitar_tv",
+      "name": "Astro Blitar TV",
+      "logo": "https://i.imgur.com/rORKbGw.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://abtelevisi.com/"
+        }
+      ]
+    },
+    {
+      "id": "id_atambua_tv",
+      "name": "Atambua TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/72/Atambua_TV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_balikpapan_tv",
+      "name": "Balikpapan TV",
+      "logo": "https://i.imgur.com/P3whqna.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_bandung_tv",
+      "name": "Bandung TV",
+      "logo": "https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_banjar_tv",
+      "name": "Banjar TV",
+      "logo": "https://i.imgur.com/TA76a10.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://banjartv.siar.us/banjartv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_banten_tv",
+      "name": "Banten TV",
+      "logo": "https://i.imgur.com/tbtF40p.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_batam_tv",
+      "name": "Batam TV",
+      "logo": "https://i.imgur.com/lo7YXnW.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_beritasatu",
+      "name": "BeritaSatu",
+      "logo": "https://i.postimg.cc/6pycF7Vx/300px-IDTV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://xtdslboppkkv-pull.bpmedialive.com/live/beritasatu/abr.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.beritasatu.com/beritasatu-live-streaming"
+        }
+      ]
+    },
+    {
+      "id": "id_biznet_adventure",
+      "name": "Biznet Adventure",
+      "logo": "https://i.imgur.com/ZREy4zM.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_biznet_kids",
+      "name": "Biznet Kids",
+      "logo": "https://i.imgur.com/J5QNqJ0.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_biznet_lifestyle",
+      "name": "Biznet Lifestyle",
+      "logo": "https://i.imgur.com/XqUfQKA.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_bms_tv",
+      "name": "BMS TV",
+      "logo": "https://i.imgur.com/snMxng5.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_bn_channel",
+      "name": "BN Channel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://flv.intechmedia.net/live/ch112.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://youtv.live/"
+        }
+      ]
+    },
+    {
+      "id": "id_brtv_indonesia",
+      "name": "BRTV (Indonesia)",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_btv_indonesia",
+      "name": "BTV (Indonesia)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_bungo_tv",
+      "name": "Bungo TV",
+      "logo": "https://i.imgur.com/OrCrtDA.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_caruban_tv",
+      "name": "Caruban TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://stream.carubantv.id"
+        }
+      ]
+    },
+    {
+      "id": "id_celebes_tv",
+      "name": "Celebes TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/8/81/Logo_Celebes_TV_2020.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_daai_tv",
+      "name": "DAAI TV",
+      "logo": "https://i.imgur.com/YC7JCHo.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_davika_tv",
+      "name": "Davika TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/6/60/Logo_Davika_TV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": "https://davikatv.co/livestreaming/"
+        }
+      ]
+    },
+    {
+      "id": "id_dens_food_channel",
+      "name": "Dens Food Channel",
+      "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_dhamma_tv",
+      "name": "Dhamma TV",
+      "logo": "https://dhammaweb.tv/wp-content/uploads/2018/08/cropped-dhammatv-3.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_dhoho_tv",
+      "name": "Dhoho TV",
+      "logo": "https://i.imgur.com/4Khyyfh.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_dmi_tv_576i",
+      "name": "DMI TV (576i)",
+      "logo": "https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvstreamcast.com/tawaftv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_dtvi",
+      "name": "dTVi",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_DTVI.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://e.siar.us/live/dtvi.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_duta_tv",
+      "name": "Duta TV",
+      "logo": "https://i.imgur.com/B4JW54M.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_efarina_tv",
+      "name": "Efarina TV",
+      "logo": "https://i.imgur.com/iYTimXh.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://live.efarinatv.net/"
+        }
+      ]
+    },
+    {
+      "id": "id_fajar_tv",
+      "name": "Fajar TV",
+      "logo": "https://i.imgur.com/mkuXxRK.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_ficom_channel",
+      "name": "Ficom Channel",
+      "logo": "https://i.imgur.com/KMEf0Cc.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://v3.siar.us/ficomchannel/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_galaxy_premium",
+      "name": "Galaxy Premium",
+      "logo": "https://i.imgur.com/oGKtYYG.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referrer": "https://www.visionplus.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_garuda_tv",
+      "name": "Garuda TV",
+      "logo": "https://i.imgur.com/sXsAcZ3.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_gtv_indonesia_hd",
+      "name": "GTV (Indonesia) HD",
+      "logo": "https://i.imgur.com/jjuKnYs.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://202.150.172.59/GTVHD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_huma_betang_tv",
+      "name": "Huma Betang TV",
+      "logo": "https://i.imgur.com/xBTqOEu.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://v3.siar.us/humabetangtv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_i_am_channel",
+      "name": "I Am Channel",
+      "logo": "https://i.imgur.com/Gg6OcGT.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": "https://iamchannel.org/"
+        }
+      ]
+    },
+    {
+      "id": "id_indonesiana_tv",
+      "name": "Indonesiana.TV",
+      "logo": "https://i.imgur.com/192wiS1.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvstreamcast.com/indonesiana.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://indonesiana.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_indosiar_hd",
+      "name": "Indosiar HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://202.150.172.59/Indosiar/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jambi_tv",
+      "name": "Jambi TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jawa_pos_tv_jakarta",
+      "name": "Jawa Pos TV Jakarta",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jek_tv",
+      "name": "Jek TV",
+      "logo": "https://i.imgur.com/wh75d1f.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "http://jektv.co.id/livestreaming/"
+        }
+      ]
+    },
+    {
+      "id": "id_jogja_istimewa_tv",
+      "name": "Jogja Istimewa TV",
+      "logo": "https://i.imgur.com/VEqQfTu.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jogja_tv",
+      "name": "Jogja TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jtv",
+      "name": "JTV",
+      "logo": "https://i.imgur.com/mIDWIQk.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jtv_kediri",
+      "name": "JTV Kediri",
+      "logo": "https://i.imgur.com/mIDWIQk.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jtv_madiun",
+      "name": "JTV Madiun",
+      "logo": "https://i.imgur.com/mIDWIQk.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jtv_madura",
+      "name": "JTV Madura",
+      "logo": "https://i.imgur.com/mIDWIQk.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_jtv_malang",
+      "name": "JTV Malang",
+      "logo": "https://i.imgur.com/mIDWIQk.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_kawanua_tv",
+      "name": "Kawanua TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_kids_tv",
+      "name": "Kids TV",
+      "logo": "https://i.imgur.com/B5YiUIP.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_kilisuci_tv",
+      "name": "Kilisuci TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_ktv_indonesia",
+      "name": "KTV (Indonesia)",
+      "logo": "https://i.imgur.com/j3wtaDc.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://flv.intechmedia.net/live/ch118.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://youtv.live/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_channel_jowo",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",Channel Jowo",
+      "logo": "https://i.imgur.com/fksxiaS.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h77/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_dens_knowledge",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",Dens Knowledge",
+      "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1701335417_tvchannels_v1.jpg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h236/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_dens_life_style",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",Dens Life & Style",
+      "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501284_tvchannels_v1.jpg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h222/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_dens_play",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",Dens Play",
+      "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501248_tvchannels_v1.jpg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h225/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_dens_showbiz",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",Dens ShowBiz",
+      "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h203/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_jak_tv",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",Jak TV",
+      "logo": "https://i.imgur.com/xyLLLOi.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservesd-1.dens.tv/s/s123/index2.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_kompas_tv",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",Kompas TV",
+      "logo": "https://i.imgur.com/bD6UHeZ.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_my_cinema",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",My Cinema",
+      "logo": "https://i.imgur.com/BTmcTQO.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_my_family",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",My Family",
+      "logo": "https://i.imgur.com/IaCmCt9.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h194/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_tvone",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",tvOne",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_indonesia_tvri",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Indonesia\",TVRI",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://op-group1-swiftservesd-1.dens.tv/s/s11/index.m3u8",
+          "quality": "480p",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_indonesia_cnbc_indonesia",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Indonesia\",CNBC Indonesia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_indonesia_cnn_indonesia",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Indonesia\",CNN Indonesia",
+      "logo": "https://i.imgur.com/l0JyOrm.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_like_gecko_chrome_65_0_3325_181_safari_537_36_group_title_indonesia_antv_indonesia",
+      "name": "like Gecko) Chrome/65.0.3325.181 Safari/537.36\" group-title=\"Indonesia\",ANTV (Indonesia)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://103.58.160.157:8278/720-ANTV/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_lingkar_tv",
+      "name": "Lingkar TV",
+      "logo": "https://lingkartv.com/assets/img/logo-square.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://lingkartv.my.id/hls/lingkartv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_madani_tv",
+      "name": "Madani TV",
+      "logo": "https://i.imgur.com/8aonQ0v.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_madu_tv",
+      "name": "Madu TV",
+      "logo": "https://i.imgur.com/cKpgbgW.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://madu.tv/live-streaming/"
+        }
+      ]
+    },
+    {
+      "id": "id_magna_channel",
+      "name": "Magna Channel",
+      "logo": "https://i.imgur.com/tfJo0SO.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://202.150.172.59/MagnaChannel/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_matrix_tv_yogyakarta",
+      "name": "Matrix TV Yogyakarta",
+      "logo": "https://stream.matrixtv.id/logo",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.matrixtv.id/hls/0/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://stream.matrixtv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_mbg_tv",
+      "name": "MBG TV",
+      "logo": "https://i.imgur.com/t7GsFJN.jpeg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_mdtv",
+      "name": "MDTV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/MDTV_logo.svg/960px-MDTV_logo.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://wahyu1ptv.pages.dev/MDTV-HD.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_metro_tv_indonesia",
+      "name": "Metro TV (Indonesia)",
+      "logo": "https://i.imgur.com/QnU70NI.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_mgi_tv",
+      "name": "MGI TV",
+      "logo": "https://i.imgur.com/xrNtabe.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_mgstv",
+      "name": "MGSTV",
+      "logo": "https://i.imgur.com/MYU7dsZ.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://mgstv.siar.us/live/mgstv.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": "https://mgstv.co.id/live-streaming/"
+        }
+      ]
+    },
+    {
+      "id": "id_moji",
+      "name": "Moji",
+      "logo": "https://i.imgur.com/mM9zapJ.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_mqtv",
+      "name": "MQTV",
+      "logo": "https://i.imgur.com/d8dQo6E.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_music_information_channel",
+      "name": "Music Information Channel",
+      "logo": "https://i.imgur.com/OUPGCWG.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mic.siar.us/mic/live/mic.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://mic-indo.com/live"
+        }
+      ]
+    },
+    {
+      "id": "id_my_kidz",
+      "name": "My Kidz",
+      "logo": "https://i.imgur.com/qzZFU6d.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_naajiya_tv",
+      "name": "Naajiya TV",
+      "logo": "https://i.postimg.cc/Z5YTHPV8/KUbqm-Lq-Rx-Y-70-Ilj-LU4uyerh-Qz-PZ66-DVYoqm-BNDAT7-TSfk-G3-Fu015-Lxv-Ss-Esma6-VD3r-NYu0-Yw-s900-c-k-c0x00ffffff-no-r.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://www.naajiyatv.com/live/livestream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://www.naajiyatv.com/tonton"
+        }
+      ]
+    },
+    {
+      "id": "id_nabawi_tv",
+      "name": "Nabawi TV",
+      "logo": "https://i.imgur.com/O8WONFB.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://202.150.161.117:8000/play/NabawiTV",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_nusantara_tv",
+      "name": "Nusantara TV",
+      "logo": "https://i.imgur.com/viun5hj.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_online_tv_nusantara",
+      "name": "Online TV Nusantara",
+      "logo": "https://i.imgur.com/E9CCIpP.jpg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_padang_tv",
+      "name": "Padang TV",
+      "logo": "https://i.imgur.com/EL2BfxY.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_pktv",
+      "name": "PKTV",
+      "logo": "https://i.imgur.com/mldv8Sf.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://streaming.id18.tunnel.my.id/hls/stream.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": "https://pktvkaltim.com/acara/live-content/?noamp=mobile"
+        }
+      ]
+    },
+    {
+      "id": "id_pontv",
+      "name": "PONTV",
+      "logo": "https://i.imgur.com/P5erWzm.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_puja_tv_aceh",
+      "name": "Puja TV Aceh",
+      "logo": "https://i.imgur.com/0TqABCL.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.pujatvaceh.com/"
+        }
+      ]
+    },
+    {
+      "id": "id_radar_lampung_tv",
+      "name": "Radar Lampung TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": "https://radartvnews.com/live-streaming/"
+        }
+      ]
+    },
+    {
+      "id": "id_radar_tasikmalaya_tv",
+      "name": "Radar Tasikmalaya TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo_Radar_Tasikmalaya_TV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_rbtv_jogja",
+      "name": "RBTV Jogja",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/3/31/RBTV_Jogjakarta.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://official.rbtvjogja.tv/live.php"
+        }
+      ]
+    },
+    {
+      "id": "id_rcti_hd",
+      "name": "RCTI HD",
+      "logo": "https://i.imgur.com/iLFx8ia.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://202.150.172.59/RCTIHD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_rctv_indonesia",
+      "name": "RCTV (Indonesia)",
+      "logo": "https://i.imgur.com/CyIlt0y.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://v10.siar.us/rctv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://www.radarcirebon.tv/livestreaming/"
+        }
+      ]
+    },
+    {
+      "id": "id_riau_tv",
+      "name": "Riau TV",
+      "logo": "https://i.imgur.com/1g8FtJi.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_rinjani_tv",
+      "name": "Rinjani TV",
+      "logo": "https://lombokindustries.com/assunnah/zone/img/rinjanitv.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_rodja_tv",
+      "name": "Rodja TV",
+      "logo": "https://i.imgur.com/XwCeHlC.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rodjatv.com/rodjatv/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_rri_net",
+      "name": "RRI Net",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/RRI_NET_2023.svg/960px-RRI_NET_2023.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_salam_tv",
+      "name": "Salam TV",
+      "logo": "https://i.imgur.com/00Ifzgo.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.salamtelevisi.com/hls/0/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "salamtelevisi.com"
+        }
+      ]
+    },
+    {
+      "id": "id_salira_tv",
+      "name": "Salira TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_sampit_tv",
+      "name": "Sampit TV",
+      "logo": "https://i.imgur.com/8cFJa8G.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_sangaji_tv",
+      "name": "Sangaji TV",
+      "logo": "https://i.imgur.com/4rTNT8F.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://sangajitv.co.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_sctv",
+      "name": "SCTV",
+      "logo": "https://i.imgur.com/EMmOvnQ.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_selaparang_tv",
+      "name": "Selaparang TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/c/ce/Logo_Selaparang_TV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "selaparangtv.net"
+        }
+      ]
+    },
+    {
+      "id": "id_semarang_tv",
+      "name": "Semarang TV",
+      "logo": "https://i.imgur.com/KFC2WSB.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://116.254.112.74/hls/cakralive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_simpang5_tv",
+      "name": "Simpang5 TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Simpang5_TV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_smtv",
+      "name": "SMTV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://e.siar.us/live/smtv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://smtv.digital/"
+        }
+      ]
+    },
+    {
+      "id": "id_sriwijaya_tv",
+      "name": "Sriwijaya TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "sriwijayatv.tv"
+        }
+      ]
+    },
+    {
+      "id": "id_stara_tv",
+      "name": "Stara TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.staratv.id/hls/0/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://stream.staratv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_stara_tv_bandung",
+      "name": "Stara TV Bandung",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://bandung.staratv.id/hls/0/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://bandung.staratv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_stara_tv_bojonegoro",
+      "name": "Stara TV Bojonegoro",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bojonegoro.staratv.id/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://bojonegoro.staratv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_stara_tv_cianjur",
+      "name": "Stara TV Cianjur",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cianjur.staratv.id/hls/0/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://cianjur.staratv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_stara_tv_jakarta",
+      "name": "Stara TV Jakarta",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jakarta.staratv.id/hls/0/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://jakarta.staratv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_stara_tv_malang",
+      "name": "Stara TV Malang",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://malang.staratv.id/hls/0/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://malang.staratv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_stara_tv_parahyangan",
+      "name": "Stara TV Parahyangan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://parahyangan.staratv.id/hls/0/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://parahyangan.staratv.id/"
+        }
+      ]
+    },
+    {
+      "id": "id_stv_indonesia",
+      "name": "STV (Indonesia)",
+      "logo": "https://i.imgur.com/EIrXgT8.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_suara_surabaya_visual_radio",
+      "name": "Suara Surabaya Visual Radio",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://www.suarasurabaya.net/"
+        }
+      ]
+    },
+    {
+      "id": "id_sultra_tv",
+      "name": "Sultra TV",
+      "logo": "https://i.imgur.com/cmpbNJz.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_surau_tv",
+      "name": "Surau TV",
+      "logo": "https://i.imgur.com/CKoxcWL.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tatv",
+      "name": "TATV",
+      "logo": "https://i.imgur.com/1f0EC7t.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tegar_tv_lampung",
+      "name": "Tegar TV Lampung",
+      "logo": "https://i.imgur.com/0Vp3f2J.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_the_indonesia_channel",
+      "name": "The Indonesia Channel",
+      "logo": "https://i.imgur.com/jAAPgpV.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_trans_tv_hd",
+      "name": "Trans TV HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_trans7_hd",
+      "name": "Trans7 HD",
+      "logo": "https://i.imgur.com/fAbGImS.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tv_9_nusantara",
+      "name": "TV 9 Nusantara",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tv_mu",
+      "name": "TV Mu",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://e.siar.us/live/tvmu.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tv_tabalong",
+      "name": "TV Tabalong",
+      "logo": "https://i.imgur.com/2YhDH98.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvku",
+      "name": "TVKU",
+      "logo": "https://i.imgur.com/BAklJGy.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvku.tv/hlsstream/hls/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvone_hd",
+      "name": "tvOne HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8",
+          "quality": "HD",
+          "userAgent": "DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_tvr_parlemen",
+      "name": "TVR Parlemen",
+      "logo": "https://i.imgur.com/2XYpmHL.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://103.18.181.69:1935/golive/livestream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_aceh",
+      "name": "TVRI Aceh",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_bali",
+      "name": "TVRI Bali",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_bangka_belitung",
+      "name": "TVRI Bangka Belitung",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_bengkulu",
+      "name": "TVRI Bengkulu",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_central_java",
+      "name": "TVRI Central Java",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_central_kalimantan",
+      "name": "TVRI Central Kalimantan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_central_sulawesi",
+      "name": "TVRI Central Sulawesi",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_east_java",
+      "name": "TVRI East Java",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_east_kalimantan",
+      "name": "TVRI East Kalimantan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_east_nusa_tenggara",
+      "name": "TVRI East Nusa Tenggara",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_gorontalo",
+      "name": "TVRI Gorontalo",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_hd",
+      "name": "TVRI HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://202.150.172.59/TVRI/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_jakarta_576i",
+      "name": "TVRI Jakarta (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_jambi",
+      "name": "TVRI Jambi",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_lampung",
+      "name": "TVRI Lampung",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_maluku",
+      "name": "TVRI Maluku",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_north_sulawesi",
+      "name": "TVRI North Sulawesi",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_north_sumatra",
+      "name": "TVRI North Sumatra",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_papua",
+      "name": "TVRI Papua",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_riau",
+      "name": "TVRI Riau",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_south_kalimantan",
+      "name": "TVRI South Kalimantan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_south_sulawesi",
+      "name": "TVRI South Sulawesi",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_south_sumatra",
+      "name": "TVRI South Sumatra",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_southeast_sulawesi",
+      "name": "TVRI Southeast Sulawesi",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_sport",
+      "name": "TVRI Sport",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRI_Sport_2022.svg/960px-TVRI_Sport_2022.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://202.150.172.59/TVRISport/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_west_java",
+      "name": "TVRI West Java",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_west_kalimantan",
+      "name": "TVRI West Kalimantan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_west_nusa_tenggara",
+      "name": "TVRI West Nusa Tenggara",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_west_papua",
+      "name": "TVRI West Papua",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_west_sulawesi",
+      "name": "TVRI West Sulawesi",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_west_sumatra",
+      "name": "TVRI West Sumatra",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_world",
+      "name": "TVRI World",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_tvri_yogyakarta",
+      "name": "TVRI Yogyakarta",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_u_channel",
+      "name": "U Channel",
+      "logo": "https://i.imgur.com/qxkb0cy.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://srs.u-channel.tv/live/uchannel-tv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://www.u-channel.tv"
+        }
+      ]
+    },
+    {
+      "id": "id_ugtv",
+      "name": "UGTV",
+      "logo": "https://i.imgur.com/iEKDH26.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_usm_tv",
+      "name": "USM TV",
+      "logo": "https://usmtv.id/wp-content/uploads/2024/01/logo-large-1.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://play.fsa-stream.my.id/hls/siaran.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://usmtv.id/live-tv/"
+        }
+      ]
+    },
+    {
+      "id": "id_vtv_indonesia",
+      "name": "VTV (Indonesia)",
+      "logo": "https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://flv.intechmedia.net/live/ch107.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://youtv.live/"
+        }
+      ]
+    },
+    {
+      "id": "id_vtv_indonesia_hd",
+      "name": "VTV (Indonesia) HD",
+      "logo": "https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://202.150.172.59/VTVHD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "id_yoy_international",
+      "name": "YOY International",
+      "logo": "https://hosting.renderforestsites.com/35126779/1657983/media/3ed50b4273b16759c16450206bec0196.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

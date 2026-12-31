@@ -1,0 +1,36 @@
+{
+  "id": "sm",
+  "name": "SM",
+  "channels": [
+    {
+      "id": "sm_san_marino_rtv",
+      "name": "San Marino RTV",
+      "logo": "https://i.imgur.com/ZJSWusT.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/smil:ch-01.smil/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sm_san_marino_rtv_sport",
+      "name": "San Marino RTV Sport",
+      "logo": "https://i.imgur.com/PGm944g.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bs",
+  "name": "BS",
+  "channels": [
+    {
+      "id": "bs_guardian_talk_radio",
+      "name": "Guardian Talk Radio",
+      "logo": "https://i.imgur.com/o3cWUwL.png",
+      "group": "Bahamas",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bs_island_luck_tv",
+      "name": "Island Luck TV",
+      "logo": "https://i.imgur.com/P0gDN5n.png",
+      "group": "Bahamas",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bs_the_parliamentary_channel",
+      "name": "The Parliamentary Channel",
+      "logo": "https://i.imgur.com/ZQagV0x.png",
+      "group": "Bahamas",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bs_zns_tv",
+      "name": "ZNS-TV",
+      "logo": "https://i.imgur.com/h6nC8fe.png",
+      "group": "Bahamas",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

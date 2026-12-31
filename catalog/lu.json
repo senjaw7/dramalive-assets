@@ -1,0 +1,186 @@
+{
+  "id": "lu",
+  "name": "LU",
+  "channels": [
+    {
+      "id": "lu_apart_tv",
+      "name": "apart TV",
+      "logo": "https://i.imgur.com/IBcMIcZ.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://2-fss-2.streamhoster.com/pl_124/206820-4338160-1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_dudelange_tv",
+      "name": "Dudelange TV",
+      "logo": "https://i.imgur.com/2dLYZsc.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer20.multimedia.blue/Eltrona/DudelangeTV/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_eldo_tv",
+      "name": "eldo.TV",
+      "logo": "https://i.imgur.com/vCMQLlt.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_luxe_tv",
+      "name": "Luxe TV",
+      "logo": "https://i.imgur.com/24ehonx.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://103.154.3.101:5001/live/1736.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_luxembourg_global_radio_tv",
+      "name": "Luxembourg Global Radio TV",
+      "logo": "https://globalradio.lu/wp-content/uploads/2025/03/Mask-Group-1.jpg#10",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.globalradio.lu/lgr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_mierschtv",
+      "name": "MierschTV",
+      "logo": "https://i.imgur.com/Vdc1GYP.jpg",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer20.multimedia.blue/Post/MerschTV_IPTV/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_rtl_gold_luxembourg",
+      "name": "RTL Gold (Luxembourg)",
+      "logo": "https://i.imgur.com/LzHQoUv.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_rtl_tele_letzebuerg",
+      "name": "RTL Tele Letzebuerg",
+      "logo": "https://i.imgur.com/fkW5Gbl.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-edge.rtl.lu/channel1/smil:channel1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_rtl_web_radio_tv",
+      "name": "RTL Web Radio TV",
+      "logo": "https://i.imgur.com/qyc8LsE.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rtlradio-streaming.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_rtl_zwee",
+      "name": "RTL Zwee",
+      "logo": "https://i.imgur.com/7SmCtyy.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_rtl9",
+      "name": "RTL9",
+      "logo": "https://i.imgur.com/nFqjVNW.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lu_today_radio",
+      "name": "Today Radio",
+      "logo": "https://i.imgur.com/O1c6wpt.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

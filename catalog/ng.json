@@ -1,0 +1,861 @@
+{
+  "id": "ng",
+  "name": "NG",
+  "channels": [
+    {
+      "id": "ng_acnn",
+      "name": "ACNN",
+      "logo": "https://i.imgur.com/91JLpxr.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_africa_tv3",
+      "name": "Africa TV3",
+      "logo": "https://i.imgur.com/iibE9WL.png",
+      "group": "Niger",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://africatv.live.net.sa:1935/live/africatv3/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_amusic_channel",
+      "name": "AMusic Channel",
+      "logo": "https://i.imgur.com/06zuf64.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://mn-nl.mncdn.com/amusictv/amusicsrt.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_approval_tv",
+      "name": "Approval TV",
+      "logo": "https://storage.approvaltv.com/2026/03/approvallogo.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.approvaltv.com/approvaltv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://live.approvaltv.com/"
+        }
+      ]
+    },
+    {
+      "id": "ng_bcs_starcross_tv",
+      "name": "BCS StarCross TV",
+      "logo": "https://i.imgur.com/VKv1Y6p.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_bride_tv",
+      "name": "Bride TV",
+      "logo": "https://i.imgur.com/snZMucg.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_caught_up_tv",
+      "name": "Caught-Up TV",
+      "logo": "https://i.imgur.com/7jeoulU.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://webstreaming-3.viewmedia.tv/web_031/Stream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_channels_24",
+      "name": "Channels 24",
+      "logo": "https://i.imgur.com/ww5zNmY.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live20.bozztv.com/dvrfl06/astv/astv-channel24africa/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_channels_tv",
+      "name": "Channels TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/7/76/Channels_TV.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cs2.push2stream.com/CHANNELSTV-DVR/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_chosen_tv_english",
+      "name": "Chosen TV English",
+      "logo": "",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_024/Stream/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_cloveworld_tv",
+      "name": "cLoveworld TV",
+      "logo": "https://i.imgur.com/MKKap2F.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live-hls-5rxy.livepush.io/live_cdn/em_LJ5aZjqp0LdiQ/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_coza_tv",
+      "name": "Coza TV",
+      "logo": "https://i.imgur.com/QVBdpuF.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_019/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_don_de_dieu_tv",
+      "name": "Don de Dieu TV",
+      "logo": "https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.aloreisdigilab.com/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_dunamis_tv",
+      "name": "Dunamis TV",
+      "logo": "https://i.imgur.com/thGAXeM.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://atechgroupuk.site/DTV.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_flame_tv",
+      "name": "Flame TV",
+      "logo": "https://i.imgur.com/ORKcnzr.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_010/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_fortis_tv",
+      "name": "Fortis TV",
+      "logo": "https://i.imgur.com/HoO9Urd.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.fortistv.com/hls/fortis-news/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_foursquare_tv",
+      "name": "Foursquare TV",
+      "logo": "https://i.imgur.com/ORer9ag.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://webstreaming-3.viewmedia.tv/web_033/Stream/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_galaxy_tv_nigeria",
+      "name": "Galaxy TV (Nigeria)",
+      "logo": "https://i.imgur.com/BV0JuyX.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://www.galaxytvonline.com/hls/flip/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_hmtv_nigeria",
+      "name": "HMTV (Nigeria)",
+      "logo": "https://watchhmtv.com/hmtv_logo.svg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_itage_tv",
+      "name": "Itage TV",
+      "logo": "https://i.imgur.com/FP1aUPw.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_kingsview_tv",
+      "name": "Kingsview TV",
+      "logo": "https://i.imgur.com/py1XOXX.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://j78dp6reyq5r-hls-live.5centscdn.com/4896_push_1963_001/00cb1f2e4ff89048f2e77e26940c00e6.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_ln247",
+      "name": "LN247",
+      "logo": "https://i.imgur.com/s6PUehQ.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://go5lmb6oyawb-hls-live.5centscdn.com/station/3dfd3752af3d7aec5c53992c2da3a316.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_loveworld_arabic",
+      "name": "LoveWorld Arabic",
+      "logo": "https://i.imgur.com/KYMjRjK.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_loveworld_persia",
+      "name": "LoveWorld Persia",
+      "logo": "https://i.imgur.com/Vd2xPxh.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn3.wowza.com/5/aVJETlF0UFdmYTFu/LWPP/ngrp:persia.stream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_loveworld_uk",
+      "name": "LoveWorld UK",
+      "logo": "https://i.imgur.com/JgHbDmF.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_loveworld_usa",
+      "name": "LoveWorld USA",
+      "logo": "",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/ngrp:lwu.stream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_loveworldsat",
+      "name": "LoveworldSAT",
+      "logo": "https://i.imgur.com/Fg65XCS.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_master_s_tv",
+      "name": "Master's TV",
+      "logo": "",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mn-nl.mncdn.com/commectv_live/masterstv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_more_grace_tv_410p",
+      "name": "More Grace TV (410p)",
+      "logo": "https://i.imgur.com/DNTeCQt.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://atechgroupuk.site/ETV.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_new_vision_tv",
+      "name": "New Vision TV",
+      "logo": "",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_news_central",
+      "name": "News Central",
+      "logo": "https://i.imgur.com/qvCgI8N.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wf.newscentral.ng:8443/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_nigbati",
+      "name": "Nigbati",
+      "logo": "",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_nta_international",
+      "name": "NTA International",
+      "logo": "https://i.imgur.com/mN8j8CR.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_ogun_state_tv",
+      "name": "Ogun State TV",
+      "logo": "https://i.imgur.com/5Rmj1Pc.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_osbc_tv",
+      "name": "OSBC TV",
+      "logo": "https://i.imgur.com/lj9WEq8.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": "https://odysee.com/"
+        }
+      ]
+    },
+    {
+      "id": "ng_phenomenal_life_tv",
+      "name": "Phenomenal Life TV",
+      "logo": "https://i.imgur.com/JHbhLuK.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5be80bd118c27.streamlock.net:433/phenomenaltv/phenomenal/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_plus_tv_africa",
+      "name": "Plus TV Africa",
+      "logo": "https://i.imgur.com/6RT3yao.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c0740dba62b3.streamlock.net/plustv/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_qausain_tv",
+      "name": "Qausain TV",
+      "logo": "https://i.ibb.co/N70QyQ7/Qausain-TV-logo.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_quest_tv",
+      "name": "Quest TV",
+      "logo": "https://i.imgur.com/4ATTIQi.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://media2.streambrothers.com:19360/8028/8028.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_rapid_tv",
+      "name": "Rapid TV",
+      "logo": "https://i.imgur.com/FkMNcj1.jpeg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19e748901a3f596d0/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_rave_tv",
+      "name": "Rave TV",
+      "logo": "https://i.imgur.com/pXKQE0G.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_salvation_tv_nigeria",
+      "name": "Salvation TV (Nigeria)",
+      "logo": "https://i.imgur.com/Nb08dfK.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_silverbird_news_24",
+      "name": "Silverbird News 24",
+      "logo": "https://i.imgur.com/9jcV9oG.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_soundcity_tv",
+      "name": "Soundcity TV",
+      "logo": "https://i.imgur.com/fKtPcT4.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cs2.push2stream.com/SOUNDCITY/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_sunna_tv",
+      "name": "Sunna TV",
+      "logo": "https://i.imgur.com/K2Snk2T.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_015/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_superscreen_tv_412p",
+      "name": "Superscreen TV (412p)",
+      "logo": "https://i.imgur.com/uTNmSWE.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_synagogue_tv",
+      "name": "Synagogue TV",
+      "logo": "https://i.imgur.com/MOaBr9M.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_038/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_tele_regency_tv",
+      "name": "Tele Regency TV",
+      "logo": "https://teleregency.tv/logo-white.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_tv_west",
+      "name": "TV-WEST",
+      "logo": "https://tvwest.ng/wp-content/uploads/2026/07/cropped-TW.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_tvc_nigeria",
+      "name": "TVC (Nigeria)",
+      "logo": "https://i.imgur.com/ReV8R5S.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvce.gridpapaservers.com/TVCSEPT/ngrp:myStream_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_utv_africa",
+      "name": "UTV Africa",
+      "logo": "https://www.utvafrica.com/images/utv-logo.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_waffi_tv",
+      "name": "Waffi TV",
+      "logo": "https://i.imgur.com/3uEuzVH.jpeg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_wap_tv",
+      "name": "Wap TV",
+      "logo": "https://i.imgur.com/Djng8pI.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://newproxy3.vidivu.tv/waptv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_wazobia_max_tv_nigeria",
+      "name": "Wazobia Max TV Nigeria",
+      "logo": "https://i.imgur.com/IeioxBp.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wazobia.live:8333/channel/wmax.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_wazobia_max_tv_port_harcourt",
+      "name": "Wazobia Max TV Port-Harcourt",
+      "logo": "https://rndcdn.dstv.com/dstvcms/2016/10/20/WazobiaMaz_new4-4logo_001_xlrg.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_whole_word_tv",
+      "name": "Whole Word TV",
+      "logo": "https://i.imgur.com/71MRtuK.png",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ng_yobe_tv",
+      "name": "Yobe TV",
+      "logo": "https://ytv.ng/images/yobe/ytv-logo.jpg",
+      "group": "Nigeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

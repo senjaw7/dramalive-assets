@@ -1,0 +1,276 @@
+{
+  "id": "ci",
+  "name": "CI",
+  "channels": [
+    {
+      "id": "ci_7_info",
+      "name": "7 Info",
+      "logo": "https://i.imgur.com/jcl1nNR.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.7info.net/live/7info/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_a12_tv",
+      "name": "A12 TV",
+      "logo": "https://i.imgur.com/JgnjgvF.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video1.getstreamhosting.com:1936/8250/8250/manifest.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_afro_magic_channel",
+      "name": "Afro Magic Channel",
+      "logo": "https://i.imgur.com/yQzXErU.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_afroculture_tv",
+      "name": "Afroculture TV",
+      "logo": "https://i.imgur.com/bjaZ3kO.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_benie_tv",
+      "name": "Benie TV",
+      "logo": "https://i.imgur.com/7FXi05e.jpeg",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.voozmedia.fun/benietv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_bs_tv",
+      "name": "BS TV",
+      "logo": "https://i.imgur.com/lnTvL1Z.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_champion_tv",
+      "name": "Champion TV",
+      "logo": "https://i.imgur.com/WjHSrHN.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_exploits_tv",
+      "name": "Exploits TV",
+      "logo": "https://i.imgur.com/3wC7tSG.jpeg",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.berosat.live/hls/exploits-tv/exploits-tv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_guide_love_tv",
+      "name": "Guide Love TV",
+      "logo": "https://i.ibb.co/9gS2Y4G/guidelove-logo.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.getstreamhosting.com:1936/8056/8056/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_ivoire_channel",
+      "name": "Ivoire Channel",
+      "logo": "https://i.imgur.com/gKbNqQv.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_lm_tv_french",
+      "name": "LM TV French",
+      "logo": "https://i.imgur.com/FVnq2cQ.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.getstreamhosting.com:1936/8282/8282/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_miracle_tv",
+      "name": "Miracle TV+",
+      "logo": "https://i.imgur.com/AQ60OYO.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://strhlslb01.streamakaci.tv/str_mtv_mtv/str_mtv_multi/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_novela_channel",
+      "name": "Novela Channel",
+      "logo": "https://i.ibb.co/V3pfjfB/novela-channel-telepack.jpg",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_reflet_tv",
+      "name": "Reflet TV",
+      "logo": "https://i.imgur.com/EauXR22.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_rti_1",
+      "name": "RTI 1",
+      "logo": "https://i.imgur.com/TybQZQS.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video1.getstreamhosting.com:1936/8336/8336/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_rtvc",
+      "name": "RTVC",
+      "logo": "https://i.imgur.com/oXuSkHz.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn140m.panaccess.com/HLS/RTVC/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_serie_max",
+      "name": "Serie Max",
+      "logo": "https://i.imgur.com/GaRQXHT.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ci_tv_al_bayane",
+      "name": "TV Al Bayane",
+      "logo": "https://i.imgur.com/Xs9oEG8.png",
+      "group": "Ivory Coast",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://api.albayane.ci/streams/tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

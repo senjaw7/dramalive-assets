@@ -1,0 +1,216 @@
+{
+  "id": "tj",
+  "name": "TJ",
+  "channels": [
+    {
+      "id": "tj_badakhshon",
+      "name": "Badakhshon",
+      "logo": "https://i.imgur.com/iK6AmkZ.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://185.121.1.163:8083/Badakhshon/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_dushanbe_hd",
+      "name": "Dushanbe HD",
+      "logo": "https://i.imgur.com/WWPIziG.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://185.121.1.163:8083/DushanbeHD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_futbol",
+      "name": "Futbol",
+      "logo": "https://i.imgur.com/RngmCDn.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.121.1.163:8083/FootballHD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_ilm_va_tabiat",
+      "name": "Ilm va Tabiat",
+      "logo": "https://i.imgur.com/MDULX7X.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/15/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_jahonnamo",
+      "name": "Jahonnamo",
+      "logo": "https://i.imgur.com/ffqdD8W.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/4/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_khatlon",
+      "name": "Khatlon",
+      "logo": "https://i.imgur.com/X4xVpBj.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live.teleradiocom.tj/10/3m.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tmt",
+      "name": "TMT",
+      "logo": "https://i.imgur.com/Dg0UkNR.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/9/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tojikiston",
+      "name": "Tojikiston",
+      "logo": "https://i.imgur.com/sEXCFNk.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/1/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tv_bahoriston",
+      "name": "TV Bahoriston",
+      "logo": "https://i.imgur.com/Dacai5z.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/3/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tv_kulob",
+      "name": "TV Kulob",
+      "logo": "https://i.imgur.com/AFgEYFp.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live.teleradiocom.tj/12/3m.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tv_safina",
+      "name": "TV Safina",
+      "logo": "https://i.imgur.com/Ho2vKZJ.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/2/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tv_sayohi",
+      "name": "TV Sayohi",
+      "logo": "https://i.imgur.com/lAkMrtr.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/16/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tv_sinamo",
+      "name": "TV Sinamo",
+      "logo": "https://i.imgur.com/W2qz5a4.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/6/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tj_tv_sugd",
+      "name": "TV Sugd",
+      "logo": "https://i.imgur.com/YzkwTHb.png",
+      "group": "Tajikistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teleradiocom.tj/14/3m.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

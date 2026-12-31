@@ -1,0 +1,966 @@
+{
+  "id": "vn",
+  "name": "VN",
+  "channels": [
+    {
+      "id": "vn_an_giang_tv_1",
+      "name": "An Giang TV 1",
+      "logo": "https://i.imgur.com/mgp6RAU.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_an_ninh_tv_hd",
+      "name": "An Ninh TV HD",
+      "logo": "https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_binh_thuan_tv",
+      "name": "Binh Thuan TV",
+      "logo": "",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_box_hits",
+      "name": "Box Hits",
+      "logo": "https://i.imgur.com/kL9ubfw.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.10:8034",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_ca_mau_tv",
+      "name": "Ca Mau TV",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau%20HD/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.ctvcamau.vn/live/tv/tv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_can_tho_tv",
+      "name": "Can Tho TV",
+      "logo": "https://i.ibb.co/MDhNH26J/cantho1-2025.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_can_tho_tv_2",
+      "name": "Can Tho TV 2",
+      "logo": "https://i.ibb.co/JjVvkMsf/cantho2-2025.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_can_tho_tv_3",
+      "name": "Can Tho TV 3",
+      "logo": "https://i.ibb.co/d4G2PD9s/cantho3-2025.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_cao_bang_tv",
+      "name": "Cao Bang TV",
+      "logo": "https://i.imgur.com/dGonewm.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_da_nang_tv_1",
+      "name": "Da Nang TV 1",
+      "logo": "https://i.imgur.com/EOMuO1z.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_da_nang_tv2",
+      "name": "Da Nang TV2",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/DRT%20-%20Da%20Nang%20TV/DRT2%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20%C4%90%C3%A0%20N%E1%BA%B5ng%202%20%E2%80%A2%20B%E1%BA%A3n%202.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_dak_lak_tv",
+      "name": "Dak Lak TV",
+      "logo": "https://i.imgur.com/gFfZvTW.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_dien_bien_tv",
+      "name": "Dien Bien TV",
+      "logo": "https://i.imgur.com/u308o8q.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_dong_nai_tv_1",
+      "name": "Dong Nai TV 1",
+      "logo": "https://i.imgur.com/oQyioVa.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_dong_nai_tv_2",
+      "name": "Dong Nai TV 2",
+      "logo": "https://i.imgur.com/tNKPSkO.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_dong_nai_tv_3",
+      "name": "Dong Nai TV 3",
+      "logo": "https://i.imgur.com/6P39BiA.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_dong_thap_tv",
+      "name": "Dong Thap TV",
+      "logo": "https://i.ibb.co/XFX7yw0/logo2-1.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_gia_lai_tv",
+      "name": "Gia Lai TV",
+      "logo": "https://i.imgur.com/oUSJX0X.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_ha_giang_tv",
+      "name": "Ha Giang TV",
+      "logo": "https://i.imgur.com/zXqjjUf.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_hanoitv1",
+      "name": "HanoiTV1",
+      "logo": "https://i.imgur.com/Je3K25E.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_htv7",
+      "name": "HTV7",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_hung_yen_tv",
+      "name": "Hung Yen TV",
+      "logo": "https://i.imgur.com/TH1DWdm.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_lang_son_tv",
+      "name": "Lang Son TV",
+      "logo": "https://i.imgur.com/Sj7EjYT.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_lao_cai_tv",
+      "name": "Lao Cai TV",
+      "logo": "https://i.imgur.com/TLvrDHa.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.baolaocai.vn/channel2/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_lao_sv_tv",
+      "name": "Lao SV TV",
+      "logo": "https://i.imgur.com/ZIXtazI.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/laosvtv.stream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_music_box_sd",
+      "name": "Music Box SD",
+      "logo": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.3.144:9588",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_nghe_an_tv",
+      "name": "Nghe An TV",
+      "logo": "https://i.imgur.com/d9YEEwC.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_on_bibi",
+      "name": "ON BiBi",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_on_sports_hd",
+      "name": "ON Sports HD",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.208:9222",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_on_sports",
+      "name": "ON Sports+",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.220:9294",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_on_vie_dramas",
+      "name": "ON Vie Dramas",
+      "logo": "https://i.ibb.co/VptvgFVx/IMG-2530.webp",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_on_vie_giai_tri_1080i",
+      "name": "ON Vie Giai Tri (1080i)",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab1%20-%20ON%20Vie%20GI%E1%BA%A2I%20TR%C3%8D.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_qpvn_hd",
+      "name": "QPVN HD",
+      "logo": "https://i.imgur.com/GQO7UNu.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_quang_ngai_tv",
+      "name": "Quang Ngai TV",
+      "logo": "https://i.imgur.com/QckiN3H.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv11",
+      "name": "SCTV11",
+      "logo": "https://i.imgur.com/ZmFfy9o.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv12",
+      "name": "SCTV12",
+      "logo": "https://i.imgur.com/5pDFkH0.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv13",
+      "name": "SCTV13",
+      "logo": "https://i.imgur.com/aoz1iDw.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv14",
+      "name": "SCTV14",
+      "logo": "https://i.imgur.com/rIqmRNK.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv16",
+      "name": "SCTV16",
+      "logo": "https://i.imgur.com/ldCYtvt.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv18",
+      "name": "SCTV18",
+      "logo": "https://i.imgur.com/FfUSlgI.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv19",
+      "name": "SCTV19",
+      "logo": "https://i.imgur.com/yBAFZRs.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv2_sd",
+      "name": "SCTV2 SD",
+      "logo": "https://i.imgur.com/8i5DXIg.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv20",
+      "name": "SCTV20",
+      "logo": "https://i.imgur.com/7ABZhfZ.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv3",
+      "name": "SCTV3",
+      "logo": "https://i.imgur.com/tfk298I.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv4",
+      "name": "SCTV4",
+      "logo": "https://i.imgur.com/qkZhzQq.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv6",
+      "name": "SCTV6",
+      "logo": "https://i.imgur.com/2oOVS42.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv7",
+      "name": "SCTV7",
+      "logo": "https://i.imgur.com/xbIUZYd.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_sctv9",
+      "name": "SCTV9",
+      "logo": "https://i.imgur.com/OJMbhow.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_tay_ninh_tv",
+      "name": "Tay Ninh TV",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh%20HD/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_tea_tv",
+      "name": "Tea TV",
+      "logo": "https://i.imgur.com/WorbnyD.jpg",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_thai_nguyen_tv",
+      "name": "Thai Nguyen TV",
+      "logo": "https://thainguyentv.vn/modules/frontend/themes/ptthtn/images/logo.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.thainguyentv.vn/hls/livestream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_tien_giang_tv",
+      "name": "Tien Giang TV",
+      "logo": "https://i.imgur.com/yonKxgZ.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_tvb_vietnam",
+      "name": "TVB Vietnam",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/TVB%20Vietnam.jpeg",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_uniquely_thai",
+      "name": "Uniquely Thai",
+      "logo": "https://i.imgur.com/cTSDB8O.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/uniquely.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vietnam_today",
+      "name": "Vietnam Today",
+      "logo": "https://i.imgur.com/xW9rY7s.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.tvon.vn/s8/hls/vntoday/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vinh_long_tv_1",
+      "name": "Vinh Long TV 1",
+      "logo": "https://i.imgur.com/5YFsqPx.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://125hvt.ddns.net:21585/thvl1/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vinh_long_tv_2",
+      "name": "Vinh Long TV 2",
+      "logo": "https://i.imgur.com/iluoazf.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vtv1_hd",
+      "name": "VTV1 HD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg/960px-Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vtv2_hd",
+      "name": "VTV2 HD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/VTV2_logo_07-09-2026.png/960px-VTV2_logo_07-09-2026.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://125hvt.ddns.net:21585/vtv2/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vtv3",
+      "name": "VTV3",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vtv4_hd",
+      "name": "VTV4 HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/VTV4_logo_2026.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vtv7_hd",
+      "name": "VTV7 HD",
+      "logo": "https://i.ibb.co/Q3twkrbY/IMG-2681.webp",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vtv8_hd",
+      "name": "VTV8 HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f2/VTV8_logo_2026.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vn_vtv9_hd",
+      "name": "VTV9 HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/VTV9_logo_2026.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

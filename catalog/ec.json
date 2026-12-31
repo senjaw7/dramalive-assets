@@ -1,0 +1,1168 @@
+{
+  "id": "ec",
+  "name": "EC",
+  "channels": [
+    {
+      "id": "ec_asomavision_614p",
+      "name": "Asomavision (614p)",
+      "logo": "https://i.imgur.com/VqwyCV1.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://asomatv.cloud-ip.cc/livestream/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_bacan_te_veo",
+      "name": "Bacan Te Veo",
+      "logo": "https://i.imgur.com/m1LK6rY.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_canal_sur",
+      "name": "Canal Sur",
+      "logo": "https://i.imgur.com/LMoIpU2.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ciracu_tv",
+      "name": "Ciracu TV",
+      "logo": "https://i.imgur.com/mkf2TJ6.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_curiquingue_tv",
+      "name": "Curiquingue TV",
+      "logo": "https://i.imgur.com/oukGx28.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.teve.pro/live/oscar-martinez/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_duende_tv",
+      "name": "Duende Tv",
+      "logo": "https://i.imgur.com/6125FPV.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.fansplay.tv/livestreams/21.GdPGZIRcwzZ9vgE5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_duran_tv",
+      "name": "Duran TV",
+      "logo": "https://i.imgur.com/8k8DsBL.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://cloudvideo.servers10.com:8081/8074/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ecotel_tv",
+      "name": "Ecotel TV",
+      "logo": "https://i.imgur.com/pVlZUSV.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ecua_stereo_radio_tv",
+      "name": "Ecua Stereo Radio TV",
+      "logo": "https://i.imgur.com/tnFZY5O.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ecuador_tv",
+      "name": "Ecuador TV",
+      "logo": "https://i.imgur.com/hj6EYwe.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ecuavisa",
+      "name": "Ecuavisa",
+      "logo": "https://i.imgur.com/Hl5wowk.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a2cl/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ecuavisa_guayaquil",
+      "name": "Ecuavisa Guayaquil",
+      "logo": "https://i.imgur.com/Hl5wowk.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_educa_tv",
+      "name": "Educa TV",
+      "logo": "https://i.imgur.com/nDRVsIc.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://avm.ecuamedia.net/educatv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_el_canal_del_futbol",
+      "name": "El Canal del Futbol",
+      "logo": "https://i.imgur.com/Wj5ZaJw.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://186.33.57.100:8000/play/a2bk/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_el_sol_network_tv",
+      "name": "El Sol Network TV",
+      "logo": "https://i.imgur.com/TIH3zlP.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_gamavision",
+      "name": "Gamavision",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://181.78.211.244:8000/play/a0a2/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_gaviota_tv",
+      "name": "Gaviota TV",
+      "logo": "https://i.imgur.com/1vlZA6O.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_hechos_ecuador",
+      "name": "Hechos Ecuador",
+      "logo": "https://i.imgur.com/koMQZNX.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ieanjesus_ecuador",
+      "name": "IeanJesus Ecuador",
+      "logo": "https://i.imgur.com/TyckDSV.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_infinita_tv",
+      "name": "Infinita TV",
+      "logo": "https://i.imgur.com/1nHxdkR.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_inti_tv",
+      "name": "Inti TV",
+      "logo": "https://i.imgur.com/2WirGqb.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_la_perla_radio_tv",
+      "name": "La Perla Radio TV",
+      "logo": "https://i.imgur.com/8wDMgmB.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.servers10.com:8081/8068/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_latacungatv",
+      "name": "LatacungaTV",
+      "logo": "https://i.imgur.com/YjgYYH3.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_loreto_tv",
+      "name": "Loreto TV",
+      "logo": "https://i.imgur.com/3qGSAT3.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_majestad_television",
+      "name": "Majestad Television",
+      "logo": "https://i.imgur.com/d1GWRnm.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://revo2.discovr.now/majestadtv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_makrodigital_television",
+      "name": "MakroDigital Television",
+      "logo": "https://makrodigitaltelevision.com/logo.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://205.235.6.29:8000/play/a0wp/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_manavision",
+      "name": "Manavision",
+      "logo": "https://i.imgur.com/mZkW342.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_marca_tv",
+      "name": "Marca TV",
+      "logo": "https://i.imgur.com/ez1NxwJ.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.7.219.221:8088/live/livetv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_mario_pinto_tv",
+      "name": "Mario Pinto TV",
+      "logo": "https://i.imgur.com/9rU6yWo.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.servers10.com:8081/8028/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_maxivision_canal_8",
+      "name": "Maxivision Canal 8",
+      "logo": "https://i.imgur.com/rlFAtnO.jpeg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://181.119.97.124:8080/play/a00w/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_mel_radio_tv",
+      "name": "Mel Radio TV",
+      "logo": "https://i.imgur.com/uu8Clh2.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_metropoli_medios_tv",
+      "name": "Metropoli Medios TV",
+      "logo": "https://i.imgur.com/yID5T2S.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.servers10.com:8081/8214/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_milenium_tvi",
+      "name": "Milenium Tvi",
+      "logo": "https://i.imgur.com/5aj9LXp.jpeg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_multicanal_catamayo",
+      "name": "Multicanal Catamayo",
+      "logo": "https://i.imgur.com/IHKBGmu.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://multicanal.streamseguro.com:5443/LiveApp/streams/streaming.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_nortvision",
+      "name": "Nortvision",
+      "logo": "https://i.imgur.com/MLzcPgT.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://server.asilivehd.com/live/nortvisi.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_nuka_tv",
+      "name": "Nuka TV",
+      "logo": "https://i.imgur.com/4r2Ycju.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8118/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_oromar_tv",
+      "name": "Oromar TV",
+      "logo": "https://oromartv.com/images/OTV400.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oromar.tv/hls/camriva/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        },
+        {
+          "label": "سيرفر 2 (720p)",
+          "url": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_planeta_channel",
+      "name": "Planeta Channel",
+      "logo": "https://i.imgur.com/XyBKaXI.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_puruwa_tv",
+      "name": "Puruwa TV",
+      "logo": "https://i.imgur.com/CYldC2R.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_alegria_98_5_fm",
+      "name": "Radio Alegria 98.5 FM",
+      "logo": "https://i.imgur.com/N00aS3x.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_america_estereo_guayaquil",
+      "name": "Radio America Estereo Guayaquil",
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_america_estereo_ibarra",
+      "name": "Radio America Estereo Ibarra",
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_america_estereo_quito",
+      "name": "Radio America Estereo Quito",
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_america_estereo_tulcan_614p",
+      "name": "Radio America Estereo Tulcan (614p)",
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_antena_uno_cuenca",
+      "name": "Radio Antena Uno Cuenca",
+      "logo": "https://i.imgur.com/PCN6iZJ.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://tvdatta.com:3578/live/antenaunolive.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_bonita_106_7_fm_la_mana",
+      "name": "Radio Bonita 106.7 FM La Mana",
+      "logo": "https://i.imgur.com/IvZtqyz.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8154/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_cuenca_estereo",
+      "name": "Radio Cuenca Estereo",
+      "logo": "https://i.imgur.com/qZzSOeU.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.servers10.com:8081/8074/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_fantastica_98_9_fm_tulcan",
+      "name": "Radio Fantastica 98.9 FM Tulcan",
+      "logo": "https://i.imgur.com/mpcIbrH.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://190.107.232.9:8082/livestream/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_fm_mundo_quito",
+      "name": "Radio FM Mundo Quito",
+      "logo": "https://i.imgur.com/1nNnYQO.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_la_nueva_97_7_fm_tulcan",
+      "name": "Radio La Nueva 97.7 FM Tulcan",
+      "logo": "https://i.imgur.com/19FN4Lp.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_online_ec",
+      "name": "Radio Online EC",
+      "logo": "https://i.imgur.com/mZUtvkW.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_punto_rojo_89_7_fm_guayaquil",
+      "name": "Radio Punto Rojo 89.7 FM Guayaquil",
+      "logo": "https://i.imgur.com/x98pulH.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_radio_rocafuerte_tv",
+      "name": "Radio Rocafuerte TV",
+      "logo": "https://i.imgur.com/GPoIN7H.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_red_tve_ventanas_432p",
+      "name": "Red TVE Ventanas (432p)",
+      "logo": "https://i.imgur.com/Pzf2ZAW.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://s2.tvdatta.com:3825/live/redtvelive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_rey_tv_canal_39",
+      "name": "REY TV Canal 39",
+      "logo": "https://i.imgur.com/Vsa29Jx.jpeg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8064/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_rtrtv",
+      "name": "RTRTV",
+      "logo": "https://i.imgur.com/dvP2yqB.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv3ecuador.site/hls/stream/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_rts",
+      "name": "RTS",
+      "logo": "https://i.imgur.com/PML8cJA.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a19l/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_rtu",
+      "name": "RTU",
+      "logo": "https://i.imgur.com/1OWvMP4.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a22c/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_rtv_ecuador",
+      "name": "RTV (Ecuador)",
+      "logo": "https://i.imgur.com/DzxGHRZ.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_sono_onda_tv",
+      "name": "Sono Onda TV",
+      "logo": "https://i.imgur.com/HWHeqWY.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.obslivestream.com/sonoondatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_tc_television",
+      "name": "TC Television",
+      "logo": "https://i.imgur.com/okK02EN.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a2bd/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_teleamazonas",
+      "name": "Teleamazonas",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_telerama",
+      "name": "Telerama",
+      "logo": "https://i.imgur.com/whIRrjo.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://play.once.net.ec/telerama/live.tv/538.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_telesucesos",
+      "name": "Telesucesos",
+      "logo": "https://i.imgur.com/D1BBTv8.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD"
+        }
+      ]
+    },
+    {
+      "id": "ec_tv_color_canal_36",
+      "name": "TV Color Canal 36",
+      "logo": "https://i.imgur.com/QJW6khK.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_tv_legislativa",
+      "name": "TV Legislativa",
+      "logo": "https://i.imgur.com/3Y6Lp5l.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_tv_universal_ecuador",
+      "name": "TV Universal Ecuador",
+      "logo": "https://i.imgur.com/TIsk5zN.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_tvc_ecuador",
+      "name": "TVC (Ecuador)",
+      "logo": "https://i.imgur.com/zhdIwlm.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a19k/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_tvoro",
+      "name": "TvOro",
+      "logo": "https://i.imgur.com/9d02qUU.jpeg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.187.0.19:9090/tvusa/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_ucsg_tv",
+      "name": "UCSG TV",
+      "logo": "https://i.imgur.com/ligysaM.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://webcato.laouy.win/canal/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_uebi_tv_online",
+      "name": "UEBI TV Online",
+      "logo": "https://i.imgur.com/Tf0BF2q.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ventaxtv.com:3575/live/uebilive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_uniandes_tv",
+      "name": "UNIANDES TV",
+      "logo": "https://i.imgur.com/1rluyB7.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_unsion_tv",
+      "name": "Unsion TV",
+      "logo": "https://i.imgur.com/HQGBqGU.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_utv_ecuador",
+      "name": "UTV (Ecuador)",
+      "logo": "https://i.imgur.com/KcdrOFh.jpg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.utn.edu.ec/hls/canal1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_vos_y_tv",
+      "name": "Vos y TV",
+      "logo": "https://i.imgur.com/294FDCB.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud37.ecuatel.com/vostv/live/manifest.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_wuan",
+      "name": "Wuan+",
+      "logo": "https://i.imgur.com/pJNx1za.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ec_zaracay_tv",
+      "name": "Zaracay TV",
+      "logo": "https://i.imgur.com/6q0Gp9R.png",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

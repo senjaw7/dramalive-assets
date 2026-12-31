@@ -1,0 +1,441 @@
+{
+  "id": "hk",
+  "name": "HK",
+  "channels": [
+    {
+      "id": "hk_asian_drama",
+      "name": "Asian Drama",
+      "logo": "https://i.imgur.com/wqtN7mH.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_bstv_hong_kong",
+      "name": "BSTV (Hong Kong)",
+      "logo": "https://i.imgur.com/GVYSSgm.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_celestial_classic_movies",
+      "name": "Celestial Classic Movies",
+      "logo": "https://i.imgur.com/1VhXilw.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Acccm",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_celestial_movies_576i",
+      "name": "Celestial Movies (576i)",
+      "logo": "https://i.imgur.com/Mb5ssnu.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_golden_jade",
+      "name": "Golden Jade",
+      "logo": "https://i.imgur.com/lPYxsUr.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_hong_kong_international_business_channel",
+      "name": "Hong Kong International Business Channel",
+      "logo": "https://i.imgur.com/jaIdkbz.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_hoy_76",
+      "name": "HOY 76",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_hoy_77",
+      "name": "HOY 77",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy77",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_hoy_78",
+      "name": "HOY 78",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_hoy_infotainment",
+      "name": "HOY Infotainment",
+      "logo": "https://i.imgur.com/LNokYLQ.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_hoy_tv",
+      "name": "HOY TV",
+      "logo": "https://i.imgur.com/NfVZPTT.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hoytv-live-stream.hoy.tv/ch77/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_jade",
+      "name": "Jade",
+      "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_mei_ah_movie_channel",
+      "name": "Mei Ah Movie Channel",
+      "logo": "https://i.imgur.com/laGiFM1.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_newsworld",
+      "name": "NewsWorld",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/2e3bf0d9-3ca6-4f65-b1d4-f180ef725d96/NewsWorld_logo_dark_-_Angela_Chan.png",
+      "group": "Poland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_now_baogu_movies",
+      "name": "now Baogu Movies",
+      "logo": "https://i.imgur.com/3BnztrM.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_now_baogu_superstars",
+      "name": "now Baogu Superstars",
+      "logo": "https://i.imgur.com/d2atGOi.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_now_chinese_drama_channel",
+      "name": "now Chinese Drama Channel",
+      "logo": "https://i.imgur.com/yNPdhWu.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_pearl",
+      "name": "Pearl",
+      "logo": "https://i.imgur.com/UPdcMkW.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://27.41.251.17:1080/hls/568/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_pet_club_tv",
+      "name": "Pet Club TV",
+      "logo": "https://i.imgur.com/ykPNNwQ.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_phoenix_chinese_channel",
+      "name": "Phoenix Chinese Channel",
+      "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_phoenix_infonews_channel",
+      "name": "Phoenix InfoNews Channel",
+      "logo": "https://i.imgur.com/mt4h3VO.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_rthk_tv_31",
+      "name": "RTHK TV 31",
+      "logo": "https://i.imgur.com/kf818kM.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_rthk_tv_32",
+      "name": "RTHK TV 32",
+      "logo": "https://i.imgur.com/MXLuUoU.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_rthk_tv_33",
+      "name": "RTHK TV 33",
+      "logo": "https://i.imgur.com/2MProun.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_rthk_tv_34",
+      "name": "RTHK TV 34",
+      "logo": "https://i.imgur.com/Kq5A6Qn.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_rthk_tv_35",
+      "name": "RTHK TV 35",
+      "logo": "https://i.imgur.com/FQmNKDS.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_thrill",
+      "name": "Thrill",
+      "logo": "https://i.imgur.com/Y282owj.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_viutv_1080i",
+      "name": "ViuTV (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hk_viutvsix",
+      "name": "ViuTVsix",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png",
+      "group": "Hong Kong",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

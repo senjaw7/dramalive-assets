@@ -1,0 +1,306 @@
+{
+  "id": "ph",
+  "name": "PH",
+  "channels": [
+    {
+      "id": "ph_abante_news_tv",
+      "name": "Abante News TV",
+      "logo": "https://i.imgur.com/1h0XQlb.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_anc",
+      "name": "ANC",
+      "logo": "https://i.imgur.com/odwRbRk.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tinyurl.com/ANCPinoy",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_bilyonaryo_news_channel",
+      "name": "Bilyonaryo News Channel",
+      "logo": "https://i.imgur.com/iTH9Z0j.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_cctn_47",
+      "name": "CCTN 47",
+      "logo": "https://i.imgur.com/IFpAmvW.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_cine_mo",
+      "name": "Cine Mo!",
+      "logo": "https://i.imgur.com/rGAOD3f.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_cltv_36",
+      "name": "CLTV 36",
+      "logo": "https://i.imgur.com/2fGhl7q.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_gma_tv",
+      "name": "GMA TV",
+      "logo": "https://i.imgur.com/cGvKkQy.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoLvT86fM74ocVChyFS93HUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001214&contentid=ch00000000000000001214&videoid=ch00000090990000001093&recommendtype=0&userid=1084724632836&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FGE3OISG4KGXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_hope_channel_philippines",
+      "name": "Hope Channel Philippines",
+      "logo": "https://i.imgur.com/LB2vmMt.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jstre.am/live/jsl:nX5eC7gQvZb.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_inc_radio",
+      "name": "INC Radio",
+      "logo": "https://i.imgur.com/y2Nrr68.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_inc_tv",
+      "name": "INC TV",
+      "logo": "https://i.imgur.com/iC11uWK.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_living_asia_channel",
+      "name": "Living Asia Channel",
+      "logo": "https://i.imgur.com/q3UToRM.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_mindanow_network",
+      "name": "Mindanow Network",
+      "logo": "https://i.imgur.com/xBlYirh.jpeg",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_myx",
+      "name": "Myx",
+      "logo": "https://i.imgur.com/pbHuUuV.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tinyurl.com/MYXTVPH",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_premier_sports",
+      "name": "Premier Sports",
+      "logo": "https://i.imgur.com/BURPHzI.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_premier_sports_2",
+      "name": "Premier Sports 2",
+      "logo": "https://i.imgur.com/UQeXWd2.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_rptv",
+      "name": "RPTV",
+      "logo": "https://i.imgur.com/ZgSEwq9.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://136.158.97.2:6610/001/2/ch00000090990000001094/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BplioRPAB6XCf%2FrlkX7xxQZytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001215&contentid=ch00000000000000001215&videoid=ch00000090990000001094&recommendtype=0&userid=1177699247918&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=YBHPP0KWBIFXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_smni",
+      "name": "SMNI",
+      "logo": "https://i.imgur.com/9QhVnqY.jpg",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.kdlc.click/hls/0/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_tagalized_movie_channel",
+      "name": "Tagalized Movie Channel",
+      "logo": "https://i.imgur.com/jr9Qm2M.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://136.239.159.20:6610/001/2/ch00000090990000001080/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrHx%2Fyl86rMkFVqtHp1NtQIytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001153&contentid=ch00000000000000001153&videoid=ch00000090990000001080&recommendtype=0&userid=1123674387331&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=OWFM2G9EILPXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_tap_sports",
+      "name": "TAP Sports",
+      "logo": "https://i.imgur.com/4GmuJMD.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ph_tv5_philippines",
+      "name": "TV5 (Philippines)",
+      "logo": "https://i.imgur.com/g3Q1qLK.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://136.239.158.30:6610/001/2/ch00000090990000001088/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Boh0xOsaoSFLqA0PEh9gVjiytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001213&contentid=ch00000000000000001213&videoid=ch00000090990000001088&recommendtype=0&userid=1150006064464&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=J62NMXIGLTMXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

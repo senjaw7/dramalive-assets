@@ -1,0 +1,81 @@
+{
+  "id": "bh",
+  "name": "البحرين",
+  "channels": [
+    {
+      "id": "bh_bahrain_international",
+      "name": "Bahrain International",
+      "logo": "https://i.imgur.com/t6Lmntr.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bh_bahrain_quran",
+      "name": "Bahrain Quran",
+      "logo": "https://i.imgur.com/er5hOK4.png",
+      "group": "Bahrain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bh_bahrain_sports_1",
+      "name": "Bahrain Sports 1",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "group": "Bahrain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bh_bahrain_sports_2",
+      "name": "Bahrain Sports 2",
+      "logo": "https://i.imgur.com/ZkuZmIo.png",
+      "group": "Bahrain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bh_bahrain_tv",
+      "name": "Bahrain TV",
+      "logo": "https://i.imgur.com/LTD0jIm.png",
+      "group": "Bahrain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

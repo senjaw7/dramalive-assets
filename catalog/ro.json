@@ -1,0 +1,3748 @@
+{
+  "id": "ro",
+  "name": "RO",
+  "channels": [
+    {
+      "id": "ro_acasa",
+      "name": "Acasa",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Acasa_2022_flat.png/960px-Acasa_2022_flat.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8002/play/a024/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_acasa_gold",
+      "name": "Acasa Gold",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/fb/Acasa_Gold_2022.svg/revision/latest/scale-to-width-down/512",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8002/play/a026/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_acces_direct",
+      "name": "Acces Direct",
+      "logo": "https://assets.antenaplay.ro/2026/05/07/BBOXtLtkSKfKAK5pSBag.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_agro_tv_romania",
+      "name": "Agro TV (Romania)",
+      "logo": "https://i.imgur.com/S7X1PiC.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_alba_carolina_tv",
+      "name": "Alba Carolina TV",
+      "logo": "https://i.imgur.com/RyOsV0g.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_aleph_business_1280p",
+      "name": "Aleph Business (1280p)",
+      "logo": "https://i.imgur.com/IqvZBeo.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_aleph_news",
+      "name": "Aleph News",
+      "logo": "https://i.imgur.com/qPRQZMI.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_alfa_omega_tv",
+      "name": "Alfa Omega TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/e3/Aotv_logo_svg.svg/revision/latest/scale-to-width-down/512",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_angelus_tv",
+      "name": "Angelus TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.angelustv.ro/hls/angelustv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antena_1_romania_hd",
+      "name": "Antena 1 (Romania) HD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/47/Antena_1_2022.svg/revision/latest?cb=20221028125414",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antena_3_cnn_hd_1080i",
+      "name": "Antena 3 CNN HD (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antena_3_constanta",
+      "name": "Antena 3 Constanta",
+      "logo": "https://antena3constanta.ro/wp-content/uploads/2025/08/ant3-logonn.jpg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antena_3_suceava_576i",
+      "name": "Antena 3 Suceava (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/65/Antena_3_Suceava_slogan.svg/revision/latest/scale-to-width-down/1000?cb=20240522203102",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://livestream.a3sv.ro/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antena_international",
+      "name": "Antena International",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/38/Antena_Interna%C8%9Bional_2022.png/revision/latest/scale-to-width-down/512",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antena_monden",
+      "name": "Antena Monden",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/01/Antena_Monden_2022.png/revision/latest/scale-to-width-down/300",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antena_stars_hd_1080i",
+      "name": "Antena Stars HD (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antenaplay_events",
+      "name": "AntenaPlay Events",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_antenasport",
+      "name": "AntenaSport",
+      "logo": "https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_ardeal_tv",
+      "name": "Ardeal TV",
+      "logo": "https://i.imgur.com/5XwtFKd.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kick.n4ri.xyz/ardealtv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_arges_tv",
+      "name": "Arges TV",
+      "logo": "https://i.imgur.com/qufz6nk.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_as_tv_romania",
+      "name": "AS TV (Romania)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://s2.netstreaming.eu/astv.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_atomic_academy_tv",
+      "name": "Atomic Academy TV",
+      "logo": "https://i.imgur.com/ZbrDIbZ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://atomic.streamnet.ro/academia.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_atomic_tv",
+      "name": "Atomic TV",
+      "logo": "https://i.imgur.com/O4uI0Uy.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://atomic.streamnet.ro/atomictv.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_b1_hd_1080i",
+      "name": "B1 HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/B1_TV_logo.svg/960px-B1_TV_logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_balcan_music_tv_576i",
+      "name": "Balcan Music TV (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_banat_tv",
+      "name": "Banat TV",
+      "logo": "https://i.imgur.com/yVsocid.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://www.btv.ro/hls/banat-tv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_beauty_on_576i",
+      "name": "Beauty ON (576i)",
+      "logo": "https://static.cinemagia.ro/img/tv_station/beauty-on.jpg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8002/play/bautyon_hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_bihor_tv",
+      "name": "Bihor TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://bihor-tv.ro/hls/bihortv.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_bollywood_classic_romania",
+      "name": "Bollywood Classic Romania",
+      "logo": "https://i.imgur.com/ugPo6ca.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_bollywood_hd_russia",
+      "name": "Bollywood HD Russia",
+      "logo": "https://i.imgur.com/scDKOLS.png",
+      "group": "Russia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_bucovina_tv_576i",
+      "name": "Bucovina TV (576i)",
+      "logo": "https://i.imgur.com/6klhXxp.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://www.bucovinatv.ro/proxy/video/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_chefi_la_cutite",
+      "name": "Chefi la cutite",
+      "logo": "https://assets.antenaplay.ro/2026/11/04/G8N7skUwdPOXMI5hwmDm.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_chefi_ro",
+      "name": "Chefi.ro",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_chefi_ro_hd_1080i",
+      "name": "Chefi.ro HD (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_christmas_magic",
+      "name": "Christmas Magic",
+      "logo": "https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_cinemaraton",
+      "name": "CineMaraton",
+      "logo": "https://i.imgur.com/BY8UZa0.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_cinemaraton_plus_1080i",
+      "name": "Cinemaraton Plus (1080i)",
+      "logo": "https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_cinethronix",
+      "name": "Cinethronix",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/dd/Cinethronix.svg/revision/latest?cb=20220925082736",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a00o/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_cinewow_576i",
+      "name": "CineWow (576i)",
+      "logo": "https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_columna_tv",
+      "name": "Columna TV",
+      "logo": "https://i.imgur.com/C5dIgsc.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamnet.pro/columnatv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_comedy_central_romania_576i",
+      "name": "Comedy Central (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_comedy_play_576i",
+      "name": "Comedy Play (576i)",
+      "logo": "https://i.imgur.com/6kAeVOk.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_credo_tv",
+      "name": "Credo TV",
+      "logo": "https://i.imgur.com/RD4TgcM.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_crime_investigation_romania",
+      "name": "Crime + Investigation (Romania)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_deparinti_ro",
+      "name": "DeParinti.ro",
+      "logo": "https://assets.antenaplay.ro/2023/11/21/EO57SfnF8caVPEaQFs4Z.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_24",
+      "name": "Digi 24",
+      "logo": "https://i.imgur.com/qmRnD0M.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_24_hd_1080i",
+      "name": "Digi 24 HD (1080i)",
+      "logo": "https://i.imgur.com/qmRnD0M.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_animal_world_hd_1080i",
+      "name": "Digi Animal World HD (1080i)",
+      "logo": "https://i.imgur.com/LUvGjAz.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444178",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_life_hd_1080i",
+      "name": "Digi Life HD (1080i)",
+      "logo": "https://i.imgur.com/YhKpUkd.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444180",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_sport_1_576i",
+      "name": "Digi Sport 1 (576i)",
+      "logo": "https://i.imgur.com/5zMxDYq.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_sport_1_hd_1080i",
+      "name": "Digi Sport 1 HD (1080i)",
+      "logo": "https://i.imgur.com/5zMxDYq.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_sport_2_576i",
+      "name": "Digi Sport 2 (576i)",
+      "logo": "https://i.imgur.com/KWDUi3v.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_sport_2_hd_1080i",
+      "name": "Digi Sport 2 HD (1080i)",
+      "logo": "https://i.imgur.com/KWDUi3v.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_sport_3_576i",
+      "name": "Digi Sport 3 (576i)",
+      "logo": "https://i.imgur.com/T1ci5UK.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_sport_3_hd_1080i",
+      "name": "Digi Sport 3 HD (1080i)",
+      "logo": "https://i.imgur.com/T1ci5UK.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_sport_4_1080i",
+      "name": "Digi Sport 4 (1080i)",
+      "logo": "https://i.imgur.com/Knj9I6f.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_digi_world_hd_1080i",
+      "name": "Digi World HD (1080i)",
+      "logo": "https://i.imgur.com/pGICS9K.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444179",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_disco_mix",
+      "name": "Disco Mix",
+      "logo": "https://www.discomix.ro/wp-content/uploads/2023/03/Disco-Mix-1.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8002/play/a07w/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_discovery_channel_romania_576i",
+      "name": "Discovery Channel (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_discovery_channel_romania_hd_1080i",
+      "name": "Discovery Channel (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_disney_channel_romania_576i",
+      "name": "Disney Channel (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_disney_junior_romania_576i",
+      "name": "Disney Junior (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_diva_1080i",
+      "name": "Diva (1080i)",
+      "logo": "https://i.imgur.com/bgBZgW0.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_diva_sd_576i",
+      "name": "Diva SD (576i)",
+      "logo": "https://i.imgur.com/bgBZgW0.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_dotto_tv",
+      "name": "Dotto TV",
+      "logo": "https://i.imgur.com/pfs882Z.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.dottotv.ro/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_duck_tv",
+      "name": "Duck TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8002/play/a014/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_e_romania_hd_1080i",
+      "name": "E! (Romania) HD (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/ef/E%21_2022_%28Scarlet%29.svg/revision/latest?cb=20260709150437",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_emi_tv_576i",
+      "name": "EMI TV (576i)",
+      "logo": "https://i.imgur.com/B5zssCz.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_etno_tv",
+      "name": "Etno TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/ec/ETNOTV.svg/revision/latest?cb=20240313112928",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_euronews_romania",
+      "name": "Euronews Romania",
+      "logo": "https://i.imgur.com/jUOVUXt.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_exploris_576i",
+      "name": "Exploris (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f7/Exploris.svg/revision/latest?cb=20230326105845",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://89.38.8.130:39419",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_favorit_tv",
+      "name": "Favorit TV",
+      "logo": "https://i.imgur.com/sTy4FHs.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_favorit_tv2_1080i",
+      "name": "Favorit TV2 (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8002/play/a00o/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_film_now_576i",
+      "name": "Film Now (576i)",
+      "logo": "https://i.imgur.com/sSoRvGz.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_film_now_hd_1080i",
+      "name": "Film Now HD (1080i)",
+      "logo": "https://i.imgur.com/sSoRvGz.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_food_network_romania_576i",
+      "name": "Food Network (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_gorj_tv",
+      "name": "Gorj TV",
+      "logo": "https://gorjtv.ro/wp-content/uploads/2017/05/logo-site-gorjtv.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_h_t_music_channel_576i",
+      "name": "H!t Music Channel (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a01e/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_happy_channel_hd_1080i",
+      "name": "Happy Channel HD (1080i)",
+      "logo": "https://i.imgur.com/kpFaiku.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hbo_romania_576i",
+      "name": "HBO (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hbo_romania_hd_1080i",
+      "name": "HBO (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hbo_2_romania_576i",
+      "name": "HBO 2 (Romania) (576i)",
+      "logo": "https://i.imgur.com/53mBgZI.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hbo_2_romania_hd_1080i",
+      "name": "HBO 2 (Romania) HD (1080i)",
+      "logo": "https://i.imgur.com/53mBgZI.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hbo_3_romania_576i",
+      "name": "HBO 3 (Romania) (576i)",
+      "logo": "https://i.imgur.com/3QIHh2V.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hbo_3_romania_hd_1080i",
+      "name": "HBO 3 (Romania) HD (1080i)",
+      "logo": "https://i.imgur.com/3QIHh2V.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hd365_tv",
+      "name": "HD365 TV",
+      "logo": "https://i.imgur.com/2cLx4ja.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://s2.netstreaming.eu/hd365.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hgtv_romania_576i",
+      "name": "HGTV (Romania) (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HGTV_2015_Blue.svg/revision/latest?cb=20170704124128",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_history_romania_576i",
+      "name": "History (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a08t/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_history_romania_hd_1080i",
+      "name": "History (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hora_tv_576i",
+      "name": "Hora TV (576i)",
+      "logo": "https://i.imgur.com/YwNxANn.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a02f/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_hunedoara_1",
+      "name": "Hunedoara 1",
+      "logo": "https://i.imgur.com/9bz15ad.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://netstreaming.eu/hd1.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_iasitv_life",
+      "name": "IasiTV Life",
+      "logo": "https://i.imgur.com/HY7EL5e.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.streambox.ro/hls/itv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_impact_tv_romania",
+      "name": "Impact TV (Romania)",
+      "logo": "https://tvimpact.ro/impact-logo.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.tvimpact.ro:8088/hevc/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://tvimpact.ro/"
+        }
+      ]
+    },
+    {
+      "id": "ro_impact_tv_2",
+      "name": "Impact TV 2",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwL2-8r1l1NDdmA6jkZYvHxPFrsIA7a8m-XdSpwC6Z&s=10",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://online.tvimpact.live/hls/impact_tv2.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_impact_tv_dance",
+      "name": "Impact TV Dance",
+      "logo": "https://ritsatv.ru/files/poster/medium/900491.webp",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://online.tvimpact.live/hls/dancetv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_impact_tv_manele",
+      "name": "Impact TV Manele",
+      "logo": "https://i.imgur.com/4JdnUAd.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://online.tvimpact.live/hls/impact_tv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_in_puii_mei",
+      "name": "In Puii Mei",
+      "logo": "https://assets.antenaplay.ro/2026/05/07/aUyRzOHx0tkHM6SXjA9K.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_inedit_tv",
+      "name": "Inedit TV",
+      "logo": "https://i.imgur.com/HcFpNwA.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_info_hd_576i",
+      "name": "Info HD (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://netstreaming.eu/InfoHd.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_informatia_tv",
+      "name": "Informatia TV",
+      "logo": "https://i.imgur.com/P1ZbVRg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_insula_non_stop_576i",
+      "name": "Insula non stop (576i)",
+      "logo": "https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_intermedia_tv",
+      "name": "Intermedia TV",
+      "logo": "https://i.imgur.com/cNXM4Mu.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live.intermediatv.ro/ram/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_iroast",
+      "name": "iRoast",
+      "logo": "https://assets.antenaplay.ro/2026/05/07/1CKR5EoJo1qeSZCe9lkT.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_iumor",
+      "name": "iUmor",
+      "logo": "https://assets.antenaplay.ro/2026/05/07/pB32HtJzC1i0xlH75Rb0.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_jimjam_romania_576i",
+      "name": "JimJam (Romania) (576i)",
+      "logo": "https://i.imgur.com/ODhkYyx.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_job_tv",
+      "name": "JOB TV",
+      "logo": "https://i.imgur.com/UzcZNe3.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jobtvserver.eu/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_kanal_d_romania",
+      "name": "Kanal D (Romania)",
+      "logo": "https://i.imgur.com/15ILp0P.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream1.kanald.ro/iphone/knd-live.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_kanal_d_romania_hd_1080i",
+      "name": "Kanal D (Romania) HD (1080i)",
+      "logo": "https://i.imgur.com/15ILp0P.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_kanal_d2_1080i",
+      "name": "Kanal D2 (1080i)",
+      "logo": "https://i.imgur.com/0SMSIm9.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream2.kanald.ro/iphone/knd2-live.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_kanal_d2_hd_1080i",
+      "name": "Kanal D2 HD (1080i)",
+      "logo": "https://i.imgur.com/0SMSIm9.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_kapital_tv_576i",
+      "name": "Kapital TV (576i)",
+      "logo": "https://i.imgur.com/Q1PYwkZ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_kiss_tv",
+      "name": "Kiss TV",
+      "logo": "https://i.imgur.com/NKfVymH.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_light_channel_romania",
+      "name": "Light Channel (Romania)",
+      "logo": "https://i.imgur.com/S3Fbf8T.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_like_gecko_chrome_130_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_romania_national_geographic_wild_romania",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Romania\",National Geographic Wild (Romania)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": "https://cool-tv.net/"
+        }
+      ]
+    },
+    {
+      "id": "ro_like_gecko_chrome_131_0_0_0_safari_537_36_group_title_romania_protv_news",
+      "name": "like Gecko) Chrome/131.0.0.0 Safari/537.36\" group-title=\"Romania\",PROTV News",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/85/Pro_TV_News_%282017%29.png/revision/latest?cb=20171005155753",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "referrer": "https://www.voyo.ro"
+        }
+      ]
+    },
+    {
+      "id": "ro_like_gecko_chrome_155_0_0_0_safari_537_36_edg_155_0_0_0_group_title_romania_antena_3_cnn",
+      "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0\" group-title=\"Romania\",Antena 3 CNN",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live3vox.antenaplay.ro/a3free/a3free.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_looloo_kids_tv",
+      "name": "LooLoo Kids TV",
+      "logo": "https://tv.loolookids.com/assets/identity/logo.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a08v/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_m9tv_romania_576i",
+      "name": "M9TV Romania (576i)",
+      "logo": "https://i.imgur.com/hRBNoVD.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://netstreaming.eu/m9tv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_magic_tv_romania",
+      "name": "Magic TV (Romania)",
+      "logo": "https://i.imgur.com/9izrr4d.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_magic_tv_romania_hd_1080i",
+      "name": "Magic TV (Romania) HD (1080i)",
+      "logo": "https://i.imgur.com/9izrr4d.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_maria_tv_576i",
+      "name": "Maria TV (576i)",
+      "logo": "https://i.ibb.co/yFWsxNc/channels4-profile.jpg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444196",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_marosvasarhelyi_radio_romania",
+      "name": "Marosvasarhelyi Radio Romania",
+      "logo": "https://www.marosvasarhelyiradio.ro/wp-content/uploads/2019/03/radio-logo-white.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream3.srr.ro/live/radio-muresm/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_mditv_576i",
+      "name": "mditv (576i)",
+      "logo": "https://mditv.ro/wp-content/uploads/2025/02/LOGO_MDITV-3.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a01p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_medicool_tv",
+      "name": "MediCOOL TV",
+      "logo": "https://i.imgur.com/Xe7x1k2.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch1/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_medika_tv",
+      "name": "Medika TV",
+      "logo": "https://www.medikatv.ro/wp-content/uploads/2023/08/logo-medikatv.jpg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_metropola_tv",
+      "name": "Metropola TV",
+      "logo": "https://i.imgur.com/Gzq05v8.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_minimax_romania_576i",
+      "name": "Minimax (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/b/ba/Minimax_2021.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_mireasa",
+      "name": "Mireasa",
+      "logo": "https://i.imgur.com/k0VO0LH.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        },
+        {
+          "label": "سيرفر 2 (480p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_mireasa_extra",
+      "name": "Mireasa Extra",
+      "logo": "https://i.imgur.com/4NHO9BM.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "rtmp://stream1.antenaplay.ro/live/MireasaExtra",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_misa_tv",
+      "name": "MISA TV",
+      "logo": "https://i.imgur.com/2RxQNm6.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_misa_tv_czech_576i",
+      "name": "MISA TV Czech (576i)",
+      "logo": "https://i.imgur.com/2RxQNm6.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_misa_tv_english_576i",
+      "name": "MISA TV English (576i)",
+      "logo": "https://i.imgur.com/2RxQNm6.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_misa_tv_hungarian_576i",
+      "name": "MISA TV Hungarian (576i)",
+      "logo": "https://i.imgur.com/2RxQNm6.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_mooz_dance_hd",
+      "name": "Mooz Dance HD",
+      "logo": "https://i.imgur.com/aX70RD2.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://91.235.165.117:8001/play/a07s/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_mooz_hits",
+      "name": "Mooz Hits",
+      "logo": "https://i.imgur.com/GwATd3Y.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a06g/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_mooz_ro",
+      "name": "Mooz Ro!",
+      "logo": "https://i.imgur.com/Ft24x5T.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a06f/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_muscel_tv",
+      "name": "Muscel TV",
+      "logo": "https://i.ibb.co/Bq9CHyn/Musceltv1.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamnet.pro/musceltv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_music_channel_sd_576i",
+      "name": "Music Channel SD (576i)",
+      "logo": "https://i.imgur.com/nadVCxM.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "http://91.235.165.117:8001/play/a01u/index.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nasul_tv",
+      "name": "Nasul TV",
+      "logo": "https://i.imgur.com/MoguWme.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.nasul.tv/live/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_national_24_plus",
+      "name": "National 24 Plus",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/26/National_24_Plus_TV.svg/revision/latest/scale-to-width-down/1000?cb=20250202201124",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_national_geographic_romania_576i",
+      "name": "National Geographic (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_national_geographic_romania_hd_1080i",
+      "name": "National Geographic (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_national_geographic_wild_romania_hd_1080i",
+      "name": "National Geographic Wild (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_national_tv",
+      "name": "National TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/National_TV_2025.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_national_tv2_1080i",
+      "name": "National TV2 (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a8/National_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611184456",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8002/play/a098/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nba_antenaplay",
+      "name": "NBA AntenaPlay",
+      "logo": "https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_ncn",
+      "name": "NCN",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c3/NCN.svg/revision/latest/scale-to-width-down/1000?cb=20191223182658",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nhl_antenaplay",
+      "name": "NHL AntenaPlay",
+      "logo": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nick_jr_romania_576i",
+      "name": "Nick Jr. (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a038/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nickelodeon_romania_576i",
+      "name": "Nickelodeon (Romania) (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a05z/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nicktoons_romania",
+      "name": "Nicktoons (Romania)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/71/NickToons_US_2023_Splat_Variant.png/revision/latest?cb=20251214221939",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8001/play/a061/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nostalgia_tv",
+      "name": "Nostalgia TV",
+      "logo": "https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_nova_tv_brasov",
+      "name": "Nova TV Brasov",
+      "logo": "https://i.imgur.com/33Vn0Ij.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://novapress.ro:2022/live/nova/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_observator_news",
+      "name": "Observator News",
+      "logo": "https://i.imgur.com/f6xEIAr.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_orizont_tv_576i",
+      "name": "Orizont TV (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8b/Orizont_TV.svg/revision/latest/scale-to-width-down/1000?cb=20241219232954",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_party_mix_hd",
+      "name": "Party Mix HD",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_comedy",
+      "name": "Prima Comedy",
+      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444022",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_news",
+      "name": "Prima News",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prima_News_logo_2022.svg/1280px-Prima_News_logo_2022.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_sport_1",
+      "name": "Prima Sport 1",
+      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8001/play/a07x/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_sport_2",
+      "name": "Prima Sport 2",
+      "logo": "https://i.imgur.com/hROcepe.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8001/play/a07y/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_sport_3",
+      "name": "Prima Sport 3",
+      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/9/9a/Prima_Sport_3_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205122802",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8001/play/a07z/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_sport_4",
+      "name": "Prima Sport 4",
+      "logo": "https://i.imgur.com/lqaIIhc.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8001/play/a080/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_sport_5_hd",
+      "name": "Prima Sport 5 HD",
+      "logo": "https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_prima_tv_romania_hd",
+      "name": "Prima TV (Romania) HD",
+      "logo": "https://i.imgur.com/p2umWAT.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_pro_arena_hd",
+      "name": "Pro Arena HD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/PRO_Arena_Logo_%282022-present%29.svg/960px-PRO_Arena_Logo_%282022-present%29.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://91.235.165.117:8001/play/a082/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_pro_cinema_576i",
+      "name": "Pro Cinema (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/porkynema/usergenrnd0ek16ane0rfkew4l.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_pro_tv_hd",
+      "name": "PRO TV HD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://91.235.165.117:8001/play/a08s/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_profi_24_tv",
+      "name": "PROFI 24 TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Profi_24_TV.png/revision/latest?cb=20251020190432",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.ro24tv.ro/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_quantum_tv",
+      "name": "Quantum TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/05/Quantum.jpg/revision/latest?cb=20241116163233",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://vs2140.vcdn.biz/0ca68e9e27bff1ff8d23519b5d9acbfe_megogo/live/hls/b/700_2490_4000/u_sid/0/o/190218421/rsid/0ad6062a-da94-4998-9598-08eece834674/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.66*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid9102974610344929476-b2490000.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_qub_tv",
+      "name": "Qub TV",
+      "logo": "https://i.imgur.com/GvyF2Wh.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_radio_fx_net",
+      "name": "Radio Fx Net",
+      "logo": "https://radiofxnet.ro/wp-content/uploads/2021/03/cropped-cropped-cropped-cropped-Radio_FX_Net_logo-1-1.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_radio_romania_3net",
+      "name": "Radio Romania 3Net",
+      "logo": "https://www.radio3net.ro/img/logos/logo_3.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://media.3netmedia.ro/hls/stream.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_radio_romania_antena_satelor",
+      "name": "Radio Romania Antena Satelor",
+      "logo": "https://www.antenasatelor.ro/templates/default/images/custom/logo-main.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_radio_romania_iasi",
+      "name": "Radio Romania Iasi",
+      "logo": "https://www.radioiasi.ro/wp-content/themes/radioiasi/images/custom/logo-iasi.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_radio_romania_oltenia_craiova",
+      "name": "Radio Romania Oltenia-Craiova",
+      "logo": "https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_radio_romania_targu_mures",
+      "name": "Radio Romania Targu Mures",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mures/fb_cover.jpg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_radio_zu",
+      "name": "Radio ZU",
+      "logo": "https://radiozu.ro/img/logo-zu.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_rapsodia_tv",
+      "name": "Rapsodia TV",
+      "logo": "https://i.imgur.com/mwMG7BB.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://hls02ns.antenaplay.ro/hls/rapsoida-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_realitatea_plus",
+      "name": "Realitatea Plus",
+      "logo": "https://i.imgur.com/kqEPVPk.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_realitatea_sportiva",
+      "name": "Realitatea Sportiva",
+      "logo": "https://i.imgur.com/BaEyZto.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_realitatea_star_576i",
+      "name": "Realitatea Star (576i)",
+      "logo": "https://i.imgur.com/bNdpyAZ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_republikanews_tv",
+      "name": "RepublikaNews TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_rock_tv_romania",
+      "name": "Rock TV (Romania)",
+      "logo": "https://i.imgur.com/VB88A5V.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_roman_tv",
+      "name": "Roman TV",
+      "logo": "https://i.imgur.com/oVeuIY5.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_romania_tv",
+      "name": "Romania TV",
+      "logo": "https://i.imgur.com/ZIfEp5I.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_romantic_fm_576i",
+      "name": "Romantic FM (576i)",
+      "logo": "https://assets.antenaplay.ro/2023/08/16/u0AuO3YCe1bdz3xSHgeK.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_salajeanul_info",
+      "name": "Salajeanul INFO",
+      "logo": "https://i.imgur.com/IoSqOH7.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_sangeorz_tv",
+      "name": "Sangeorz TV",
+      "logo": "https://sangeorztv.ro/wp-content/uploads/2025/12/sangeorz-tv-3.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_sapte_tv",
+      "name": "Sapte TV",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest?cb=20261224192551",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_sens_tv_576i",
+      "name": "Sens TV (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_skyshowtime_1_1080i",
+      "name": "SkyShowtime 1 (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_skyshowtime_2_1080i",
+      "name": "SkyShowtime 2 (1080i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_smart_radio",
+      "name": "Smart Radio",
+      "logo": "https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_smart_tv_576i",
+      "name": "Smart TV (576i)",
+      "logo": "https://i.imgur.com/3QUH7WS.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_sperantatv",
+      "name": "SperantaTV",
+      "logo": "https://i.imgur.com/KUyqQCX.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jstre.am/live/jsl:2gNjpghXRLE.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_sport_extra",
+      "name": "Sport Extra",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.165.117:8001/play/a087/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_sport_total_fm_576i",
+      "name": "Sport Total FM (576i)",
+      "logo": "https://sptfm.ro/wp-content/uploads/2021/05/logo-sport-total-fm-01.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://livesptfm.com/SPTFM/Live/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_super_tv_romania",
+      "name": "Super TV (Romania)",
+      "logo": "https://i.imgur.com/pzxUE0O.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://iptv.supertv.ro:8000/play/a001/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_taraf_tv",
+      "name": "Taraf TV",
+      "logo": "https://i.imgur.com/0iuwjbK.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tele7abc_hd",
+      "name": "Tele7ABC HD",
+      "logo": "https://i.imgur.com/CheqyWH.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.tele7abc.ro/hls/stream/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tele7music_576i",
+      "name": "Tele7music (576i)",
+      "logo": "https://i.imgur.com/11b5W8u.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.tele7music.ro/hls/stream/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_telem_botosani",
+      "name": "TeleM Botosani",
+      "logo": "https://i.imgur.com/3EZ8CmJ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_telemoldova",
+      "name": "TeleMoldova +",
+      "logo": "https://i.imgur.com/8z0zLjw.jpeg",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vdo.ssl-stream.com:3247/stream/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_telestar1",
+      "name": "Telestar1",
+      "logo": "https://i.imgur.com/BTKh5ef.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dvb.tennet.ro/mobile_tv/telestar.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tequila_music_tv",
+      "name": "Tequila Music TV",
+      "logo": "https://tequilamusic.net/imagini/tv-logo.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.tequilamusic.net/hls/tequila_tv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tezaur_tv_romania",
+      "name": "Tezaur TV (Romania)",
+      "logo": "https://i.imgur.com/t5eDZxU.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a091/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_timeless_dizi_channel_576i",
+      "name": "Timeless Dizi Channel (576i)",
+      "logo": "https://i.imgur.com/s3Sqd4L.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tlc_romania_576i",
+      "name": "TLC (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a08f/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_traditional_tv",
+      "name": "Traditional TV",
+      "logo": "https://i.ibb.co/G5bNH48/Traditional-TV-HD.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tralala_dsn",
+      "name": "TraLaLa DSN",
+      "logo": "https://tralaladsn.ro/assets/identity/logo.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tralala_tv",
+      "name": "TraLaLa TV",
+      "logo": "https://i.imgur.com/xJBMnjy.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_travel_mix",
+      "name": "Travel Mix",
+      "logo": "https://i.imgur.com/4dMeEQO.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_travel_mix_4k_576i",
+      "name": "Travel Mix 4K (576i)",
+      "logo": "https://i.imgur.com/Ga0bjZP.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (4K)",
+          "url": "http://91.235.165.117:8001/play/a08c/index.m3u8",
+          "quality": "4K",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_trinitas_tv_576i",
+      "name": "Trinitas TV (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/9/91/Trinitas_TV_%282018%29.svg/revision/latest?cb=20210506192259",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tv_arad_576i",
+      "name": "TV Arad (576i)",
+      "logo": "https://i.imgur.com/4yZV72X.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tv_as_romania",
+      "name": "TV AS (Romania)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tv_buzau",
+      "name": "TV Buzau",
+      "logo": "https://i.imgur.com/GhFmUVO.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://78.96.33.89:8080",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tv_paprika_romania_576i",
+      "name": "TV Paprika (Romania) (576i)",
+      "logo": "https://i.imgur.com/3fuXBHT.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tv_se_576i",
+      "name": "TV SE (576i)",
+      "logo": "https://i.imgur.com/r4zKU1e.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a00p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tv_sud",
+      "name": "TV SUD",
+      "logo": "https://i.imgur.com/m3Slmbe.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream2.live-stream.ro/WebRTCApp/streams/118334672595255049029831.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tv1_romania_576i",
+      "name": "TV1 (Romania) (576i)",
+      "logo": "https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://netstreaming.eu/tv1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvplus_suceava",
+      "name": "TVPlus Suceava",
+      "logo": "https://i.imgur.com/f4fzoLe.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_1",
+      "name": "TVR 1",
+      "logo": "https://i.imgur.com/CcUX1gB.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_1_hd_1080i",
+      "name": "TVR 1 HD (1080i)",
+      "logo": "https://i.imgur.com/CcUX1gB.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_2",
+      "name": "TVR 2",
+      "logo": "https://i.imgur.com/mKouHIZ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_2_hd_1080i",
+      "name": "TVR 2 HD (1080i)",
+      "logo": "https://i.imgur.com/mKouHIZ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_3",
+      "name": "TVR 3",
+      "logo": "https://i.imgur.com/yHCuTap.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_3_hd_1080i",
+      "name": "TVR 3 HD (1080i)",
+      "logo": "https://i.imgur.com/yHCuTap.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_cluj",
+      "name": "TVR Cluj",
+      "logo": "https://i.imgur.com/RkDra93.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_craiova",
+      "name": "TVR Craiova",
+      "logo": "https://i.imgur.com/vxWbQiy.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_cultural",
+      "name": "TVR Cultural",
+      "logo": "https://i.imgur.com/U9i70C9.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_folclor",
+      "name": "TVR Folclor",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_iasi",
+      "name": "TVR Iasi",
+      "logo": "https://i.imgur.com/Kxkihds.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_info",
+      "name": "TVR Info",
+      "logo": "https://i.imgur.com/7oE7ThR.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_international",
+      "name": "TVR International",
+      "logo": "https://i.imgur.com/w28wcHs.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_sport",
+      "name": "TVR Sport",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_targu_mures",
+      "name": "TVR Targu-Mures",
+      "logo": "https://i.imgur.com/9Hptdqj.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvr_timisoara",
+      "name": "TVR Timisoara",
+      "logo": "https://i.imgur.com/0x6Edei.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1440p)",
+          "url": "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8",
+          "quality": "1440p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_tvsat",
+      "name": "TVSat",
+      "logo": "https://i.imgur.com/54GHZMv.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://89.38.8.130:39443",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_utv_romania",
+      "name": "UTV (Romania)",
+      "logo": "https://i.imgur.com/aBdz9IT.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.122.151.4:2323",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_viasat_explore_romania_576i",
+      "name": "Viasat Explore (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_viasat_explore_romania_hd_1080i",
+      "name": "Viasat Explore (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_viasat_history_romania_576i",
+      "name": "Viasat History (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_viasat_history_romania_hd_1080i",
+      "name": "Viasat History (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_viasat_kino_romania_576i",
+      "name": "Viasat Kino (Romania) (576i)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a055/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_viasat_nature_romania_576i",
+      "name": "Viasat Nature (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_viasat_nature_romania_hd_1080i",
+      "name": "Viasat Nature (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_warner_tv_romania_576i",
+      "name": "Warner TV (Romania) (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://91.235.165.117:8001/play/a08h/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ro_zece_tv",
+      "name": "Zece TV",
+      "logo": "https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://zecetv.ilink.ro:8088/hls/live.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

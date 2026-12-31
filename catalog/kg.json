@@ -1,0 +1,231 @@
+{
+  "id": "kg",
+  "name": "KG",
+  "channels": [
+    {
+      "id": "kg_312_kino_406p",
+      "name": "312 Kino (406p)",
+      "logo": "https://i.ibb.co/3m9LrLj/k7gIibH.png",
+      "group": "Kyrgyzstan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://176.126.166.43:1935/live/312kino/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_312_tv_406p",
+      "name": "312 TV (406p)",
+      "logo": "https://i.ibb.co/S6sZvqk/iLSGi6c.png",
+      "group": "Kyrgyzstan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://176.126.166.43:1935/live/312musik/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_ala_too_24",
+      "name": "Ala-Too 24",
+      "logo": "https://i.imgur.com/vBPmUQA.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_balastan",
+      "name": "Balastan",
+      "logo": "https://i.imgur.com/D5ylCiX.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.utrk.kg/tv/balastan/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_bilim_ilim",
+      "name": "Bilim Ilim",
+      "logo": "https://i.ibb.co/qswtSWm/428598841-309456895457301-6206911287895397651-n-1.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_eltr",
+      "name": "ElTR",
+      "logo": "https://i.ibb.co/r6czQwQ/365049798-774721644658455-5702658175909463406-n-2.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_madaniyat",
+      "name": "Madaniyat",
+      "logo": "https://i.imgur.com/nMbzmos.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.utrk.kg/tv/madanyat/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_manas_tv",
+      "name": "Manas TV",
+      "logo": "https://i.ibb.co/2Kvcj5Q/manas.jpg",
+      "group": "Kyrgyzstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://212.42.111.152:8080/hls/manas.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_music",
+      "name": "Music",
+      "logo": "https://www.utrk.kg/img/stream/45.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_next_tv",
+      "name": "Next TV",
+      "logo": "https://i.imgur.com/9MiwdgD.png",
+      "group": "Kyrgyzstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://gohoski.fvds.ru:3000/mediabay/601/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_osh_pirim",
+      "name": "Osh Pirim",
+      "logo": "https://i.ibb.co/9VBnyQ1/cropped-white.png",
+      "group": "Kyrgyzstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://gohoski.fvds.ru:3000/mediabay/697/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_sport_kyrgyzstan",
+      "name": "Sport (Kyrgyzstan)",
+      "logo": "https://i.imgur.com/ORCu0w0.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_tv1_kg",
+      "name": "TV1.KG",
+      "logo": "https://i.imgur.com/Mti9t9C.png",
+      "group": "Kyrgyzstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://212.2.225.30:1935/live/site.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_tv15",
+      "name": "TV15",
+      "logo": "https://i.ibb.co/1byxRtp/tv15.png",
+      "group": "Kyrgyzstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://gohoski.fvds.ru:3000/mediabay/655/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kg_utrk",
+      "name": "UTRK",
+      "logo": "https://i.ibb.co/VJ7cPRH/Xp5clCA.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.utrk.kg/tv/utrk2026/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

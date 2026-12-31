@@ -1,0 +1,396 @@
+{
+  "id": "za",
+  "name": "ZA",
+  "channels": [
+    {
+      "id": "za_1kzn_tv",
+      "name": "1KZN TV",
+      "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_boktv",
+      "name": "BOKTV",
+      "logo": "https://i.imgur.com/mcNjuuO.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livestream2.bokradio.co.za/hls/Bok5c.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_cape_town_tv",
+      "name": "Cape Town TV",
+      "logo": "https://i.imgur.com/Y8FK1Kk.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_crime_and_evidence",
+      "name": "Crime and Evidence",
+      "logo": "https://i.imgur.com/xwGquEb.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://afxporigin.telemedia.co.za/afxp/abr_crimeandevidence/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_e_tv_news_sport",
+      "name": "e.tv News & Sport",
+      "logo": "https://i.imgur.com/lXMzsNM.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://origin2.afxp.telemedia.co.za/abr_kapang/enterepreneur/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_faith_africa",
+      "name": "Faith Africa",
+      "logo": "https://i.imgur.com/yAZE7aU.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_gnf_tv",
+      "name": "GNF TV",
+      "logo": "https://i.imgur.com/vCB7u0e.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_homebase_tv",
+      "name": "Homebase TV",
+      "logo": "https://i.imgur.com/MaLNfJG.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_hope_channel_africa",
+      "name": "Hope Channel Africa",
+      "logo": "https://i.imgur.com/SFacyYO.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jstre.am/live/jsl:i1onRBELcGV.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_justgospel_tv",
+      "name": "JustGospel TV",
+      "logo": "https://tv.justgospelrtv.co.za/logo",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.justgospelrtv.co.za/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_ln24sa",
+      "name": "LN24SA",
+      "logo": "https://i.imgur.com/Hg5YTwu.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_nuview_tv",
+      "name": "NuView TV",
+      "logo": "https://i.imgur.com/dYRJ7F0.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_rlw_tv",
+      "name": "RLW TV",
+      "logo": "https://i.imgur.com/VcwqoEF.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://webstreaming-8.viewmedia.tv/web_119/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_rov_tv",
+      "name": "ROV TV",
+      "logo": "https://i.imgur.com/sbeuEYY.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_012/Stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_sabc_1",
+      "name": "SABC 1",
+      "logo": "https://i.imgur.com/G8OXWe4.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_sabc_2",
+      "name": "SABC 2",
+      "logo": "https://i.imgur.com/rj6i9sn.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_sabc_3_576i",
+      "name": "SABC 3 (576i)",
+      "logo": "https://i.imgur.com/eEhLk1D.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_sabc_lehae",
+      "name": "SABC Lehae",
+      "logo": "https://i.imgur.com/YhdnZHH.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_sabc_news",
+      "name": "SABC News",
+      "logo": "https://i.imgur.com/liLta8j.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_seraphim_tv",
+      "name": "Seraphim TV",
+      "logo": "https://i.imgur.com/MfeKk07.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://restream.churchtv247.co.za/Apostle/Hggc@24/1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_soweto_tv",
+      "name": "Soweto TV",
+      "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/654228e5b5.jpg",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_trigger",
+      "name": "Trigger",
+      "logo": "https://i.imgur.com/TrlrcWf.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://origin2.afxp.telemedia.co.za/abr/trigger/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_tshwane_tv",
+      "name": "Tshwane TV",
+      "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/654a3ec660.png",
+      "group": "South Africa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_tv_brics_africa",
+      "name": "TV BRICS Africa",
+      "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/666abcee75.jpeg",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_w_sport",
+      "name": "W-Sport",
+      "logo": "https://i.imgur.com/K4GDwMp.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/wsport_atk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "za_wildearth",
+      "name": "WildEarth",
+      "logo": "https://i.imgur.com/Vhv5gjN.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

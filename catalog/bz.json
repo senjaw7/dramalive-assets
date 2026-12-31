@@ -1,0 +1,36 @@
+{
+  "id": "bz",
+  "name": "BZ",
+  "channels": [
+    {
+      "id": "bz_flex_studio_radio_tv",
+      "name": "Flex Studio Radio TV",
+      "logo": "https://i.imgur.com/tZjqtxd.png",
+      "group": "Belize",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live20.bozztv.com/akamaissh101/ssh101/fsradiotv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bz_guadalupe_media",
+      "name": "Guadalupe Media",
+      "logo": "https://i.imgur.com/EfaOwRE.png",
+      "group": "Belize",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

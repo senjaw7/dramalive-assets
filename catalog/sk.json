@@ -1,0 +1,966 @@
+{
+  "id": "sk",
+  "name": "SK",
+  "channels": [
+    {
+      "id": "sk_24",
+      "name": ":24",
+      "logo": "https://i.imgur.com/tTCuczU.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_antik_info_tv",
+      "name": "Antik Info TV",
+      "logo": "https://i.imgur.com/Q0qL60o.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_2_sk",
+      "name": "Canal+ Sport 2 SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_3_sk",
+      "name": "Canal+ Sport 3 SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_4_sk",
+      "name": "Canal+ Sport 4 SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_5_sk",
+      "name": "Canal+ Sport 5 SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_6_sk",
+      "name": "Canal+ Sport 6 SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_7_sk",
+      "name": "Canal+ Sport 7 SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_8_sk",
+      "name": "Canal+ Sport 8 SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_canal_sport_sk",
+      "name": "Canal+ Sport SK",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_ducktv",
+      "name": "ducktv",
+      "logo": "https://i.imgur.com/gRFQ35W.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/stvp-ESBC4700001GR",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_ducktv_hd",
+      "name": "ducktv HD",
+      "logo": "https://i.imgur.com/gRFQ35W.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash3.antik.sk/live/duck_tv/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_ducktv_plus",
+      "name": "ducktv PLUS",
+      "logo": "https://i.imgur.com/RFhxfOx.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_haha_tv",
+      "name": "HAHA TV",
+      "logo": "https://web02.antik.sk/assets/img/channels/b4297a00f6ff2fcb10b7274078550272.svg",
+      "group": "Czech Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_jednotka",
+      "name": "Jednotka",
+      "logo": "https://i.imgur.com/aqVki9i.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_kechnec_tv",
+      "name": "Kechnec TV",
+      "logo": "https://web02.antik.sk/assets/img/channels/8633c8fea7eb3d31d85dc1098c07538f.svg",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_kechnec_avc_25p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_lifetv",
+      "name": "LifeTv",
+      "logo": "https://i.imgur.com/jO8kAY2.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lifetv.mpks.sk/s.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_slovakia_prima_sk",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Slovakia\",Prima SK",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/PRIMA_SK_logo_RGB.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_like_gecko_chrome_124_0_0_0_safari_537_36_group_title_slovakia_dvojka",
+      "name": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Slovakia\",Dvojka",
+      "logo": "https://i.imgur.com/ft10wQn.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_slovakia_prima_krimi_sk",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Slovakia\",Prima Krimi SK",
+      "logo": "https://www.jojgroup.sk/wp-content/uploads/PRIMA-KRIMI-SK-2-scaled.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_slovakia_prima_love_sk",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Slovakia\",Prima love SK",
+      "logo": "https://www.jojgroup.sk/wp-content/uploads/PRIMA-LOVE-1.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_like_gecko_chrome_149_0_0_0_safari_537_3_group_title_slovakia_arena_sport_1",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Slovakia\",Arena Sport 1",
+      "logo": "https://i.imgur.com/2qf67zW.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_like_gecko_chrome_149_0_0_0_safari_537_3_group_title_slovakia_arena_sport_2",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Slovakia\",Arena Sport 2",
+      "logo": "https://i.imgur.com/Yq3Jf19.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_markiza_1",
+      "name": "Markiza +1",
+      "logo": "https://web02.antik.sk/assets/img/channels/e910de4c6891e918d2c52d6149fc9589.svg",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_markiza_tn_live",
+      "name": "Markiza TN Live",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4e/TNLive2026.svg/revision/latest?cb=20261015062138",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_mtr",
+      "name": "MTR",
+      "logo": "https://www.mtr.sk/img/logo-mtr-0.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnsk003.panaccess.com/local/Ruzomberok/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_nztv",
+      "name": "NZTV",
+      "logo": "https://i.imgur.com/jGZlnzT.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/test_nove_zamky/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_prima_cool_sk",
+      "name": "Prima Cool SK",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/06/Prima_COOL_SK_logo.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.15.50/live/prima_cool_avc_25p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_regio_tv_406p",
+      "name": "Regio TV (406p)",
+      "logo": "https://i.imgur.com/WlF6tlZ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://tv.geniusnet.sk:8081/regiotv/pl.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_senzi",
+      "name": "Senzi",
+      "logo": "https://i.imgur.com/1qJMmBu.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://lb.streaming.sk/senzi/stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_sport_slovakia",
+      "name": "Sport (Slovakia)",
+      "logo": "https://i.imgur.com/oAtcxNZ.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_sport_1_slovakia",
+      "name": "Sport 1 (Slovakia)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7c/Sport1_CEE_%282020-present%29.svg",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_sport_2_slovakia",
+      "name": "Sport 2 (Slovakia)",
+      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/f/ff/Sport_2_%282020-.n.v.%29.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_ta3",
+      "name": "TA3",
+      "logo": "https://i.imgur.com/DFeWp93.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-ta3/live_fullhd?offsetSeconds=0",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_televizia_mocenok",
+      "name": "Televizia Mocenok",
+      "logo": "https://i.imgur.com/psb8GxZ.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_turbo_tv",
+      "name": "Turbo TV",
+      "logo": "https://i.imgur.com/HI7bCHq.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_brezova",
+      "name": "TV Brezova",
+      "logo": "https://i.imgur.com/59LpYoF.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://95.105.193.219:88/hls/tvb.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_central",
+      "name": "TV Central",
+      "logo": "https://i.imgur.com/LqGT8o9.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://arenasportslovakia.ddns.net/hls/cetv2.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_dk_486p",
+      "name": "TV DK (486p)",
+      "logo": "https://i.imgur.com/qTOnPXe.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://80.94.54.11:1935/live/dolnykubin1/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_liptov",
+      "name": "TV Liptov",
+      "logo": "https://i.imgur.com/CkvB3af.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_locall_406p",
+      "name": "TV LocAll (406p)",
+      "logo": "https://i.imgur.com/xN1CJol.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://tv.geniusnet.sk:8081/localltv/pl.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_lux_slovakia",
+      "name": "TV Lux (Slovakia)",
+      "logo": "https://i.imgur.com/mAMyTkq.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.tvlux.sk/lux/ngrp:lux.stream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_mistral",
+      "name": "TV Mistral",
+      "logo": "https://i.imgur.com/IOJ6rcb.jpeg",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_myjava",
+      "name": "TV Myjava",
+      "logo": "https://i.imgur.com/9f9VmvF.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://95.105.193.219:88/hls/tvm.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_nitricka",
+      "name": "TV Nitricka",
+      "logo": "https://i.imgur.com/iwWyG1A.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_nitricka/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_nrsr",
+      "name": "TV NRSR",
+      "logo": "https://i.imgur.com/hsJsu3I.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_panorama",
+      "name": "TV Panorama",
+      "logo": "https://i.imgur.com/0YtCG4Y.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://public.live.rebit.tv/live/20750f0b-e12d-4915-a4c3-47c5db9ccbf6/main.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_poprad",
+      "name": "TV Poprad",
+      "logo": "https://i.imgur.com/x6ZvOp6.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://213.81.153.221:8080/poprad",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_povazie",
+      "name": "TV Povazie",
+      "logo": "https://i.imgur.com/JRD9YIY.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash3.antik.sk/live/test_povazie/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_raj",
+      "name": "TV Raj",
+      "logo": "https://i.imgur.com/CGckMyx.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ottst05.flexitv.sk/2827-tv-pc.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_romana",
+      "name": "TV Romana",
+      "logo": "https://i.imgur.com/r7avFBX.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://88.212.7.11/live/test_tv_romana_web_player/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_ruzinov",
+      "name": "TV Ruzinov",
+      "logo": "https://i.imgur.com/bUGuntH.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_sen",
+      "name": "TV Sen",
+      "logo": "https://i.imgur.com/ckm2oLD.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://95.105.193.219:88/hls/tvsen.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_severka",
+      "name": "TV Severka",
+      "logo": "https://i.imgur.com/oQSee9S.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://88.212.7.11/live/test_severka_web_player/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_skalica",
+      "name": "TV Skalica",
+      "logo": "https://i.imgur.com/GB8fMoJ.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://95.105.193.219:88/hls/tvs.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_stara_tura",
+      "name": "TV Stara Tura",
+      "logo": "https://i.imgur.com/kerkvRX.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://95.105.193.219:88/hls/tvst.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_vega",
+      "name": "TV Vega",
+      "logo": "https://i.imgur.com/Qw3NeLA.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://88.212.7.11/live/test_tv_vega_web_player/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv_vita",
+      "name": "TV Vita",
+      "logo": "https://i.imgur.com/Cx1GLbo.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash3.antik.sk/live/test_vita/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv8_slovakia",
+      "name": "TV8 (Slovakia)",
+      "logo": "https://i.imgur.com/Z7URrp1.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://109.74.145.11:1935/tv8/ngrp:tv8.stream_all/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tv9_slovakia",
+      "name": "TV9 (Slovakia)",
+      "logo": "https://i.imgur.com/Sco4x8t.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_tv9/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_tvt_slovakia_486p",
+      "name": "TVT (Slovakia) (486p)",
+      "logo": "https://i.imgur.com/QG0iZlG.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_via_tv",
+      "name": "VIA TV",
+      "logo": "https://web02.antik.sk/assets/img/channels/247e7974b5eeaeda06744f312d2bbc51.svg",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/via_tv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_vio_tv",
+      "name": "VIO TV",
+      "logo": "https://i.imgur.com/7EL3VZ5.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://slovanet-livestream.ceelabs.com:1935/live/VioTV.stream_transcoded/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sk_zapadoslovenska_tv",
+      "name": "Zapadoslovenska TV",
+      "logo": "https://i.imgur.com/D72Y1IB.png",
+      "group": "Slovakia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "mz",
+  "name": "MZ",
+  "channels": [
+    {
+      "id": "mz_ecotv_1080i",
+      "name": "EcoTV (1080i)",
+      "logo": "https://i.imgur.com/1V6VENw.png",
+      "group": "Mozambique",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming.ecotv.co.mz/hls/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://site.ecotv.co.mz/ecotv-mocambique-online"
+        }
+      ]
+    },
+    {
+      "id": "mz_mntv",
+      "name": "MNTV",
+      "logo": "https://mntv.co.mz/wp-content/uploads/2025/11/Prancheta-4_1-1.png",
+      "group": "Mozambique",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mz_reino_infantil",
+      "name": "Reino Infantil",
+      "logo": "https://i.imgur.com/oAygpDw.png",
+      "group": "Mozambique",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mz_televisao_academica_576i",
+      "name": "Televisao Academica (576i)",
+      "logo": "https://i.imgur.com/YmxGoPW.png",
+      "group": "Mozambique",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mz_tv_mana_mocambique",
+      "name": "TV Mana Mocambique",
+      "logo": "https://i.imgur.com/R5YrV5s.png",
+      "group": "Mozambique",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mz_tv_vitoria",
+      "name": "TV Vitoria",
+      "logo": "https://i.imgur.com/HlWzzfj.png",
+      "group": "Mozambique",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv1.srvif.com/tvvitoriamz/tvvitoriamz/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mz_tvm_mozambique",
+      "name": "TVM (Mozambique)",
+      "logo": "https://i.imgur.com/Vqv7R3Y.png",
+      "group": "Mozambique",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://196.28.226.121:1935/live/smil:Channel1.smil/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mz_tvm_internacional",
+      "name": "TVM Internacional",
+      "logo": "https://i.imgur.com/fRV6p50.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

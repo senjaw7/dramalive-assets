@@ -1,0 +1,21 @@
+{
+  "id": "gm",
+  "name": "GM",
+  "channels": [
+    {
+      "id": "gm_qtv_gambia",
+      "name": "QTV Gambia",
+      "logo": "https://i.imgur.com/ZsTuADb.png",
+      "group": "Gambia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://player.qtv.gm/hls/live.stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

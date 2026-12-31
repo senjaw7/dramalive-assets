@@ -1,0 +1,2976 @@
+{
+  "id": "ar",
+  "name": "AR",
+  "channels": [
+    {
+      "id": "ar_24_7_canal_de_noticias",
+      "name": "24/7 Canal de Noticias",
+      "logo": "https://i.imgur.com/4hDCB1M.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_5tv_608p",
+      "name": "5tv (608p)",
+      "logo": "https://i.imgur.com/mSn7ACs.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_a24",
+      "name": "A24",
+      "logo": "https://i.imgur.com/LnXQkIU.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36",
+          "referrer": "https://vmf.edge-apps.net/"
+        }
+      ]
+    },
+    {
+      "id": "ar_abtv_bariloche",
+      "name": "ABTV Bariloche",
+      "logo": "https://i.imgur.com/l4TSfDr.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_aire_de_santa_fe",
+      "name": "Aire de Santa Fe",
+      "logo": "https://files.catbox.moe/9tm8wx.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_alternatv",
+      "name": "AlternaTV",
+      "logo": "https://tv.alterna.ar/alternatv.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.alterna.ar/web/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_argentinisima_satelital",
+      "name": "Argentinisima Satelital",
+      "logo": "https://i.imgur.com/xFgJawa.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://stream1.sersat.com/hls/argentinisima.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_azahares_radiovisual_multimedia",
+      "name": "Azahares Radiovisual Multimedia",
+      "logo": "https://i.imgur.com/g1BFoSs.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_bayres_tv",
+      "name": "Bayres TV",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_beats_radio",
+      "name": "Beats Radio",
+      "logo": "https://i.imgur.com/zkNUO5p.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_bragado_tv",
+      "name": "Bragado TV",
+      "logo": "https://i.imgur.com/xP88fKG.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mp.panelchs.com:1936/8028/ngrp:8028_all/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_bravo_tv",
+      "name": "Bravo TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bravotv.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_bvc",
+      "name": "BVC",
+      "logo": "https://i.imgur.com/I06TSx0.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_c5n",
+      "name": "C5N",
+      "logo": "https://i.imgur.com/5ZNZYjO.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.50.155.180:8010/play/a0h22/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_cable_imagen_armstrong",
+      "name": "Cable Imagen Armstrong",
+      "logo": "https://i.imgur.com/U9NuJQC.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://stream.arcast.com.ar/casse/casse/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_cadena103_tv",
+      "name": "Cadena103.TV",
+      "logo": "https://i.imgur.com/vBsry35.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_10_cordoba",
+      "name": "Canal 10 Cordoba",
+      "logo": "https://i.imgur.com/87WCHtd.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.arcast.net:4443/canal10/ngrp:canal10_all/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_10_goya",
+      "name": "Canal 10 Goya",
+      "logo": "https://i.ibb.co/cySdXxP/unnamed-5.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_10_mar_del_plata",
+      "name": "Canal 10 Mar del Plata",
+      "logo": "https://i.imgur.com/bq29sfG.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_11_de_la_costa",
+      "name": "Canal 11 de la Costa",
+      "logo": "https://i.imgur.com/yYExcq1.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_11_machagai_1080i",
+      "name": "Canal 11 Machagai (1080i)",
+      "logo": "https://i.imgur.com/1pXrcdO.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_12_venado_tuerto_1080i",
+      "name": "Canal 12 Venado Tuerto (1080i)",
+      "logo": "https://i.imgur.com/b93YC0V.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_12_web",
+      "name": "Canal 12 Web",
+      "logo": "https://i.imgur.com/VYcTRbd.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nd106.republicaservers.com:4433/c7827.mp4",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_13_jujuy",
+      "name": "Canal 13 Jujuy",
+      "logo": "https://i.imgur.com/lmKLiJ3.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_13_la_rioja",
+      "name": "Canal 13 La Rioja",
+      "logo": "https://i.imgur.com/OI97Sgq.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://arcast.net:1935/mp/mp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_13_san_luis",
+      "name": "Canal 13 San Luis",
+      "logo": "https://i.imgur.com/NcfMC29.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_2_de_ushuaia",
+      "name": "Canal 2 de Ushuaia",
+      "logo": "https://i.ibb.co/q5NPdK2/canal2-logo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_2_gualeguay",
+      "name": "Canal 2 Gualeguay",
+      "logo": "https://i.imgur.com/TOlncyp.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_2_mar_del_plata",
+      "name": "Canal 2 Mar del Plata",
+      "logo": "https://i.imgur.com/wlKFPBW.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_2_misiones",
+      "name": "Canal 2 Misiones",
+      "logo": "https://i.imgur.com/YqTNXDf.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_2_nextv_rafaela",
+      "name": "Canal 2 NexTV Rafaela",
+      "logo": "https://i.imgur.com/hgj3CaR.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.enhdtv.com/nexthd/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_20_villa_maria",
+      "name": "Canal 20 Villa Maria",
+      "logo": "https://i.imgur.com/PaQH5JM.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.canal20villamaria.com.ar/"
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_21_tv",
+      "name": "Canal 21 TV",
+      "logo": "https://i.imgur.com/Am7yMXg.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_22",
+      "name": "Canal 22",
+      "logo": "https://i.imgur.com/R4wXVxf.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://media.cdnvid.com/public/7c3g8h159tip.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_26_argentina",
+      "name": "Canal 26 (Argentina)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_3_arroyito",
+      "name": "Canal 3 Arroyito",
+      "logo": "https://i.imgur.com/FHVdMwg.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://canal3.cespalarroyito.coop/"
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_3_formosa",
+      "name": "Canal 3 Formosa",
+      "logo": "https://i.imgur.com/rVDrNIy.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_3_la_pampa",
+      "name": "Canal 3 La Pampa",
+      "logo": "https://i.imgur.com/SsNFudZ.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_3_las_heras",
+      "name": "Canal 3 Las Heras",
+      "logo": "https://i.imgur.com/bd2afET.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_3_pinamar",
+      "name": "Canal 3 Pinamar",
+      "logo": "https://i.imgur.com/IABFaH1.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://intelincloud01.com.ar/hls/cn3/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_3_tacural",
+      "name": "Canal 3 Tacural",
+      "logo": "https://i.imgur.com/RKvSa52.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_4_esquel",
+      "name": "Canal 4 Esquel",
+      "logo": "https://i.imgur.com/6kbOr16.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_4_jujuy",
+      "name": "Canal 4 Jujuy",
+      "logo": "https://i.imgur.com/qB6I274.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_4_posadas",
+      "name": "Canal 4 Posadas",
+      "logo": "https://i.imgur.com/tElJr3e.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_4_san_juan",
+      "name": "Canal 4 San Juan",
+      "logo": "https://i.imgur.com/MsCnwRA.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_4_teleaire",
+      "name": "Canal 4 Teleaire",
+      "logo": "https://i.imgur.com/XyiNvbY.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_4_villa_dolores",
+      "name": "Canal 4 Villa Dolores",
+      "logo": "https://i.imgur.com/ZKSnGfw.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_5_del_pueblo",
+      "name": "Canal 5 Del Pueblo",
+      "logo": "https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_5_santa_fe",
+      "name": "Canal 5 Santa Fe",
+      "logo": "https://i.imgur.com/WX0esjQ.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_5_tv_chepes",
+      "name": "Canal 5 TV Chepes",
+      "logo": "https://i.imgur.com/AzEqroq.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_50_morteros",
+      "name": "Canal 50 Morteros",
+      "logo": "https://i.imgur.com/IDhgBav.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.coopmorteros.coop/canal50/vivo.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_6_posadas",
+      "name": "Canal 6 Posadas",
+      "logo": "https://i.imgur.com/OamBiS5.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_6_viento_recio",
+      "name": "Canal 6 Viento Recio",
+      "logo": "https://i.imgur.com/liyTNzK.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_7_jujuy",
+      "name": "Canal 7 Jujuy",
+      "logo": "https://i.imgur.com/K0jk8p4.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_7_neuquen",
+      "name": "Canal 7 Neuquen",
+      "logo": "https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_7_salta",
+      "name": "Canal 7 Salta",
+      "logo": "https://i.imgur.com/CudG6sl.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_7_tv",
+      "name": "Canal 7 TV",
+      "logo": "https://i.imgur.com/iJMH0UK.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.arcast.com.ar/envivo/castv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_79_la_costa",
+      "name": "Canal 79 La Costa",
+      "logo": "https://i.imgur.com/HYuSqJy.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://streamconex.com:19360/lacosta/lacosta.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_79_mar_del_plata",
+      "name": "Canal 79 Mar del Plata",
+      "logo": "https://i.imgur.com/I93ypGY.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamconex.com:19360/mardelplata/mardelplata.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_79_puan",
+      "name": "Canal 79 Puan",
+      "logo": "https://i.imgur.com/HYuSqJy.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://streamconex.com:19360/puan/puan.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_79_santa_clara_del_mar",
+      "name": "Canal 79 Santa Clara del Mar",
+      "logo": "https://i.imgur.com/I93ypGY.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_79_villa_maza",
+      "name": "Canal 79 Villa Maza",
+      "logo": "https://i.imgur.com/HYuSqJy.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamconex.com:19360/villamaza/villamaza.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_8_mar_del_plata",
+      "name": "Canal 8 Mar del Plata",
+      "logo": "https://i.imgur.com/G7TaQ1L.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canal8mdq.unpocodeawita.workers.dev",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_8_san_juan",
+      "name": "Canal 8 San Juan",
+      "logo": "https://files.catbox.moe/f7jbdo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live20.bozztv.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_9_link",
+      "name": "Canal 9 Link",
+      "logo": "https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_9_litoral",
+      "name": "Canal 9 Litoral",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Canal_9_Litoral_2021.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.arcast.live/ahora/ahora/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_9_resistencia",
+      "name": "Canal 9 Resistencia",
+      "logo": "https://i.imgur.com/xqgRFpC.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_9_rio_cuarto",
+      "name": "Canal 9 Rio Cuarto",
+      "logo": "https://i.imgur.com/0CmJqGe.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.streamcasthd.com:3249/live/canal9riocuartolive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://canal9riocuarto.com.ar/"
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_99_miramar",
+      "name": "Canal 99 Miramar",
+      "logo": "https://i.imgur.com/PblsZxz.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_luz",
+      "name": "Canal Luz",
+      "logo": "https://i.imgur.com/GnY6dNT.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_orbe_21",
+      "name": "Canal Orbe 21",
+      "logo": "https://i.imgur.com/USD6Wn8.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_provincial",
+      "name": "Canal Provincial",
+      "logo": "https://i.imgur.com/bXHHtcb.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_pulpo_tv",
+      "name": "Canal Pulpo TV",
+      "logo": "https://new.opencaster.com/uploads/logos/logo_306_1756336707.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_santa_maria",
+      "name": "Canal Santa Maria",
+      "logo": "https://www.canalsantamaria.com.ar/images/santamaria_logo.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_showsport",
+      "name": "Canal Showsport",
+      "logo": "https://i.imgur.com/0L9tW3Z.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_tdc",
+      "name": "Canal TDC",
+      "logo": "https://i.imgur.com/nPG38B2.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_canal_universidad",
+      "name": "Canal Universidad",
+      "logo": "https://i.imgur.com/trmPKYw.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_caras_tv",
+      "name": "Caras TV",
+      "logo": "https://i.imgur.com/7dl4yQY.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_catamarca_tv",
+      "name": "Catamarca TV",
+      "logo": "https://i.imgur.com/CEuPoqG.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_celta_tv",
+      "name": "Celta TV",
+      "logo": "https://i.imgur.com/rwoIF4w.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://vivo.solumedia.com:19360/celta/celta.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_chacra_tv",
+      "name": "Chacra TV",
+      "logo": "https://i.imgur.com/gy7AEfO.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_chamame_tv",
+      "name": "Chamame TV",
+      "logo": "https://i.imgur.com/JigzJck.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_cine_ar",
+      "name": "Cine.Ar",
+      "logo": "https://i.imgur.com/Iozv4tT.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_ciudad_magica",
+      "name": "Ciudad Magica",
+      "logo": "https://i.imgur.com/HJkSz2U.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_ciudad_tv_resistencia",
+      "name": "Ciudad TV Resistencia",
+      "logo": "https://i.imgur.com/oL8SMTL.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_cnm_noticias",
+      "name": "CNM Noticias",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://www.centraldenoticiasmadariaga.com"
+        }
+      ]
+    },
+    {
+      "id": "ar_como_gecko_chrome_112_0_0_0_mobile_safari_537_36_group_title_argentina_america_tv",
+      "name": "como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36\" group-title=\"Argentina\",America TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_correa_radiovision",
+      "name": "Correa Radiovision",
+      "logo": "https://i.imgur.com/bNCGzjf.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_corrientes_tv_352p",
+      "name": "Corrientes TV (352p)",
+      "logo": "https://i.imgur.com/7PBkvRp.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_cosmos_tv",
+      "name": "Cosmos Tv",
+      "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_cosmos_tv_sd",
+      "name": "Cosmos Tv SD",
+      "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_cumbia_mix",
+      "name": "Cumbia Mix",
+      "logo": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.tvomix.com/CUMBIAMIX/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_channel_latin_america",
+      "name": "Disney Channel Latin America",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_channel_latin_america_center",
+      "name": "Disney Channel Latin America Center",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Colombia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://181.78.8.199:8000/play/a0dn/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_channel_latin_america_mexico",
+      "name": "Disney Channel Latin America Mexico",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Mexico",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.166.93.156:9999/play/a0f3/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_channel_latin_america_north",
+      "name": "Disney Channel Latin America North",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Mexico",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_jr_latin_america",
+      "name": "Disney Jr. Latin America",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "group": "Colombia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_jr_latin_america_north_hd",
+      "name": "Disney Jr. Latin America North HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "group": "Colombia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_jr_latin_america_south",
+      "name": "Disney Jr. Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.185.163.75:8000/play/a016/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_disney_jr_latin_america_south_hd",
+      "name": "Disney Jr. Latin America South HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_eco_tv",
+      "name": "Eco TV",
+      "logo": "https://i.imgur.com/V2ldYVd.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_el_gourmet",
+      "name": "El Gourmet",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://15.204.246.24:8080/ElGourmetHD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_el_gourmet_south",
+      "name": "El Gourmet South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_el_nueve",
+      "name": "El Nueve",
+      "logo": "https://i.imgur.com/cJHP7bU.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://15.204.246.24:8080/elnueveHD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_el_siete",
+      "name": "El Siete",
+      "logo": "https://i.imgur.com/yKb7nfP.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edgectc.com/CANAL7_MZA/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_el_trece",
+      "name": "El Trece",
+      "logo": "https://i.imgur.com/TrgBAdA.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://vodgc.net"
+        }
+      ]
+    },
+    {
+      "id": "ar_el_trece_internacional_latin_america",
+      "name": "El Trece Internacional Latin America",
+      "logo": "https://i.imgur.com/Vo6prbh.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_espn_premium_hd",
+      "name": "ESPN Premium HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_europa_europa",
+      "name": "Europa Europa",
+      "logo": "https://i.imgur.com/w5SOfyJ.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://38.252.238.18:8000/play/a01d/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_film_arts",
+      "name": "Film & Arts",
+      "logo": "https://i.imgur.com/ukdmEKD.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.115.120.1:8000/play/ca131/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_folcloreando_tv",
+      "name": "Folcloreando TV",
+      "logo": "https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_fox_sports_hd",
+      "name": "Fox Sports HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_garage_tv_latin_america",
+      "name": "Garage TV Latin America",
+      "logo": "https://i.imgur.com/FqFxog1.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream1.sersat.com/hls/garagetv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_itel_tv_canal_2",
+      "name": "Itel TV Canal 2",
+      "logo": "https://i.imgur.com/OxmpRDx.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_kpop_mix",
+      "name": "Kpop Mix",
+      "logo": "https://tvomix.com/Logos/Kpopmix.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.tvomix.com/KPOPMIX/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_la_100",
+      "name": "La 100",
+      "logo": "https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_lamil35_tv",
+      "name": "LAMIL35 TV",
+      "logo": "https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://www.lamil35.com.ar/"
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_argentina_dance_tv",
+      "name": "like Gecko Chrome/144.0.0.0 Safari/537.36\" group-title=\"Argentina\",Dance TV",
+      "logo": "https://i.imgur.com/UKMR625.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h250/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+          "referrer": "https://www.dens.tv/"
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_argentina_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Argentina\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_bolivia_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Bolivia\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Bolivia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_chile_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Chile\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Chile",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_ecuador_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Ecuador\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Ecuador",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_international_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"International\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_paraguay_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Paraguay\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_peru_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Peru\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Peru",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_like_gecko_chrome_154_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_uruguay_disney_channel_latin_america_south",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Uruguay\",Disney Channel Latin America South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_litus_tv",
+      "name": "Litus TV",
+      "logo": "https://i.imgur.com/QIGSf4L.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.enhdtv.com/litustv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_mas_fm",
+      "name": "Mas FM",
+      "logo": "https://i.imgur.com/TJ4gWQM.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_mercurio_noticias",
+      "name": "Mercurio Noticias",
+      "logo": "https://i.imgur.com/sfd87LX.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_metro_tv_argentina",
+      "name": "Metro TV (Argentina)",
+      "logo": "https://i.imgur.com/7f7M7zl.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_misiones_cuatro",
+      "name": "Misiones Cuatro",
+      "logo": "https://i.imgur.com/HXRpRlK.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_multivision_federal",
+      "name": "Multivision Federal",
+      "logo": "https://i.imgur.com/jX0lqy3.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_musictop",
+      "name": "MusicTop",
+      "logo": "https://cdn.mitvstatic.com/channels/ar_musictop_m.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_neo_tv_argentina",
+      "name": "Neo TV (Argentina)",
+      "logo": "https://i.imgur.com/Xtu85tb.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_neox_tv",
+      "name": "Neox TV",
+      "logo": "https://i.imgur.com/eIX71c9.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_net_tv",
+      "name": "NET TV",
+      "logo": "https://i.imgur.com/IhJ0BjF.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.226.205.96:48000/play/a09p/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_ng_federal",
+      "name": "NG Federal",
+      "logo": "https://i.imgur.com/lJCIqYn.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_norte_tv",
+      "name": "Norte TV",
+      "logo": "https://i.imgur.com/jTX2vp0.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ntvcanal7.com.ar:81/dash/stream.mpd",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_panc_tv",
+      "name": "Panc TV",
+      "logo": "https://i.imgur.com/u1dnEVv.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://panel.host-live.com:19360/20004/20004.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_plim_plim",
+      "name": "Plim Plim",
+      "logo": "https://i.imgur.com/MYc8srh.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://38.250.174.39:8199/play/a03l/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_power_max_radio_tv",
+      "name": "Power Max Radio TV",
+      "logo": "https://i.ibb.co/qgZLYDj/channels4-profile-6.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_powerhd",
+      "name": "PowerHD",
+      "logo": "https://i.imgur.com/15gMDG0.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_primired",
+      "name": "Primired",
+      "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_quantica_tv",
+      "name": "Quantica TV",
+      "logo": "https://i.imgur.com/6f8EYC2.jpeg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radio_conexion_web_tv",
+      "name": "Radio Conexion Web TV",
+      "logo": "https://i.imgur.com/pXS38zo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radio_maria_tv",
+      "name": "Radio Maria TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/fr/1/1f/Radio_Maria_logo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://radiomaria.inovanex.stream/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radio_realpolitik",
+      "name": "Radio Realpolitik",
+      "logo": "https://i.imgur.com/L9KCdTX.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radio_sublime_gracia_tv",
+      "name": "Radio Sublime Gracia TV",
+      "logo": "https://i.ibb.co/P9jgTz4/c49b986afb751882bcbee57f9c9b20d7-350x210.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5f700d5b2c46f.streamlock.net/sublime/sublime/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radio_tv_neuquen",
+      "name": "Radio TV Neuquen",
+      "logo": "https://i.imgur.com/HXBLozl.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radio_up",
+      "name": "Radio UP",
+      "logo": "https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radio_yguazu_tv",
+      "name": "Radio Yguazu TV",
+      "logo": "https://i.imgur.com/kVi0ICm.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_radiocanal",
+      "name": "Radiocanal",
+      "logo": "https://i.ibb.co/NNyDWsz/download-8.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://204.199.3.2/.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_rtn_argentina",
+      "name": "RTN (Argentina)",
+      "logo": "https://i.imgur.com/8xqYg4C.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://media.neuquen.gov.ar/rtn/television/media.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_san_luis",
+      "name": "San Luis +",
+      "logo": "https://i.imgur.com/bGoGiry.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_san_pedro_tv",
+      "name": "San Pedro TV",
+      "logo": "https://i.imgur.com/UkpXogr.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://iptv.ixfo.com.ar:30443/live/sanpedrotv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_santa_fe_canal",
+      "name": "Santa Fe Canal",
+      "logo": "https://i.imgur.com/C1mY5X4.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://canalsantaferts.argtelemax.workers.dev",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_senal_u",
+      "name": "Senal U",
+      "logo": "https://i.ibb.co/yBYcKTj/Senal-U-Uncuyo-en-vivo-Online.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live20.bozztv.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_senillosa_tv",
+      "name": "Senillosa TV",
+      "logo": "https://yt3.ggpht.com/ytc/AKedOLTrvk7gv0uCQ8QdGREqv6Rtzm4F6UMetdxKub6D=s400-c-k-c0x00ffffff-no-rj",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_sicardi_tv",
+      "name": "Sicardi TV",
+      "logo": "https://i.imgur.com/W2EUIL2.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_sion_tv",
+      "name": "Sion TV",
+      "logo": "https://i.imgur.com/qeroYLq.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_solive_tv",
+      "name": "Solive TV",
+      "logo": "https://i.imgur.com/dyUxugT.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_somos_entre_rios",
+      "name": "Somos Entre Rios",
+      "logo": "https://files.catbox.moe/ufv5z0.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_sony_channel_argentina",
+      "name": "Sony Channel (Argentina)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://138.121.15.230:9002/SONY/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_space",
+      "name": "Space",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+      "group": "Bolivia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_t5_satelital",
+      "name": "T5 Satelital",
+      "logo": "https://i.imgur.com/ZcD0rUP.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telecinco",
+      "name": "Telecinco",
+      "logo": "https://i.imgur.com/ZDenyAE.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://videohd.live:19360/8016/8016.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telefe",
+      "name": "Telefe",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://181.224.255.210:8001/play/a0q5",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telefe_internacional",
+      "name": "Telefe Internacional",
+      "logo": "https://i.imgur.com/HNcCX3h.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.115.120.1:8000/play/ca016/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telefe_rosario",
+      "name": "Telefe Rosario",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Telefe_Rosario_%282018%29.png/960px-Telefe_Rosario_%282018%29.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://smt-usr-edge01.sensa.com.ar/output/ARR2/TelefeRosarioH/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telefe_salta",
+      "name": "Telefe Salta",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canal11saltatv.unpocodeawita.workers.dev",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telefe_tucuman",
+      "name": "Telefe Tucuman",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Telefe_Tucum%C3%A1n_%282018%29.png/960px-Telefe_Tucum%C3%A1n_%282018%29.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telemax_argentina",
+      "name": "Telemax (Argentina)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telenord_argentina",
+      "name": "Telenord (Argentina)",
+      "logo": "https://i.imgur.com/yqXORkt.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://www.coninfo.net:1935/previsoratv/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telesol",
+      "name": "Telesol",
+      "logo": "https://i.imgur.com/79sTxtP.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn1.tvlin.net/open/telesol/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_telpin_tv_canal_2_hd",
+      "name": "Telpin TV Canal 2 HD",
+      "logo": "https://i.imgur.com/qcVSZvo.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_the_cabbin_fm",
+      "name": "The Cabbin FM",
+      "logo": "https://files.catbox.moe/2vlskg.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5f700d5b2c46f.streamlock.net/thecabinn/thecabinn/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tiv_television",
+      "name": "TIV Television",
+      "logo": "https://i.imgur.com/gsgXGEj.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://videohd.live:19360/8008/8008.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tn",
+      "name": "TN",
+      "logo": "https://i.imgur.com/vFwPhPS.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tv_canal_72",
+      "name": "TV Canal 72",
+      "logo": "https://tvcanal72.com.ar/wp-content/uploads/2022/08/LOGO-CANAL-72-1-1024x256.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tv_mana_argentina",
+      "name": "TV Mana Argentina",
+      "logo": "https://i.imgur.com/jars0mP.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tv_publica_fueguina",
+      "name": "TV Publica Fueguina",
+      "logo": "https://i.imgur.com/4dUvFqa.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://nd106.republicaservers.com/hls/c8094/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tv_publica_marcos_paz",
+      "name": "TV Publica Marcos Paz",
+      "logo": "https://i.imgur.com/CRmY4Oi.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tv_solidaria",
+      "name": "TV Solidaria",
+      "logo": "https://i.imgur.com/M0fMypR.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://canadaremar2.todostreaming.es/live/argentina-web.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tv_universidad",
+      "name": "TV Universidad",
+      "logo": "https://i.imgur.com/0MXsQ25.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tyc_sports",
+      "name": "TyC Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_tyc_sports_usa",
+      "name": "TyC Sports USA",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
+      "group": "Puerto Rico",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.170.130.224:8000/play/a020/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_unife_tv",
+      "name": "Unife TV",
+      "logo": "https://i.imgur.com/TLM592m.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_uniteve",
+      "name": "Uniteve",
+      "logo": "https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_urban_mix",
+      "name": "Urban Mix",
+      "logo": "https://tvomix.com/Logos/Urbanmix.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.tvomix.com/URBANMIX/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_villa_mantero_tv",
+      "name": "Villa Mantero TV",
+      "logo": "https://i.imgur.com/mmEenTm.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_vive_tv",
+      "name": "VIVE TV",
+      "logo": "https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_volver",
+      "name": "Volver",
+      "logo": "https://i.imgur.com/PYvSZMb.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.50.155.180:8010/play/a0h0l/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_vtv_argentina",
+      "name": "VTV (Argentina)",
+      "logo": "https://i.imgur.com/TLaausJ.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5f700d5b2c46f.streamlock.net/vertv/vertv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_xama_tv",
+      "name": "Xama TV",
+      "logo": "https://i.imgur.com/dcNzVNN.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://srs.unsj.edu.ar/live/xama/xama.flv",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ar_xtrema_accion",
+      "name": "Xtrema Accion",
+      "logo": "https://i.imgur.com/z5NwizH.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://xtrematv.com/?p=1434"
+        }
+      ]
+    },
+    {
+      "id": "ar_xtrema_cartoons",
+      "name": "Xtrema Cartoons",
+      "logo": "https://i.imgur.com/X2d8y4e.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://xtrematv.com/?p=1390"
+        }
+      ]
+    },
+    {
+      "id": "ar_xtrema_cine_clasico",
+      "name": "Xtrema Cine Clasico",
+      "logo": "https://i.imgur.com/j91M4Yf.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://xtrematv.com/?p=1460"
+        }
+      ]
+    },
+    {
+      "id": "ar_xtrema_terror",
+      "name": "Xtrema Terror",
+      "logo": "https://i.imgur.com/FcaTUym.png",
+      "group": "Argentina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://xtrematv.com/?p=1456"
+        }
+      ]
+    }
+  ]
+}

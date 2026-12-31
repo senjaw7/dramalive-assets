@@ -1,0 +1,756 @@
+{
+  "id": "pt",
+  "name": "البرتغال",
+  "channels": [
+    {
+      "id": "pt_adb_tv",
+      "name": "ADB TV",
+      "logo": "https://i.ibb.co/HGfTJwt/ADBTV.jpg",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_artv",
+      "name": "ARTV",
+      "logo": "https://i.imgur.com/y00t9hr.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_axn_portugal",
+      "name": "AXN (Portugal)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://188.115.15.121:8000/play/a02z",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_cnn_portugal",
+      "name": "CNN Portugal",
+      "logo": "https://i.imgur.com/bc6tYVZ.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_disney_channel_portugal",
+      "name": "Disney Channel (Portugal)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://151.80.18.177:86/Disney_Channel_HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_famatv",
+      "name": "Famatv",
+      "logo": "https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_fuel_tv",
+      "name": "FUEL TV",
+      "logo": "https://i.imgur.com/I8mviBy.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_fuel_tv_au",
+      "name": "FUEL TV AU",
+      "logo": "https://i.imgur.com/I8mviBy.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_fuel_tv_us",
+      "name": "FUEL TV US",
+      "logo": "https://i.imgur.com/I8mviBy.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_kuriakos_cine",
+      "name": "Kuriakos Cine",
+      "logo": "https://i.imgur.com/CZViCwB.jpg",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_kuriakos_kids",
+      "name": "Kuriakos Kids",
+      "logo": "https://i.imgur.com/SRX6EPY.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_kuriakos_music",
+      "name": "Kuriakos Music",
+      "logo": "https://i.imgur.com/Zl40NYi.jpg",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_kuriakos_tv",
+      "name": "Kuriakos TV",
+      "logo": "https://i.imgur.com/xdAW0D5.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_portugal_sic_mulher",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Portugal\",SIC Mulher",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/c/c4/Sicmulher.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://zntx.dyndns.org:8085/hls/sicm.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_like_gecko_chrome_149_0_0_0_safari_537_3_group_title_portugal_axn_movies",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Portugal\",AXN Movies",
+      "logo": "https://i.imgur.com/tJQckal.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://50.7.120.34:8080/AXN_BLACK/index.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_portugal_sport_tv6",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Portugal\",Sport TV6",
+      "logo": "https://i.imgur.com/qmlQkyI.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://zntx.dyndns.org:8085/hls/stv6.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_portugal_sport_tv7",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Portugal\",Sport TV7",
+      "logo": "https://i.imgur.com/2HmCAm5.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://zntx.dyndns.org:8085/hls/stv7.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_mana_church_online",
+      "name": "Mana Church Online",
+      "logo": "https://i.imgur.com/FRDJSim.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/church-online/smil:church-online.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_mana_cirkev_online",
+      "name": "Mana Cirkev Online",
+      "logo": "https://i.imgur.com/tYhXeRq.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/cirkev-online/smil:cirkev-online.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_mana_eglise_online",
+      "name": "Mana Eglise Online",
+      "logo": "https://i.imgur.com/xQYly8O.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/eglise-online/smil:eglise-online.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_mana_iglesia_online",
+      "name": "Mana Iglesia Online",
+      "logo": "https://i.imgur.com/0IUvfcJ.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_mana_igreja_online",
+      "name": "Mana Igreja Online",
+      "logo": "https://i.imgur.com/0IUvfcJ.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_mana_tserkov_onlayn",
+      "name": "Mana Tserkov' Onlayn",
+      "logo": "https://i.imgur.com/PruXLqS.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_npc_radio_e_tv",
+      "name": "NPC Radio e TV",
+      "logo": "https://i.imgur.com/mw1lYWE.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_on_fm",
+      "name": "ON FM",
+      "logo": "https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_porto_canal",
+      "name": "Porto Canal",
+      "logo": "https://i.imgur.com/DwziwMY.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_radio_sines",
+      "name": "Radio Sines",
+      "logo": "https://i.imgur.com/Oe6F1nL.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rfptv",
+      "name": "RFPtv",
+      "logo": "https://i.imgur.com/I60nQuR.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_1",
+      "name": "RTP 1",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_2",
+      "name": "RTP 2",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp2_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_acores",
+      "name": "RTP Acores",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_acores_sd_504p",
+      "name": "RTP Acores SD (504p)",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8",
+          "quality": "SD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_africa_504p",
+      "name": "RTP Africa (504p)",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpafrica_2026.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_madeira_sd_504p",
+      "name": "RTP Madeira SD (504p)",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmadeira_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8",
+          "quality": "SD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_memoria_504p",
+      "name": "RTP Memoria (504p)",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmemoria_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_mundo",
+      "name": "RTP Mundo",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_noticias",
+      "name": "RTP Noticias",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_rtp_noticias_sd_504p",
+      "name": "RTP Noticias SD (504p)",
+      "logo": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8",
+          "quality": "SD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_sic_noticias",
+      "name": "SIC Noticias",
+      "logo": "https://i.imgur.com/Gi6Q26M.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sicnot.live.impresa.pt/sicnot.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0",
+          "referrer": "https://sicnoticias.pt/"
+        }
+      ]
+    },
+    {
+      "id": "pt_tv_mana_1",
+      "name": "TV Mana 1",
+      "logo": "https://i.imgur.com/6jNqpTP.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tv_mana_2",
+      "name": "TV Mana 2",
+      "logo": "https://i.imgur.com/VYNjVov.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tv_mana_brasil",
+      "name": "TV Mana Brasil",
+      "logo": "https://i.imgur.com/AFb712e.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tv_mana_english",
+      "name": "TV Mana English",
+      "logo": "https://i.imgur.com/I66IkCw.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tv_mana_espanhol",
+      "name": "TV Mana Espanhol",
+      "logo": "https://i.imgur.com/sUlrSwP.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tv_mana_russkiy",
+      "name": "TV Mana Russkiy",
+      "logo": "https://i.imgur.com/fACHqmY.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tvi",
+      "name": "TVI",
+      "logo": "https://i.imgur.com/H9AZgJq.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tvi_ficcao",
+      "name": "TVI Ficcao",
+      "logo": "https://cdn.iol.pt/img/logostvi/branco/tvificcao.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_tvi_reality",
+      "name": "TVI Reality",
+      "logo": "https://i.imgur.com/C9rxqA5.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_v_tvi",
+      "name": "V+ TVI",
+      "logo": "https://i.imgur.com/HHHCHCT.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pt_way_tv",
+      "name": "Way TV",
+      "logo": "https://i.ibb.co/gdpvKpS/cropped-Asset-1.png",
+      "group": "Portugal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

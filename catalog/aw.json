@@ -1,0 +1,171 @@
+{
+  "id": "aw",
+  "name": "AW",
+  "channels": [
+    {
+      "id": "aw_aruba_tv",
+      "name": "Aruba.TV",
+      "logo": "https://i.imgur.com/9fWY09U.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_arubatv",
+      "name": "ArubaTV +",
+      "logo": "https://i.imgur.com/9s6LZJZ.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_balchi_tv",
+      "name": "Balchi TV",
+      "logo": "https://i.imgur.com/XlCaZvF.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_cool_fm_98_9",
+      "name": "Cool FM 98.9",
+      "logo": "https://i.imgur.com/uGE6lZ2.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_heart_radio_aruba",
+      "name": "Heart Radio Aruba",
+      "logo": "https://i.imgur.com/MKZCskA.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_like_gecko_chrome_77_0_3865_90_safari_537_36_group_title_aruba_nos_isla_tv",
+      "name": "like Gecko) Chrome/77.0.3865.90 Safari/537.36\" group-title=\"Aruba\",Nos Isla TV",
+      "logo": "https://i.imgur.com/sH7ZkPx.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://backend-server-dot-telearuba-app.appspot.com/media/livestream23/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/77.0.3865.90 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_like_gecko_chrome_77_0_3865_90_safari_537_36_group_title_aruba_telearuba",
+      "name": "like Gecko) Chrome/77.0.3865.90 Safari/537.36\" group-title=\"Aruba\",Telearuba",
+      "logo": "https://i.imgur.com/PY3P0aM.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://backend-server-dot-telearuba-app.appspot.com/media/livestream13/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/77.0.3865.90 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_power_101_7_fm",
+      "name": "Power 101.7 FM",
+      "logo": "https://i.imgur.com/bkQrXjB.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp11.myplaytv.com/powerfm/powerfm/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_vip_tv",
+      "name": "VIP TV",
+      "logo": "https://i.imgur.com/6N0qITv.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_wavez_fm",
+      "name": "Wavez FM",
+      "logo": "https://i.imgur.com/uyROZSS.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "aw_x_102_7_fm",
+      "name": "X 102.7 FM",
+      "logo": "https://i.imgur.com/28b810Y.png",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

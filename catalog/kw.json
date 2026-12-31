@@ -1,0 +1,171 @@
+{
+  "id": "kw",
+  "name": "الكويت",
+  "channels": [
+    {
+      "id": "kw_ch4teen_documentary",
+      "name": "Ch4Teen Documentary",
+      "logo": "https://i.imgur.com/pHpFGeg.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ch14.tv/live/ch4teendoc/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_1",
+      "name": "KTV 1",
+      "logo": "https://i.imgur.com/kG0d8Ay.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_2",
+      "name": "KTV 2",
+      "logo": "https://i.imgur.com/hB57mNh.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_al_qurain",
+      "name": "KTV Al Qurain",
+      "logo": "https://i.imgur.com/naVEZtj.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b4000000_t64MTA4MHA=.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_arabe",
+      "name": "KTV Arabe",
+      "logo": "https://i.imgur.com/jg3VAxO.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_ethraa",
+      "name": "KTV Ethraa",
+      "logo": "https://i.imgur.com/hqEbc49.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_news",
+      "name": "KTV News",
+      "logo": "https://i.imgur.com/erZ0Ol1.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_sport",
+      "name": "KTV Sport",
+      "logo": "https://i.imgur.com/R1hGX1d.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ktv_sport_plus",
+      "name": "KTV Sport Plus",
+      "logo": "https://i.imgur.com/l4oX0gf.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_marina_tv",
+      "name": "Marina TV",
+      "logo": "https://i.imgur.com/F2PzEaw.png",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kw_ritmu_tv",
+      "name": "Ritmu TV",
+      "logo": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10",
+      "group": "Kuwait",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

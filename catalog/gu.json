@@ -1,0 +1,36 @@
+{
+  "id": "gu",
+  "name": "GU",
+  "channels": [
+    {
+      "id": "gu_star_101_fm",
+      "name": "Star 101 FM",
+      "logo": "https://star101.gu/images/fb_icon.jpg",
+      "group": "Guam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gu_thepoint",
+      "name": "ThePOINT",
+      "logo": "https://i.imgur.com/68I7TWw.png",
+      "group": "Guam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

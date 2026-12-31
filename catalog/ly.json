@@ -1,0 +1,66 @@
+{
+  "id": "ly",
+  "name": "ليبيا",
+  "channels": [
+    {
+      "id": "ly_al_masar_tv",
+      "name": "Al Masar TV",
+      "logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU",
+      "group": "Libya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://starmenajo.com/hls/almasar/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ly_libya_al_wataniya",
+      "name": "Libya Al Wataniya",
+      "logo": "https://i.imgur.com/KSUny9D.jpeg",
+      "group": "Libya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ly_tanasuh_tv",
+      "name": "Tanasuh TV",
+      "logo": "https://i.imgur.com/iBAhM2v.png",
+      "group": "Libya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ly_wasat_tv",
+      "name": "Wasat TV",
+      "logo": "https://i.imgur.com/f9pL2NE.png",
+      "group": "Libya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://alwasat.ly/"
+        }
+      ]
+    }
+  ]
+}

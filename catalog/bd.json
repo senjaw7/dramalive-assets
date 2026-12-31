@@ -1,0 +1,411 @@
+{
+  "id": "bd",
+  "name": "BD",
+  "channels": [
+    {
+      "id": "bd_ananda_tv",
+      "name": "Ananda TV",
+      "logo": "https://i.imgur.com/jkbo7Qe.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_atn_bangla",
+      "name": "ATN Bangla",
+      "logo": "https://i.imgur.com/K1HmMRz.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvsen5.aynaott.com/atnbangla/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_atn_music",
+      "name": "ATN Music",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic.jpg?x50681",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_bangla_vision",
+      "name": "Bangla Vision",
+      "logo": "https://i.imgur.com/nCWgp38.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvsen5.aynaott.com/banglavision/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_boishakhi_tv",
+      "name": "Boishakhi TV",
+      "logo": "https://i.imgur.com/gxL05Y4.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_channel_s",
+      "name": "Channel S",
+      "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_dbc_news",
+      "name": "DBC News",
+      "logo": "https://i.imgur.com/Qbt6q4z.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_duronto_tv",
+      "name": "Duronto TV",
+      "logo": "https://i.imgur.com/gXsddRK.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://box.bbaria.net/DurontoTV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_ekhon_tv",
+      "name": "Ekhon TV",
+      "logo": "https://i.imgur.com/tRrDh6z.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tplay.live/out/bangladesh/ekhontv.index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_ekushey_tv",
+      "name": "Ekushey TV",
+      "logo": "https://i.imgur.com/lRpkGHj.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ekusheyserver.com/etvlivesn.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_gazi_tv",
+      "name": "Gazi TV",
+      "logo": "https://i.imgur.com/2Lzhiq6.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_green_tv",
+      "name": "Green TV",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_m3u_world_4k",
+      "name": "M3U World 4K",
+      "logo": "https://i.imgur.com/9V6lrgV.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (4K)",
+          "url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8",
+          "quality": "4K",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_maasranga_tv",
+      "name": "Maasranga TV",
+      "logo": "https://i.imgur.com/uVZJMed.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_madani_channel_bangla",
+      "name": "Madani Channel Bangla",
+      "logo": "https://i.imgur.com/vIJTVia.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_matribhumi_tv",
+      "name": "Matribhumi TV",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://live.playmax.live/matribhumi/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_movie_bangla",
+      "name": "Movie Bangla",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_my_tv_bangladesh",
+      "name": "My TV (Bangladesh)",
+      "logo": "https://i.imgur.com/475qK5T.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_nan_tv",
+      "name": "NAN TV",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_news_21_bangla_tv",
+      "name": "News 21 Bangla TV",
+      "logo": "https://i.imgur.com/ijuJfmd.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_nexus_tv",
+      "name": "Nexus TV",
+      "logo": "https://i.imgur.com/XcJZKg4.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_ntv_bangladesh",
+      "name": "NTV (Bangladesh)",
+      "logo": "https://i.imgur.com/l75bDTx.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_rajdhani_tv",
+      "name": "Rajdhani TV",
+      "logo": "https://i.imgur.com/MBm2gPz.jpeg",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_rtv_bangladesh",
+      "name": "RTV (Bangladesh)",
+      "logo": "https://i.imgur.com/yu8ugqt.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_rupashi_bangla_tv",
+      "name": "Rupashi Bangla TV",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_t_sports",
+      "name": "T Sports",
+      "logo": "https://i.imgur.com/2JzlorD.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bd_vokta_tv",
+      "name": "Vokta TV",
+      "logo": "https://i.imgur.com/szAGBCU.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vokta.raytahost.com/live/voktatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

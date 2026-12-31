@@ -1,0 +1,36 @@
+{
+  "id": "sr",
+  "name": "SR",
+  "channels": [
+    {
+      "id": "sr_shalom_tv",
+      "name": "Shalom TV",
+      "logo": "https://i.imgur.com/lJ4MLHn.png",
+      "group": "Suriname",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://media.streambrothers.com:1936/8400/8400/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sr_trishul_broadcasting_network",
+      "name": "Trishul Broadcasting Network",
+      "logo": "https://i.imgur.com/Fhl1dtY.jpg",
+      "group": "Suriname",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.suricloud.com/hls/tbntv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

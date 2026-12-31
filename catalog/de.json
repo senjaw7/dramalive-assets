@@ -1,0 +1,6193 @@
+{
+  "id": "de",
+  "name": "ألمانيا",
+  "channels": [
+    {
+      "id": "de_16_anni_e_incinta",
+      "name": "16 Anni e Incinta",
+      "logo": "https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_3sat",
+      "name": "3sat",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_90210",
+      "name": "90210",
+      "logo": "https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_adria_music_television",
+      "name": "Adria Music Television",
+      "logo": "https://i.imgur.com/QoDpnKg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://adriaapp.b-cdn.net/1080p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_adventure_earth",
+      "name": "Adventure Earth",
+      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
+      "group": "Australia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_alex_berlin",
+      "name": "Alex Berlin",
+      "logo": "https://i.imgur.com/eTmHk4e.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_alle_hassen_chris",
+      "name": "Alle hassen Chris",
+      "logo": "https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-622f6e1e2792150007e0b2ff.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_allgau_tv",
+      "name": "Allgau TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_altenburg_tv",
+      "name": "Altenburg TV",
+      "logo": "https://i.imgur.com/3JriZGR.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://58de7a369a9c4.streamlock.net/abgtv/abgtv_1080p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_android_17_sm_s936b_build_cp2a_260605_016_wy_applewebkit_537_36_khtml_like_gecko_version_4_0_chrome_161_0_8219_7_mobile_safari_537_36_group_title_germany_swr_fernsehen_rheinland_pfalz_hd",
+      "name": "Android 17; SM-S936B Build/CP2A.260605.016; wy) AppleWebkit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Germany\",SWR Fernsehen Rheinland-Pfalz HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Linux, Android 17; SM-S936B Build/CP2A.260605.016; wy) AppleWebkit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36",
+          "referrer": "mcdn.swr.de"
+        }
+      ]
+    },
+    {
+      "id": "de_animal_kingdom",
+      "name": "ANIMAL KINGDOM",
+      "logo": "",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_anixe",
+      "name": "Anixe +",
+      "logo": "https://i.imgur.com/hvGJ2oa.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://ma.anixa.tv/clips/stream/anixesd/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_anixe_hd_serie",
+      "name": "Anixe HD Serie",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ma.anixa.tv/clips/stream/anixehd/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ard_alpha",
+      "name": "ARD-alpha",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_aristo_tv",
+      "name": "Aristo TV",
+      "logo": "https://i.imgur.com/DLVjeno.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://ma.anixa.tv/clips/stream/aristo/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_arte_germany",
+      "name": "arte (Germany)",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_arte_germany_hd",
+      "name": "arte (Germany) HD",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_auction_hunters_germany",
+      "name": "Auction Hunters (Germany)",
+      "logo": "https://i.imgur.com/4SPOVN7.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_auction_hunters_germany_gb",
+      "name": "Auction Hunters (Germany) GB",
+      "logo": "https://i.imgur.com/4SPOVN7.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_augsburg_tv",
+      "name": "Augsburg TV",
+      "logo": "https://i.imgur.com/27AKMUL.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_autentic_history",
+      "name": "Autentic History",
+      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png",
+      "group": "Australia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_autentic_travel",
+      "name": "Autentic Travel",
+      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png",
+      "group": "Australia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_auto_motor_und_sport_channel_hd",
+      "name": "auto motor und sport channel HD",
+      "logo": "https://i.imgur.com/o8wOvJ7.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://176.65.153.99:3001/play/a005/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_avatar_germany",
+      "name": "Avatar (Germany)",
+      "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_awkward_germany",
+      "name": "Awkward (Germany)",
+      "logo": "https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_baden_tv",
+      "name": "Baden TV",
+      "logo": "https://i.imgur.com/L6vE9Bz.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_becker_germany",
+      "name": "Becker (Germany)",
+      "logo": "https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_bibel_tv",
+      "name": "Bibel TV",
+      "logo": "https://i.imgur.com/RLwmrk3.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_bibel_tv_impuls",
+      "name": "Bibel TV Impuls",
+      "logo": "https://i.imgur.com/k4tbW3W.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_bibel_tv_musik",
+      "name": "Bibel TV Musik",
+      "logo": "https://i.imgur.com/yIqOcP5.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_big_brother_classic",
+      "name": "BIG BROTHER CLASSIC",
+      "logo": "https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-663e09e4b18d700008e48dcf.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_blk_regional_tv",
+      "name": "BLK Regional TV",
+      "logo": "https://i.imgur.com/JLgnPG1.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_bob_esponja",
+      "name": "Bob Esponja",
+      "logo": "https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_br_fernsehen",
+      "name": "BR Fernsehen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_br_fernsehen_sud",
+      "name": "BR Fernsehen Sud",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cagney_lacey",
+      "name": "Cagney & Lacey",
+      "logo": "https://images.pluto.tv/channels/6960c5a906d76f50db2816dc/colorLogoPNG_1767949823270.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cc_pluto_tv",
+      "name": "CC Pluto TV",
+      "logo": "https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cin_cin",
+      "name": "Cin Cin",
+      "logo": "https://images.pluto.tv/channels/65cb78b83a116800079e2e35/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65cb78b83a116800079e2e35.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_666_by_pluto_tv",
+      "name": "Cine 666 by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_action_by_pluto_tv",
+      "name": "Cine Action by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_by_pluto_tv",
+      "name": "Cine by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_catastrophe_by_pluto_tv",
+      "name": "Cine Catastrophe by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/65a69ef53af63d000825e0ee/colorLogoPNG_1751272916058.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65a69ef53af63d000825e0ee.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_d_asie_by_pluto_tv",
+      "name": "Cine d'Asie by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_horreur_by_pluto_tv",
+      "name": "Cine Horreur by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_retro_by_pluto_tv",
+      "name": "Cine Retro by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_romance_by_pluto_tv",
+      "name": "Cine Romance by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_sci_fi_by_pluto_tv",
+      "name": "Cine Sci-Fi by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_thrillers_by_pluto_tv",
+      "name": "Cine Thrillers by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cine_western_by_pluto_tv",
+      "name": "Cine Western by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_cira_tv",
+      "name": "Cira TV",
+      "logo": "https://i.imgur.com/YFnmSLW.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_comedia_a_lo_bestia_de_pluto_tv",
+      "name": "Comedia a lo bestia de Pluto TV",
+      "logo": "https://images.pluto.tv/channels/68de3db35fc0afe85de0b843/colorLogoPNG_1759402494389.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_comedy_central_germany",
+      "name": "Comedy Central (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ma.anixa.tv/clips/stream/comedy_central/playlist.php",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_csi_crime_scene_investigation",
+      "name": "CSI: Crime Scene Investigation",
+      "logo": "https://images.pluto.tv/channels/6304f8d5ffb61000071ab478/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6304f8d5ffb61000071ab478.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_curiosity_channel",
+      "name": "Curiosity Channel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_curiosity_now_en",
+      "name": "Curiosity NOW EN",
+      "logo": "https://i.imgur.com/gJ9eMaG.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_da_vinci",
+      "name": "Da Vinci",
+      "logo": "https://i.imgur.com/iBx7K1M.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://212.70.131.37:8000/play/a03c",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_da_vinci_asia_vietnam",
+      "name": "Da Vinci Asia Vietnam",
+      "logo": "https://i.imgur.com/iBx7K1M.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vmttv.dpdns.org/tv360?id=davinci-hd",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_das_erste_hd",
+      "name": "Das Erste HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dasding_90_8",
+      "name": "DASDING 90.8",
+      "logo": "https://i.imgur.com/BmklHs8.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dazn_darts_x_pluto_tv",
+      "name": "DAZN Darts x Pluto TV",
+      "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dazn_heldinnen_x_pluto_tv",
+      "name": "DAZN Heldinnen x Pluto TV",
+      "logo": "https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_deluxe_dance",
+      "name": "Deluxe Dance",
+      "logo": "https://i.imgur.com/Qu7t15Y.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_deluxe_lounge",
+      "name": "Deluxe Lounge",
+      "logo": "https://i.imgur.com/pgCA35z.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/stvp-CHAJ0500413A",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_deluxe_music",
+      "name": "Deluxe Music",
+      "logo": "https://i.imgur.com/HimuPPb.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_deluxe_rap",
+      "name": "Deluxe Rap",
+      "logo": "https://i.imgur.com/s3h67hx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dmax_germany",
+      "name": "DMAX (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://5.180.164.197:8080/DMAX/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dmf",
+      "name": "DMF",
+      "logo": "https://i.imgur.com/sJaBU7X.jpeg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dokusat",
+      "name": "Dokusat",
+      "logo": "https://i.imgur.com/GadfTwF.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_drake_josh",
+      "name": "Drake & Josh",
+      "logo": "https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dw_arabic",
+      "name": "DW Arabic",
+      "logo": "https://i.imgur.com/8MRNFb9.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dw_english",
+      "name": "DW English",
+      "logo": "https://i.imgur.com/8MRNFb9.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dw_espanol",
+      "name": "DW Espanol",
+      "logo": "https://i.imgur.com/8MRNFb9.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_dw_russian",
+      "name": "DW Russian",
+      "logo": "https://i.imgur.com/8MRNFb9.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_echtjetzt_tv",
+      "name": "EchtJetzt TV",
+      "logo": "https://i.ibb.co/ccNRGVj/download-10.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_erz_tv_stollberg",
+      "name": "Erz-TV Stollberg",
+      "logo": "https://i.imgur.com/6FHl9B1.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ewtn_germany",
+      "name": "EWTN (Germany)",
+      "logo": "https://i.imgur.com/NXeygNk.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_filstalwelle",
+      "name": "Filstalwelle",
+      "logo": "https://i.imgur.com/19iKLvf.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_finest_tv_288p",
+      "name": "Finest TV (288p)",
+      "logo": "https://i.imgur.com/1uoP10V.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://media.finest.tv/hls/live.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_folx_music_television",
+      "name": "Folx Music Television",
+      "logo": "https://i.imgur.com/ze04puX.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://folxapp.b-cdn.net/1080p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_franken_fernsehen",
+      "name": "Franken Fernsehen",
+      "logo": "https://i.imgur.com/3pGGLLD.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_geordie_shore_germany",
+      "name": "Geordie Shore (Germany)",
+      "logo": "https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_geordie_shore_germany_gb",
+      "name": "Geordie Shore (Germany) GB",
+      "logo": "https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_germany_shore",
+      "name": "Germany Shore",
+      "logo": "https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_grjngo_western_movies",
+      "name": "Grjngo Western Movies",
+      "logo": "https://i.imgur.com/wFqhK3p.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hamburg_1",
+      "name": "Hamburg 1",
+      "logo": "https://i.imgur.com/df3yY8W.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.hamburg1.de/live_abr/hamburg1_abr/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_handystar_404p",
+      "name": "Handystar (404p)",
+      "logo": "https://i.imgur.com/oMIygVf.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hgtv_germany",
+      "name": "HGTV (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://46.244.99.71:8181/stream/18/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hope_channel_german",
+      "name": "Hope Channel German",
+      "logo": "https://i.imgur.com/I9BbJR0.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hr_fernsehen",
+      "name": "hr-fernsehen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hr_fernsehen_hd",
+      "name": "hr-fernsehen HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hse",
+      "name": "HSE",
+      "logo": "https://i.imgur.com/IecRNCk.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hse_extra",
+      "name": "HSE Extra",
+      "logo": "https://i.imgur.com/nvMpbip.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_hse_trend",
+      "name": "HSE Trend",
+      "logo": "https://i.imgur.com/qwh2urX.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_il_testimone",
+      "name": "Il Testimone",
+      "logo": "https://images.pluto.tv/channels/61fbd3f0733df400076c9a2d/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-61fbd3f0733df400076c9a2d.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_investigation_by_pluto_tv",
+      "name": "Investigation by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_istuff",
+      "name": "iSTUFF",
+      "logo": "https://i.imgur.com/1V3UXVb.jpg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_judge_judy_germany",
+      "name": "Judge Judy (Germany)",
+      "logo": "https://images.pluto.tv/channels/622f498d119b4c000719c0b7/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_juwelo_germany",
+      "name": "Juwelo (Germany)",
+      "logo": "https://i.imgur.com/vmX8Qin.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_k_tv_germany",
+      "name": "K-TV (Germany)",
+      "logo": "https://i.imgur.com/2Fhbmdk.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_k_tv_english",
+      "name": "K-TV English",
+      "logo": "https://i.imgur.com/CkC7nPS.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_kabel_eins",
+      "name": "kabel eins",
+      "logo": "https://i.imgur.com/6pulSHZ.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_kaufbei_tv",
+      "name": "KaufBei TV",
+      "logo": "https://i.imgur.com/CVJWiM0.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://elephant.t62a.com/hls/8103/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_kika",
+      "name": "KiKA",
+      "logo": "https://i.imgur.com/vZdNp5S.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_kika_hd",
+      "name": "KiKA HD",
+      "logo": "https://i.imgur.com/vZdNp5S.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_kulturmd",
+      "name": "KulturMD",
+      "logo": "https://i.imgur.com/io7cJ1Z.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_labor14",
+      "name": "labor14",
+      "logo": "https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_lausitzwelle",
+      "name": "Lausitzwelle",
+      "logo": "https://i.imgur.com/4kYF4bK.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_light_channel_germany",
+      "name": "Light Channel (Germany)",
+      "logo": "https://i.imgur.com/0OmBlfE.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://streamer1.streamhost.org:1935/salive/lctvde/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_149_0_0_0_safari_537_3_group_title_germany_tvrus",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Germany\",TVRUS",
+      "logo": "https://i.imgur.com/2mJKi7g.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://213.91.179.28:8000/play/a082",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_austria_axn_black_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Austria\",AXN Black (Germany)",
+      "logo": "https://i.imgur.com/Peo1QiZ.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://46.244.99.71:8181/stream/35/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_austria_nick_jr_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Austria\",Nick Jr. (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_axn_black_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",AXN Black (Germany)",
+      "logo": "https://i.imgur.com/Peo1QiZ.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://46.244.99.71:8181/stream/35/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_axn_white_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",AXN White (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://46.244.99.71:8181/stream/50/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_nick_jr_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Nick Jr. (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_nicktoons_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Nicktoons (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/112/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_sky_sport_f1",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Sky Sport F1",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/51/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_sky_sport_golf",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Sky Sport Golf",
+      "logo": "https://i.imgur.com/nhhbHvs.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/56/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_sky_sport_mix",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Sky Sport Mix",
+      "logo": "https://i.imgur.com/erx02nr.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/53/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_sky_sport_news",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Sky Sport News",
+      "logo": "https://upload.wikimedia.org/wikipedia/de/thumb/c/cc/Sky_Sport_News_2020.svg/960px-Sky_Sport_News_2020.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/49/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_sky_sport_tennis",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Sky Sport Tennis",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/55/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_germany_sky_sport_top_event",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Germany\",Sky Sport Top Event",
+      "logo": "https://i.imgur.com/kQ6cVNx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/50/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_international_axn_black_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"International\",AXN Black (Germany)",
+      "logo": "https://i.imgur.com/Peo1QiZ.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://46.244.99.71:8181/stream/35/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_international_nick_jr_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"International\",Nick Jr. (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_liechtenstein_nick_jr_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Liechtenstein\",Nick Jr. (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "Liechtenstein",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_luxembourg_nick_jr_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Luxembourg\",Nick Jr. (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "Luxembourg",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_switzerland_axn_black_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Switzerland\",AXN Black (Germany)",
+      "logo": "https://i.imgur.com/Peo1QiZ.png",
+      "group": "Switzerland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://46.244.99.71:8181/stream/35/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_switzerland_nick_jr_germany",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Switzerland\",Nick Jr. (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "Switzerland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_germany_one_germany_hd",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Germany\",One (Germany) HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "mcdn-one.ard.de"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_germany_radio_bremen_fernsehen_hd",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Germany\",Radio Bremen Fernsehen HD",
+      "logo": "https://i.imgur.com/wsTOcuX.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "rbhlslive.akamaized.net"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_germany_rtlup",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Germany\",RTLup",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8",
+          "quality": "576p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "https://w1.hopslan.com"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_germany_tele_5",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Germany\",TELE 5",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8",
+          "quality": "576p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "https://w1.hopslan.com/"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_germany_voxup",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Germany\",Voxup",
+      "logo": "https://i.imgur.com/tUTspbW.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8",
+          "quality": "576p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "https://w1.hopslan.com/"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_germany_welt",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Germany\",WELT",
+      "logo": "https://i.imgur.com/s4TZoxx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8",
+          "quality": "576p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "https://s5.hopslan.com"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_international_rtlup",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"International\",RTLup",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8",
+          "quality": "576p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "https://w1.hopslan.com"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_switzerland_rtlup",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Switzerland\",RTLup",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png",
+      "group": "Switzerland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8",
+          "quality": "576p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "https://w1.hopslan.com"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_version_4_0_chrome_161_0_8219_7_mobile_safari_537_36_group_title_germany_sr_fernsehen_hd",
+      "name": "like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Germany\",SR Fernsehen HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A .260605.016; wy) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36",
+          "referrer": "sr-live.ard-mcdn.de"
+        }
+      ]
+    },
+    {
+      "id": "de_like_gecko_verslon_4_0_chrome_161_0_8219_7_mobile_safari_537_36_group_title_germany_ard_alpha_hd",
+      "name": "like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Germany\",ARD-alpha HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36",
+          "referrer": "mcdr.br.de"
+        }
+      ]
+    },
+    {
+      "id": "de_magentamusik_360",
+      "name": "MagentaMusik 360",
+      "logo": "https://i.imgur.com/R74gG7U.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.magentamusik.de/csm/573870/magentamusik1/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mc_tv",
+      "name": "MC TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/tr/c/ca/MC_TV_logosu.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mcleods_tochter",
+      "name": "McLeods Tochter",
+      "logo": "https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-66c6fcfc6838ee00085beb1a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mdf_1",
+      "name": "MDF.1",
+      "logo": "https://i.imgur.com/IFGXK6u.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mdr_fernsehen",
+      "name": "MDR Fernsehen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mdr_fernsehen_sachsen_anhalt",
+      "name": "MDR Fernsehen Sachsen Anhalt",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mdr_fernsehen_thuringen",
+      "name": "MDR Fernsehen Thuringen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_medium_germany",
+      "name": "Medium (Germany)",
+      "logo": "https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_more_than_sports_tv",
+      "name": "More Than Sports TV",
+      "logo": "https://i.imgur.com/SLrjImc.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_more_tv_crime",
+      "name": "More TV Crime",
+      "logo": "https://images.pluto.tv/channels/639b558c73423d00071ce624/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_motorvision",
+      "name": "Motorvision+",
+      "logo": "https://i.imgur.com/5cs5GkJ.png",
+      "group": "Bulgaria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        },
+        {
+          "label": "سيرفر 2",
+          "url": "https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mtv_germany",
+      "name": "MTV (Germany)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ma.anixa.tv/clips/stream/mtv/playlist.php",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mtv_classics",
+      "name": "MTV CLASSICS",
+      "logo": "https://images.pluto.tv/channels/5f92b56a367e170007cd43f4/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f92b56a367e170007cd43f4.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mtv_embarazada_a_los_16",
+      "name": "MTV Embarazada a los 16",
+      "logo": "https://images.pluto.tv/channels/5f98537a5a4341000733aefe/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mtv_jerseys",
+      "name": "MTV Jerseys",
+      "logo": "https://images.pluto.tv/channels/62ac3d7dc23b400008ae5b5a/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mtv_originals",
+      "name": "MTV Originals",
+      "logo": "https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_mtv_verguenza_ajena",
+      "name": "MTV Verguenza ajena",
+      "logo": "https://images.pluto.tv/channels/63eb9495a8b227000841bf64/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_munchen_tv",
+      "name": "Munchen TV",
+      "logo": "https://i.imgur.com/lt7xNWW.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_n_tv",
+      "name": "n-tv",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_n24_doku",
+      "name": "N24 Doku",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/N24Doku.svg/960px-N24Doku.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60080e8a4bf36000076a81b1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nachrichten_360",
+      "name": "Nachrichten 360",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4300003MR_20251209T125847SQUARE.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ndr_fernsehen",
+      "name": "NDR Fernsehen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ndr_fernsehen_international",
+      "name": "NDR Fernsehen International",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ndr_fernsehen_mecklenburg_vorpommern",
+      "name": "NDR Fernsehen Mecklenburg Vorpommern",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ndr_fernsehen_niedersachsen",
+      "name": "NDR Fernsehen Niedersachsen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ndr_fernsehen_schleswig_holstein",
+      "name": "NDR Fernsehen Schleswig Holstein",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nick_jr_club_germany",
+      "name": "Nick Jr. Club (Germany)",
+      "logo": "https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nick_comedy_central_1",
+      "name": "Nick/Comedy Central +1",
+      "logo": "https://i.imgur.com/08ZUI9k.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://90.183.52.46:4000/play/a046/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nickelodeon_germany",
+      "name": "Nickelodeon (Germany)",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nickelodeon_classics",
+      "name": "Nickelodeon Classics",
+      "logo": "https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_niederbayern_tv",
+      "name": "Niederbayern TV",
+      "logo": "https://i.imgur.com/9uaMgTk.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_niederbayern_tv_deggendorf_straubing",
+      "name": "Niederbayern TV Deggendorf & Straubing",
+      "logo": "https://i.imgur.com/mAaIh3C.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_niederbayern_tv_landshut",
+      "name": "Niederbayern TV Landshut",
+      "logo": "https://i.imgur.com/5sHzZAh.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream03.welocal.stream/stream/fhd-nbylandshut_75262/ngrp:stream_all/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_niederbayern_tv_passau",
+      "name": "Niederbayern TV Passau",
+      "logo": "https://i.imgur.com/0wnFhNi.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nitro",
+      "name": "Nitro",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_noa4_hamburg",
+      "name": "noa4 Hamburg",
+      "logo": "https://i.imgur.com/7A2LRKI.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_noa4_norderstedt",
+      "name": "noa4 Norderstedt",
+      "logo": "https://i.imgur.com/941nrGb.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nordtv24",
+      "name": "NordTV24",
+      "logo": "https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_nrwision",
+      "name": "NRWision",
+      "logo": "https://i.imgur.com/RkF2Kmx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_oberpfalz_tv",
+      "name": "Oberpfalz TV",
+      "logo": "https://i.imgur.com/ISI5KDd.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_of_tv_offenbach",
+      "name": "OF-TV Offenbach",
+      "logo": "https://i.imgur.com/WAcxCJr.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5864df9ceac85.streamlock.net/germanpictures-live/_definst_/mp4:streamschedule/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_dessau",
+      "name": "OK Dessau",
+      "logo": "https://i.imgur.com/nx4Wc8l.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-dessau_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_flensburg",
+      "name": "OK Flensburg",
+      "logo": "https://i.imgur.com/NPbfgQC.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_kaiserslautern",
+      "name": "OK Kaiserslautern",
+      "logo": "https://i.imgur.com/MRrETTh.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.ok54.de/abr_okkl/webstream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_kassel",
+      "name": "OK Kassel",
+      "logo": "https://i.imgur.com/igZ9sx2.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.ok54.de/mok-ks/kassel/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_kiel",
+      "name": "OK Kiel",
+      "logo": "https://i.imgur.com/eToHabX.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_magdeburg",
+      "name": "OK Magdeburg",
+      "logo": "https://i.imgur.com/zftoymR.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-magdeburg_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_merseburg_querfurt",
+      "name": "OK Merseburg-Querfurt",
+      "logo": "https://i.imgur.com/QfzdESc.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_rhein_main",
+      "name": "OK Rhein-Main",
+      "logo": "https://i.imgur.com/XsmPI4N.jpg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://s.ok54.de/mok-rm/mok-rm/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_salzwedel",
+      "name": "OK Salzwedel",
+      "logo": "https://i.imgur.com/jDmiTOS.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_stendal",
+      "name": "OK Stendal",
+      "logo": "https://i.imgur.com/s9wo85l.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_trier",
+      "name": "OK Trier",
+      "logo": "https://i.imgur.com/nq32HIs.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.ok54.de/ott/webstream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_weinstrasse_neustadt_432p",
+      "name": "OK Weinstrasse Neustadt (432p)",
+      "logo": "https://i.imgur.com/bjTajXb.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://s.ok54.de/okweinstrasse/okweinstrasse/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_wernigerode",
+      "name": "OK Wernigerode",
+      "logo": "https://i.imgur.com/3gQvhSy.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok_tv_ludwigshafen",
+      "name": "OK-TV Ludwigshafen",
+      "logo": "https://i.imgur.com/xiDeF8Y.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.ok54.de/oklu/livestream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok4",
+      "name": "OK4",
+      "logo": "https://i.imgur.com/cUlMOlt.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.ok54.de/abr_ok4/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ok54",
+      "name": "OK54",
+      "logo": "https://ok54.de/wp-content/uploads/2013/04/ok54_logo_schwarz.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_one_adria",
+      "name": "One Adria",
+      "logo": "https://i.imgur.com/NYkMamU.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://oneadriaapp.b-cdn.net/1080p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_one_music_television",
+      "name": "One Music Television",
+      "logo": "https://i.imgur.com/dLgoKJ0.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://oneapp.b-cdn.net/1080p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_parlamentsfernsehen_1",
+      "name": "Parlamentsfernsehen 1",
+      "logo": "https://i.imgur.com/mksEgwx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_parlamentsfernsehen_2",
+      "name": "Parlamentsfernsehen 2",
+      "logo": "https://i.imgur.com/mksEgwx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk2/_definst_/live/video/hk2_de.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_parlamentsfernsehen_3",
+      "name": "Parlamentsfernsehen 3",
+      "logo": "https://i.imgur.com/mksEgwx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk3/_definst_/live/video/hk3_de.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_phoenix",
+      "name": "phoenix",
+      "logo": "https://i.imgur.com/T1532t9.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_90_s_classics",
+      "name": "Pluto TV 90's Classics",
+      "logo": "https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_adult_animation",
+      "name": "Pluto TV Adult Animation",
+      "logo": "https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-67f68bd2135aeda9ddf0ef54.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_alberto_sordi",
+      "name": "Pluto TV Alberto Sordi",
+      "logo": "https://images.pluto.tv/channels/661f8f01801af800083d9d81/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-661f8f01801af800083d9d81.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_alien_invasion_germany",
+      "name": "Pluto TV Alien Invasion (Germany)",
+      "logo": "https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_american_true_crime",
+      "name": "Pluto TV American True Crime",
+      "logo": "https://images.pluto.tv/channels/692ebafce72f03e07e7df985/colorLogoPNG_1768902223754.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_animales",
+      "name": "Pluto TV Animales",
+      "logo": "https://images.pluto.tv/channels/600ae6a78d801e0007117d21/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_animals",
+      "name": "Pluto TV Animals",
+      "logo": "https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_animals_gb",
+      "name": "Pluto TV Animals GB",
+      "logo": "https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_animation",
+      "name": "Pluto TV Animation",
+      "logo": "https://images.pluto.tv/channels/612f761008a9e50007984ba0/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-612f761008a9e50007984ba0.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_animaux",
+      "name": "Pluto TV Animaux",
+      "logo": "https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_anime_go",
+      "name": "Pluto TV ANIME GO!",
+      "logo": "https://images.pluto.tv/channels/691b3669c48674840c3b832a/colorLogoPNG_1778491402325.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_aventure",
+      "name": "Pluto TV Aventure",
+      "logo": "https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_brigade_criminelle",
+      "name": "Pluto TV Brigade Criminelle",
+      "logo": "https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_britain_at_war",
+      "name": "Pluto TV Britain at War",
+      "logo": "https://images.pluto.tv/channels/625e8cb585ef320007806caf/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_britische_serien",
+      "name": "Pluto TV Britische Serien",
+      "logo": "https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-677e5a3d7bffa6000808dbf2.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_bud_terence_germany",
+      "name": "Pluto TV Bud & Terence (Germany)",
+      "logo": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-64be7398e4391c0008cdedfe.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_catastrofes",
+      "name": "Pluto TV Catastrofes",
+      "logo": "https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_christmas_tutto_l_anno",
+      "name": "Pluto TV Christmas tutto l'anno",
+      "logo": "https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoPNG_1770018716998.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-612e05b885183d0007958101.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cine_comedia_germany",
+      "name": "Pluto TV Cine Comedia (Germany)",
+      "logo": "https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoPNG_1769092378955.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cine_de_autor",
+      "name": "Pluto TV Cine de autor",
+      "logo": "https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cine_romantico",
+      "name": "Pluto TV Cine Romantico",
+      "logo": "https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoPNG_1747044085204.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cinema_italiano",
+      "name": "Pluto TV Cinema Italiano",
+      "logo": "https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cinema_orientale",
+      "name": "Pluto TV Cinema Orientale",
+      "logo": "https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_classic_tv",
+      "name": "Pluto TV Classic TV",
+      "logo": "https://images.pluto.tv/channels/5d134a74ca91eedee1630faa/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cocina",
+      "name": "Pluto TV Cocina",
+      "logo": "https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_comedia_made_in_spain",
+      "name": "Pluto TV Comedia made in Spain",
+      "logo": "https://images.pluto.tv/channels/5f1abce155a03d0007718834/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_comedias_romanticas",
+      "name": "Pluto TV Comedias Romanticas",
+      "logo": "https://images.pluto.tv/channels/655b5d865812e80008843bd1/colorLogoPNG_1747044085522.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_comedie",
+      "name": "Pluto TV Comedie",
+      "logo": "https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_comedies_cultes",
+      "name": "Pluto TV Comedies Cultes",
+      "logo": "https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_conspiracy",
+      "name": "Pluto TV Conspiracy",
+      "logo": "https://images.pluto.tv/channels/5d4ae94ef1a1bbb350ca41bb/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_crime",
+      "name": "Pluto TV Crime",
+      "logo": "https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_crime_gb",
+      "name": "Pluto TV Crime GB",
+      "logo": "https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cucina",
+      "name": "Pluto TV Cucina",
+      "logo": "https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoPNG_1774519163545.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa718a8ec810007d87fee.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cuisine",
+      "name": "Pluto TV Cuisine",
+      "logo": "https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_cult_films_germany",
+      "name": "Pluto TV Cult Films (Germany)",
+      "logo": "https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_dating",
+      "name": "Pluto TV Dating",
+      "logo": "https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_deutsche_comedy",
+      "name": "Pluto TV Deutsche Comedy",
+      "logo": "https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6672f49f61a39900089db68e.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_diseno",
+      "name": "Pluto TV Diseno",
+      "logo": "https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_documentari",
+      "name": "Pluto TV Documentari",
+      "logo": "https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa8a5709d6b0007b132fe.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_explore",
+      "name": "Pluto TV Explore",
+      "logo": "https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_family_movie_club",
+      "name": "Pluto TV Family Movie Club",
+      "logo": "https://images.pluto.tv/channels/5dc3fc6b9133f500099c7d98/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_fantasy_horror",
+      "name": "Pluto TV Fantasy & Horror",
+      "logo": "https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoPNG_1753696741486.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_film_germany",
+      "name": "Pluto TV Film (Germany)",
+      "logo": "https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_film_azione",
+      "name": "Pluto TV Film Azione",
+      "logo": "https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_film_commedia",
+      "name": "Pluto TV Film Commedia",
+      "logo": "https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_film_romantici",
+      "name": "Pluto TV Film Romantici",
+      "logo": "https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_film_storici",
+      "name": "Pluto TV Film Storici",
+      "logo": "https://images.pluto.tv/channels/68750875759366af05a151ce/colorLogoPNG_1756144116606.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-68750875759366af05a151ce.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_film_thriller",
+      "name": "Pluto TV Film Thriller",
+      "logo": "https://images.pluto.tv/channels/608aa5e995132a00075f7005/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_food",
+      "name": "Pluto TV Food",
+      "logo": "https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_food_gb",
+      "name": "Pluto TV Food GB",
+      "logo": "https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_french_collection",
+      "name": "Pluto TV French Collection",
+      "logo": "https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_gasolina",
+      "name": "Pluto TV Gasolina",
+      "logo": "https://images.pluto.tv/channels/65bd0f53dc10a40008e68b96/colorLogoPNG_1747382175081.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65bd0f53dc10a40008e68b96.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_gore_slasher",
+      "name": "Pluto TV Gore & Slasher",
+      "logo": "https://images.pluto.tv/channels/66b0dfa1d512590008bfa7fd/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_haialarm",
+      "name": "Pluto TV Haialarm",
+      "logo": "https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_histoire",
+      "name": "Pluto TV Histoire",
+      "logo": "https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_historia_germany",
+      "name": "Pluto TV Historia (Germany)",
+      "logo": "https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_horror_serien",
+      "name": "Pluto TV Horror-Serien",
+      "logo": "https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-67ff7d9c7fc25e0e72451bc9.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_impacto",
+      "name": "Pluto TV Impacto",
+      "logo": "https://images.pluto.tv/channels/68adc697116b783a33f99e6c/colorLogoPNG_1760448745473.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_inside",
+      "name": "Pluto TV Inside",
+      "logo": "https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_invasion_alien",
+      "name": "Pluto TV Invasion Alien",
+      "logo": "https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_investigation",
+      "name": "Pluto TV Investigation",
+      "logo": "https://images.pluto.tv/channels/63808dc806aa4700075f319a/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_k_drama",
+      "name": "Pluto TV K-Drama",
+      "logo": "https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_kids_classics",
+      "name": "Pluto TV Kids Classics",
+      "logo": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_kids_classics_fr",
+      "name": "Pluto TV Kids Classics FR",
+      "logo": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_kult_comedies",
+      "name": "Pluto TV Kult Comedies",
+      "logo": "https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-66337de656fc840008ff7a65.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_kultfilme",
+      "name": "Pluto TV Kultfilme",
+      "logo": "https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5dde47b63585b500099f74ec.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_legami_letali",
+      "name": "Pluto TV Legami Letali",
+      "logo": "https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoPNG_1747395859514.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-64808a8c536e0c0008a276d1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_motor_germany",
+      "name": "Pluto TV Motor (Germany)",
+      "logo": "https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_movies",
+      "name": "Pluto TV Movies",
+      "logo": "https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_movies_gb",
+      "name": "Pluto TV Movies GB",
+      "logo": "https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_mystery",
+      "name": "Pluto TV Mystery",
+      "logo": "https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_natura",
+      "name": "Pluto TV Natura",
+      "logo": "https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoPNG_1773147389391.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60802b37709d6b0007b0c549.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_nature",
+      "name": "Pluto TV Nature",
+      "logo": "https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_notti_di_passione",
+      "name": "Pluto TV Notti di Passione",
+      "logo": "https://images.pluto.tv/channels/6911c9704316999535eb21cf/colorLogoPNG_1766041294522.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_petrolheads",
+      "name": "Pluto TV PetrolHeads",
+      "logo": "https://images.pluto.tv/channels/65a7b0814a10d800085ff2df/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_polar",
+      "name": "Pluto TV Polar",
+      "logo": "https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_polizeiserien",
+      "name": "Pluto TV Polizeiserien",
+      "logo": "https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_psycho",
+      "name": "Pluto TV Psycho",
+      "logo": "https://images.pluto.tv/channels/65ce480a78df2200131c597b/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_real_life",
+      "name": "Pluto TV Real Life",
+      "logo": "https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoPNG_1775123848385.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_retro_toons",
+      "name": "Pluto TV Retro Toons",
+      "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_retro_toons_gb",
+      "name": "Pluto TV Retro Toons GB",
+      "logo": "https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_scherzi_e_risate",
+      "name": "Pluto TV Scherzi e risate",
+      "logo": "https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-609404b0a8ec810007d8de9d.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_sci_fi_series",
+      "name": "Pluto TV Sci-fi Series",
+      "logo": "https://images.pluto.tv/channels/619247c34a270700077c8415/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-619247c34a270700077c8415.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_serie",
+      "name": "Pluto TV Serie",
+      "logo": "https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_serie_crime",
+      "name": "Pluto TV Serie Crime",
+      "logo": "https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoPNG_1750402183051.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_serie_it",
+      "name": "Pluto TV Serie IT",
+      "logo": "https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_serie_sci_fi",
+      "name": "Pluto TV Serie Sci-Fi",
+      "logo": "https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-67ed14aaf7c5d70b9089c3bf.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_series_criminales",
+      "name": "Pluto TV Series criminales",
+      "logo": "https://images.pluto.tv/channels/65cf6ab58145cb0008129ca8/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_series_fantastiques",
+      "name": "Pluto TV Series Fantastiques",
+      "logo": "https://images.pluto.tv/channels/625ec7a1c853fd00073b38fd/colorLogoPNG_1775048560569.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_sherlock",
+      "name": "Pluto TV Sherlock",
+      "logo": "https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_shore",
+      "name": "Pluto TV Shore",
+      "logo": "https://images.pluto.tv/channels/67e3b0d2443f0671bc8a1297/colorLogoPNG_1747721158520.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-67e3b0d2443f0671bc8a1297.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_sitcoms",
+      "name": "Pluto TV Sitcoms",
+      "logo": "https://images.pluto.tv/channels/5d767ab2b456c8cf265ce921/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_sitcoms_gb",
+      "name": "Pluto TV Sitcoms GB",
+      "logo": "https://images.pluto.tv/channels/5d767ab2b456c8cf265ce921/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_space_germany",
+      "name": "Pluto TV Space (Germany)",
+      "logo": "https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_space_germany_gb",
+      "name": "Pluto TV Space (Germany) GB",
+      "logo": "https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_sport_germany",
+      "name": "Pluto TV Sport (Germany)",
+      "logo": "https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_star_trek_germany",
+      "name": "Pluto TV Star Trek (Germany)",
+      "logo": "https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_star_trek_animation",
+      "name": "Pluto TV Star Trek: Animation",
+      "logo": "https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_storia",
+      "name": "Pluto TV Storia",
+      "logo": "https://images.pluto.tv/channels/65253fdf3fd33c00080214a3/colorLogoPNG_1773147329671.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65253fdf3fd33c00080214a3.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_super_kids",
+      "name": "Pluto TV Super Kids",
+      "logo": "https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_teen",
+      "name": "Pluto TV Teen",
+      "logo": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_teen_fr",
+      "name": "Pluto TV Teen FR",
+      "logo": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_teen_it",
+      "name": "Pluto TV Teen IT",
+      "logo": "https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-63eb573ba99571000897135b.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_telenovelas_clasicas",
+      "name": "Pluto TV Telenovelas Clasicas",
+      "logo": "https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_telerealite_france",
+      "name": "Pluto TV Telerealite France",
+      "logo": "https://images.pluto.tv/channels/699865ccac36b147e74619fe/colorLogoPNG_1779788356699.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_toons_fr",
+      "name": "Pluto TV Toons FR",
+      "logo": "https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_toto",
+      "name": "Pluto TV Toto",
+      "logo": "https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoPNG_1774617972809.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_tough_jobs",
+      "name": "Pluto TV Tough Jobs",
+      "logo": "https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_viaggi",
+      "name": "Pluto TV Viaggi",
+      "logo": "https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoPNG_1774882201565.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_western",
+      "name": "Pluto TV Western",
+      "logo": "https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_western_es",
+      "name": "Pluto TV Western ES",
+      "logo": "https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_western_it",
+      "name": "Pluto TV Western IT",
+      "logo": "https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_western_serien",
+      "name": "Pluto TV Western Serien",
+      "logo": "https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-682453215c646751955e1204.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_pluto_tv_zombies",
+      "name": "Pluto TV Zombies",
+      "logo": "https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_prosieben",
+      "name": "ProSieben",
+      "logo": "https://i.imgur.com/zZOk3nh.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_punktum_fernsehen",
+      "name": "PUNKTum Fernsehen",
+      "logo": "https://i.imgur.com/3yamOmw.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/punktum_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_qvc_germany",
+      "name": "QVC (Germany)",
+      "logo": "https://i.imgur.com/EybRtsI.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_qvc_style_germany",
+      "name": "QVC Style (Germany)",
+      "logo": "https://i.imgur.com/DwdkHGj.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_qvc_zwei",
+      "name": "QVC Zwei",
+      "logo": "https://i.imgur.com/f94kPed.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_radio_21_tv",
+      "name": "Radio 21 TV",
+      "logo": "https://i.imgur.com/u8OhwI1.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_radio_bremen_fernsehen",
+      "name": "Radio Bremen Fernsehen",
+      "logo": "https://i.imgur.com/wsTOcuX.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_radio_weser_tv_bremen",
+      "name": "Radio Weser TV Bremen",
+      "logo": "",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://5857499ee635b.streamlock.net/radiowesertv-live/_definst_/mp4:livestreamTV/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ran1",
+      "name": "RAN1",
+      "logo": "https://i.imgur.com/zRg2BEa.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ran1_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rbb_fernsehen",
+      "name": "rbb Fernsehen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rbb_fernsehen_berlin",
+      "name": "rbb Fernsehen Berlin",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rbb_fernsehen_brandenburg",
+      "name": "rbb Fernsehen Brandenburg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rbw",
+      "name": "RBW",
+      "logo": "https://i.imgur.com/A0UKdix.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_regio_tv_bodensee",
+      "name": "Regio TV Bodensee",
+      "logo": "https://i.imgur.com/3koyLef.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_regio_tv_stuttgart",
+      "name": "Regio TV Stuttgart",
+      "logo": "https://i.imgur.com/3koyLef.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rfh",
+      "name": "RFH",
+      "logo": "https://i.imgur.com/8DZa7in.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rfo",
+      "name": "RFO",
+      "logo": "https://i.imgur.com/902BHGL.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream01.stream.welocal.world/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ric",
+      "name": "RiC",
+      "logo": "https://i.imgur.com/4wMZ8Em.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_ric_today",
+      "name": "RiC.today",
+      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/d/d8/RiC.today_%282021-.n.v.%29.png/revision/latest?cb=20250526154046",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rock_antenne",
+      "name": "Rock Antenne",
+      "logo": "https://i.imgur.com/nvFXRjH.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.rockantenne.de/rockantenne/stream/mp3",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rockland_tv",
+      "name": "Rockland TV",
+      "logo": "https://i.imgur.com/6ve1FTN.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live.creacast.com/rockland-radio/smil:rockland-radio.smil/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rt_de",
+      "name": "RT DE",
+      "logo": "https://i.imgur.com/v1PIbB2.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rtl_germany",
+      "name": "RTL (Germany)",
+      "logo": "https://i.imgur.com/94K94k2.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rtl_zwei",
+      "name": "RTL Zwei",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_rtl_zwei_schweiz",
+      "name": "RTL Zwei Schweiz",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",
+      "group": "Switzerland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_saarland_fernsehen_1",
+      "name": "Saarland Fernsehen 1",
+      "logo": "https://i.imgur.com/OodehFV.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_saarland_fernsehen_2",
+      "name": "Saarland Fernsehen 2",
+      "logo": "https://i.imgur.com/Yv7j4ia.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sabrina_the_teenage_witch",
+      "name": "Sabrina The Teenage Witch",
+      "logo": "https://images.pluto.tv/channels/66276091cee0d900085fe053/colorLogoPNG.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sabrina_total_verhext",
+      "name": "Sabrina: Total verhext!",
+      "logo": "https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sachsen_eins",
+      "name": "Sachsen Eins",
+      "logo": "https://i.imgur.com/2EXNdd8.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sachsen_fernsehen_chemnitz",
+      "name": "Sachsen Fernsehen Chemnitz",
+      "logo": "https://i.imgur.com/4SEAbVf.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sachsen_fernsehen_dresden",
+      "name": "Sachsen Fernsehen Dresden",
+      "logo": "https://i.imgur.com/rnvprGj.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sachsen_fernsehen_leipzig",
+      "name": "Sachsen Fernsehen Leipzig",
+      "logo": "https://i.imgur.com/easmJUw.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_salve_tv",
+      "name": "Salve TV",
+      "logo": "https://i.imgur.com/GhKjHMG.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://58de7a369a9c4.streamlock.net/salvetv/ngrp:stream_720p_web/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sat_1_gold",
+      "name": "SAT.1 Gold",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sat_1_gold_hd",
+      "name": "SAT.1 Gold HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://s5.hopslan.com/SAT1GOLD0/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_seenluft24",
+      "name": "Seenluft24",
+      "logo": "https://i.imgur.com/3TgBg9v.jpg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sender_neu_jerusalem",
+      "name": "Sender Neu Jerusalem",
+      "logo": "",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sensacine_tv_x_pluto",
+      "name": "SensaCine TV x Pluto",
+      "logo": "https://images.pluto.tv/channels/676e7b4a4bd636000819c6a7/colorLogoPNG_1748957675934.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_series_by_pluto_tv",
+      "name": "Series by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sixx",
+      "name": "sixx",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sonnenklar_tv",
+      "name": "Sonnenklar TV",
+      "logo": "https://i.imgur.com/g4QeXwF.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sonus_fm",
+      "name": "Sonus FM",
+      "logo": "https://i.imgur.com/h29rUcG.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://www.sonus.fm:1935/public/stream_source/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sophia_tv_germany",
+      "name": "Sophia TV (Germany)",
+      "logo": "https://i.imgur.com/1hNgHbB.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sophia_tv_espanol",
+      "name": "Sophia TV Espanol",
+      "logo": "https://i.imgur.com/T2JPCq2.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sophia_tv_francais",
+      "name": "Sophia TV Francais",
+      "logo": "https://i.imgur.com/T2JPCq2.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_south_park_version_original",
+      "name": "South Park Version Original",
+      "logo": "https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_south_park_butters_collection_germany",
+      "name": "South Park: Butters Collection (Germany)",
+      "logo": "https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-646b14a0e94c3800082a8d3a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_south_park_original_version",
+      "name": "South Park: Original Version",
+      "logo": "https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-646b150a15939400089e2702.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_spongebob_schwammkopf",
+      "name": "SpongeBob Schwammkopf",
+      "logo": "https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sport1_germany",
+      "name": "Sport1 (Germany)",
+      "logo": "https://i.imgur.com/Tsjt7v9.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_sr_fernsehen",
+      "name": "SR Fernsehen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_srf",
+      "name": "SRF",
+      "logo": "https://i.imgur.com/92XNBmr.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_star_trek_the_original_series_germany",
+      "name": "Star Trek: The Original Series (Germany)",
+      "logo": "https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_swr_3_visual_radio",
+      "name": "SWR 3 Visual Radio",
+      "logo": "https://i.imgur.com/PxSgxRO.jpg",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_swr_fernsehen_baden_wurttemberg",
+      "name": "SWR Fernsehen Baden-Wurttemberg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_swr_fernsehen_hd",
+      "name": "SWR Fernsehen HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_swr_fernsehen_rheinland_pfalz",
+      "name": "SWR Fernsehen Rheinland-Pfalz",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tagesschau24",
+      "name": "tagesschau24",
+      "logo": "https://i.imgur.com/LH0Gctv.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_takeshi_s_castle",
+      "name": "Takeshi's Castle",
+      "logo": "https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoPNG.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_teenage_mutant_ninja_turtles",
+      "name": "Teenage Mutant Ninja Turtles",
+      "logo": "https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_teltowkanal",
+      "name": "teltOwkanal",
+      "logo": "https://i.imgur.com/G0cImlU.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_terra_mater_wild",
+      "name": "Terra Mater WILD",
+      "logo": "https://i.imgur.com/EbMK3Ph.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_the_l_word_wenn_frauen_lieben",
+      "name": "The L Word – Wenn Frauen lieben",
+      "logo": "https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoPNG_1769617985920.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-68d2759a59fd82da3226492d.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tide_tv",
+      "name": "Tide TV",
+      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tidetv.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5889e7d0d6e28.streamlock.net/tide-live/_definst_/smil:livestream.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tout_le_monde_deteste_chris",
+      "name": "Tout le monde deteste Chris",
+      "logo": "https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_true_crime_by_pluto_tv",
+      "name": "True Crime by Pluto TV",
+      "logo": "https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_turbo",
+      "name": "Turbo",
+      "logo": "https://images.pluto.tv/channels/66f55c3955567d0008ef9b68/colorLogoPNG.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tv_bozsike_hamburg_hd",
+      "name": "TV Bozsike Hamburg HD",
+      "logo": "https://radiobozsike.com/img/icons/android-chrome-512x512.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rtmp.radiobozsike.com/hls/stream1.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tv_ingolstadt",
+      "name": "TV Ingolstadt",
+      "logo": "https://i.imgur.com/Ymh11VV.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tv_mainfranken",
+      "name": "TV Mainfranken",
+      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tvmainfranken.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvtouringw.iptv-playoutcenter.de/tvtouringw/tvtouringw.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tv_oberfranken",
+      "name": "TV Oberfranken",
+      "logo": "https://i.imgur.com/tjD9fX2.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tv38_sudost_niedersachen",
+      "name": "TV38 Sudost-Niedersachen",
+      "logo": "https://i.imgur.com/ob9JJPU.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tva_germany",
+      "name": "TVA (Germany)",
+      "logo": "https://i.imgur.com/Gg6d4Jb.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_tvrus",
+      "name": "TVRUS+",
+      "logo": "https://i.postimg.cc/BQpQRvFS/tv-rus-plus.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.235.255.32:8001/1:0:1:6AC:3138:13E:820000:0:0:0",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_unserding",
+      "name": "Unserding",
+      "logo": "https://i.imgur.com/4j4MZTT.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://srde.akamaized.net/hls/live/2031842/visualradio-unserding/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_volksmusik_tv",
+      "name": "Volksmusik TV",
+      "logo": "https://i.imgur.com/EsWuCJ3.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_vox",
+      "name": "VOX",
+      "logo": "https://i.imgur.com/QPcmfZb.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_1_live",
+      "name": "WDR 1 Live",
+      "logo": "https://i.imgur.com/RbqDMYx.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen",
+      "name": "WDR Fernsehen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_aachen",
+      "name": "WDR Fernsehen Aachen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018019-b/wdrlz_aachen/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_bielefeld",
+      "name": "WDR Fernsehen Bielefeld",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_bonn",
+      "name": "WDR Fernsehen Bonn",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_dortmund",
+      "name": "WDR Fernsehen Dortmund",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_duisburg",
+      "name": "WDR Fernsehen Duisburg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018024-b/wdrlz_duisburg/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_dusseldorf",
+      "name": "WDR Fernsehen Dusseldorf",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018023-b/wdrlz_duesseldorf/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_essen",
+      "name": "WDR Fernsehen Essen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018027-b/wdrlz_essen/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_munster",
+      "name": "WDR Fernsehen Munster",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018025-b/wdrlz_muensterland/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_siegen",
+      "name": "WDR Fernsehen Siegen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018020-b/wdrlz_siegen/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_wdr_fernsehen_wuppertal",
+      "name": "WDR Fernsehen Wuppertal",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://wdrlokalzeit.akamaized.net/hls/live/2018028-b/wdrlz_wuppertal/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_welt_der_wunder_tv",
+      "name": "Welt der Wunder TV",
+      "logo": "https://i.imgur.com/DLXssJe.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_world_of_freesports",
+      "name": "World of Freesports",
+      "logo": "https://i.imgur.com/lta5Mog.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_yol_tv",
+      "name": "YOL TV",
+      "logo": "https://i.imgur.com/rTBX6lS.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.yoltv.com/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_zdf",
+      "name": "ZDF",
+      "logo": "https://i.imgur.com/rtLb6m9.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_zdf_hd",
+      "name": "ZDF HD",
+      "logo": "https://i.imgur.com/rtLb6m9.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_zdfinfo",
+      "name": "ZDFinfo",
+      "logo": "https://i.imgur.com/vtq1IWp.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_zdfneo",
+      "name": "ZDFneo",
+      "logo": "https://i.imgur.com/1JIIGgL.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "de_zwei_music_television",
+      "name": "Zwei Music Television",
+      "logo": "https://i.imgur.com/RbdpCNf.png",
+      "group": "Germany",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://zweiapp.b-cdn.net/1080p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

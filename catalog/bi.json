@@ -1,0 +1,51 @@
+{
+  "id": "bi",
+  "name": "BI",
+  "channels": [
+    {
+      "id": "bi_buja_tv",
+      "name": "Buja TV",
+      "logo": "https://i.imgur.com/uUTyqNO.png",
+      "group": "Burundi",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bi_rtnb_divertissement",
+      "name": "RTNB Divertissement",
+      "logo": "https://i.imgur.com/vNCVLuO.png",
+      "group": "Burundi",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv2-stream.rtnb.bi/hls/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bi_rtnb_tv",
+      "name": "RTNB TV",
+      "logo": "https://i.imgur.com/xfR5P9F.png",
+      "group": "Burundi",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv1-stream.rtnb.bi/hls/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

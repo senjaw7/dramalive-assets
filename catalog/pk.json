@@ -1,0 +1,1266 @@
+{
+  "id": "pk",
+  "name": "PK",
+  "channels": [
+    {
+      "id": "pk_24_news_hd",
+      "name": "24 News HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_365_news",
+      "name": "365 News",
+      "logo": "https://i.imgur.com/8I6PWof.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_92_news_hd",
+      "name": "92 News HD",
+      "logo": "https://i.imgur.com/eqKrL9S.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_a_sports",
+      "name": "A Sports",
+      "logo": "https://i.imgur.com/EVJuFRs.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_a_plus_tv",
+      "name": "A-Plus TV",
+      "logo": "https://i.imgur.com/uu0UJme.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_aaj_entertainment",
+      "name": "Aaj Entertainment",
+      "logo": "https://i.imgur.com/WK5Cqap.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_aaj_news",
+      "name": "Aaj News",
+      "logo": "https://i.imgur.com/VNGnHYz.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live.msnetworks.net/aaj-news/master.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_abn_news",
+      "name": "ABN News",
+      "logo": "https://i.imgur.com/R7BThkR.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_aik_news_sd",
+      "name": "Aik News SD",
+      "logo": "https://i.imgur.com/svPXoAP.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://cdn23lhr.tamashaweb.com:8087/jazzauth/PNN-abr/live/vsat-84H/chunks.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ary_digital",
+      "name": "ARY Digital",
+      "logo": "https://i.imgur.com/TVP7g03.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/ary-digital/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ary_musik",
+      "name": "ARY Musik",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/b/bb/ARY_Musik_logo.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://live.arydigital.tv/"
+        }
+      ]
+    },
+    {
+      "id": "pk_ary_news",
+      "name": "ARY News",
+      "logo": "https://i.imgur.com/R4KtTbJ.jpg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live.msnetworks.net/ary-news/master.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_aurlife_hd",
+      "name": "aurLife HD",
+      "logo": "https://i.imgur.com/GfWLn3O.jpg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.msnetworks.net/aur-life/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_avt_khyber",
+      "name": "AVT Khyber",
+      "logo": "https://i.imgur.com/FqkABWT.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/avy-khyber/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_bol_entertainment_hd",
+      "name": "Bol Entertainment HD",
+      "logo": "https://i.imgur.com/eajSRFo.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_bs_film",
+      "name": "BS Film",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3953-640x360-FFFFFF.jpg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_bstv_pakistan",
+      "name": "BSTV (Pakistan)",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3952-640x360-FFFFFF.jpg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_capital_tv",
+      "name": "Capital TV",
+      "logo": "https://i.imgur.com/UxAE5O4.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_cartoon_network_pakistan",
+      "name": "Cartoon Network (Pakistan)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_city_41",
+      "name": "City 41",
+      "logo": "https://i.imgur.com/U5BdY2g.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://163.61.227.29:8000/play/a02r/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_city_42",
+      "name": "City 42",
+      "logo": "https://i.imgur.com/vcSFetk.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/city-42/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_discover_pakistan",
+      "name": "Discover Pakistan",
+      "logo": "https://i.imgur.com/IJH47fJ.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_dunya_news",
+      "name": "Dunya News",
+      "logo": "https://i.imgur.com/1PbtW0y.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/dunya-news/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_express_entertainment",
+      "name": "Express Entertainment",
+      "logo": "https://i.imgur.com/rgHbb8W.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_express_news",
+      "name": "Express News",
+      "logo": "https://i.imgur.com/2ugiEOt.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live.msnetworks.net/express-news/master.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_falak_tv",
+      "name": "Falak TV",
+      "logo": "https://i.imgur.com/2TqlNsI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://falak.rst.ae/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_fazal_tv",
+      "name": "Fazal TV",
+      "logo": "https://i.imgur.com/c0fvKia.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_filmax",
+      "name": "Filmax",
+      "logo": "https://i.imgur.com/eLmdZ6k.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://s3.ideationtec.live/Filmax/Filmax.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_geo_news",
+      "name": "Geo News",
+      "logo": "https://i.imgur.com/Op4EsaB.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/geo-news/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_kids_club_tv",
+      "name": "God Stands Kids Club TV",
+      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_kids_club_tv_arabic",
+      "name": "God Stands Kids Club TV Arabic",
+      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_kids_club_tv_chinese",
+      "name": "God Stands Kids Club TV Chinese",
+      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_kids_club_tv_urdu",
+      "name": "God Stands Kids Club TV Urdu",
+      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv",
+      "name": "God Stands TV",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv_arabic",
+      "name": "God Stands TV Arabic",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv_chinese",
+      "name": "God Stands TV Chinese",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv_english",
+      "name": "God Stands TV English",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/EnglishStreaming.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv_hindi",
+      "name": "God Stands TV Hindi",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv_punjabi",
+      "name": "God Stands TV Punjabi",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/PunjabiStreaming.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv_tagalog",
+      "name": "God Stands TV Tagalog",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/Tagalog.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_god_stands_tv_urdu",
+      "name": "God Stands TV Urdu",
+      "logo": "https://i.imgur.com/EO6cYUI.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/UrduStreaming.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_grace_network",
+      "name": "Grace Network",
+      "logo": "https://i.imgur.com/QSaZPJ4.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livecdn.live247stream.com/grace/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_hum_news",
+      "name": "Hum News",
+      "logo": "https://i.imgur.com/9OroocT.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/hum-news/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_hum_sitaray",
+      "name": "Hum Sitaray",
+      "logo": "https://i.imgur.com/D0A0eUJ.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live.msnetworks.net/hum-sitaray/master.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_hum_tv",
+      "name": "Hum TV",
+      "logo": "https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_hum_tv_sd",
+      "name": "Hum TV SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_inplus_pakistan",
+      "name": "InPlus Pakistan",
+      "logo": "https://i.imgur.com/z5AOb2n.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/in-plus/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_isaac_tv",
+      "name": "Isaac TV",
+      "logo": "https://i.imgur.com/RHDbsiO.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livecdn.live247stream.com/isaac/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_jalwa_tv",
+      "name": "Jalwa TV",
+      "logo": "https://i.imgur.com/HWb5Iat.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_jeremiah_tv",
+      "name": "Jeremiah TV",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_joomusic",
+      "name": "JooMusic",
+      "logo": "https://i.imgur.com/KHuKQQL.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_joshua_tv",
+      "name": "Joshua TV",
+      "logo": "https://i.imgur.com/x9xPR2h.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livecdn.live247stream.com/joshua/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_kay2_hd",
+      "name": "Kay2 HD",
+      "logo": "https://i.imgur.com/CRKk0iP.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.msnetworks.net/kay-2/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_king_tv",
+      "name": "King TV",
+      "logo": "https://i.imgur.com/dujrwRE.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ktn_news",
+      "name": "KTN News",
+      "logo": "https://i.imgur.com/RtEzpPQ.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_lahore_news",
+      "name": "Lahore News",
+      "logo": "https://i.imgur.com/bQfQeEA.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_m_news",
+      "name": "M News",
+      "logo": "https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.rabta.stream/M-News/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_m_sports",
+      "name": "M Sports",
+      "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_madani_channel_english",
+      "name": "Madani Channel English",
+      "logo": "https://i.imgur.com/Abi9j0A.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_madani_channel_urdu",
+      "name": "Madani Channel Urdu",
+      "logo": "https://i.imgur.com/MitLeCJ.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_masala_tv",
+      "name": "Masala TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_minimax_pakistan",
+      "name": "Minimax (Pakistan)",
+      "logo": "https://i.imgur.com/TJvf8vd.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_neo_news",
+      "name": "Neo News",
+      "logo": "https://i.imgur.com/9mrbPRs.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_news_one",
+      "name": "News One",
+      "logo": "https://i.imgur.com/ivrRYMk.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_one_golf",
+      "name": "One Golf",
+      "logo": "https://i.imgur.com/7JhaEW5.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_paigham_television",
+      "name": "Paigham Television",
+      "logo": "https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_paighan_tv",
+      "name": "Paighan TV",
+      "logo": "https://i.imgur.com/zokC3gO.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_pk_sports",
+      "name": "PK Sports",
+      "logo": "https://i.imgur.com/qtbSnrY.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_pmi_tv",
+      "name": "PMI TV",
+      "logo": "https://i.imgur.com/SfyCwXj.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.live247stream.com/pmi/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_praise_tv",
+      "name": "Praise TV",
+      "logo": "https://i.imgur.com/T9fIdLs.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livecdn.live247stream.com/praise/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ptv_global",
+      "name": "PTV Global",
+      "logo": "https://i.imgur.com/CWFI3wg.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/ptv-global/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ptv_home",
+      "name": "PTV Home",
+      "logo": "https://i.imgur.com/O1Bavlz.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/ptv-home/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ptv_news",
+      "name": "PTV News",
+      "logo": "https://i.imgur.com/Fpn8VU7.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/ptv-news/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ptv_sports",
+      "name": "PTV Sports",
+      "logo": "https://i.imgur.com/CPm6GHA.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ptv_world",
+      "name": "PTV World",
+      "logo": "https://i.imgur.com/eeDFRgN.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ptvstream1.nayatel.com:8096/transcoder/ptvworldtrc_source/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_public_news",
+      "name": "Public News",
+      "logo": "https://i.imgur.com/q3ij8wO.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/public-tv/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_sab_tv",
+      "name": "SAB TV",
+      "logo": "https://i.imgur.com/hC7Sidr.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_samaa_tv",
+      "name": "Samaa TV",
+      "logo": "https://i.imgur.com/r3U4A1P.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_shine_star_tv",
+      "name": "Shine Star TV",
+      "logo": "https://i.imgur.com/I3lTIeN.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_sky_news_urdu",
+      "name": "Sky News Urdu",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/sky-news-urdu-pk.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_such_tv",
+      "name": "Such TV",
+      "logo": "https://i.imgur.com/yYMh3JJ.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.primexsports.com/suchnews/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_suno_news_hd",
+      "name": "Suno News HD",
+      "logo": "https://i.imgur.com/FeSntVO.jpg",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.msnetworks.net/suno-news/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_ten_sports_pakistan",
+      "name": "Ten Sports Pakistan",
+      "logo": "https://i.imgur.com/7qS6TcE.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pk_zindagi_tv",
+      "name": "Zindagi TV",
+      "logo": "https://i.imgur.com/XBHvR5J.png",
+      "group": "Pakistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

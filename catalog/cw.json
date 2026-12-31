@@ -1,0 +1,81 @@
+{
+  "id": "cw",
+  "name": "CW",
+  "channels": [
+    {
+      "id": "cw_bonce_tv",
+      "name": "Bonce TV",
+      "logo": "https://i.imgur.com/7cVkllH.png",
+      "group": "Curacao",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://seswa.bonce.tv/hls/bonceswa.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cw_hype_radio_tv",
+      "name": "Hype Radio TV",
+      "logo": "https://i.imgur.com/yYAW34T.png",
+      "group": "Curacao",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.hyperadio.nl/tv/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cw_nos_pais",
+      "name": "Nos Pais",
+      "logo": "https://i.imgur.com/ZUob2uZ.png",
+      "group": "Curacao",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cw_tv_direct_13",
+      "name": "TV Direct 13",
+      "logo": "https://i.imgur.com/T2IbQqv.png",
+      "group": "Curacao",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cw_vam_tv",
+      "name": "VAM TV",
+      "logo": "https://i.imgur.com/CD1PffA.png",
+      "group": "Curacao",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

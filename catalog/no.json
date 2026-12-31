@@ -1,0 +1,141 @@
+{
+  "id": "no",
+  "name": "NO",
+  "channels": [
+    {
+      "id": "no_canal_motor",
+      "name": "Canal Motor",
+      "logo": "https://i.imgur.com/nCAt3QN.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_frikanalen",
+      "name": "Frikanalen",
+      "logo": "https://i.imgur.com/rY3Owxl.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://frikanalen.no/stream/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_nrk_super_1080i",
+      "name": "NRK Super (1080i)",
+      "logo": "https://i.imgur.com/xIATe2T.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_nrk_tegnsprak_1080i",
+      "name": "NRK Tegnsprak (1080i)",
+      "logo": "https://i.imgur.com/VCpWG3h.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nrk-live-no.akamaized.net/nrk_tegnspraak/muxed.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_nrk1",
+      "name": "NRK1",
+      "logo": "https://i.imgur.com/9tj8ds7.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://185.19.191.171:8090/NRK1/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_nrk2_1080i",
+      "name": "NRK2 (1080i)",
+      "logo": "https://i.imgur.com/SiAdoK9.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_nrk3_1080i",
+      "name": "NRK3 (1080i)",
+      "logo": "https://i.imgur.com/TNhV2I7.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_tv_ostfold",
+      "name": "TV Ostfold",
+      "logo": "https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamnorge.com:8088/hls/tvo.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "no_tvmodum",
+      "name": "TVModum",
+      "logo": "https://i.imgur.com/kljua5X.png",
+      "group": "Norway",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

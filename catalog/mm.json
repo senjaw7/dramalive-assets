@@ -1,0 +1,291 @@
+{
+  "id": "mm",
+  "name": "MM",
+  "channels": [
+    {
+      "id": "mm_5_plus",
+      "name": "5 Plus",
+      "logo": "https://i.imgur.com/4EHL2mH.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mmtvs.exliatycl.online/5plus/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_channel_9_myanmar",
+      "name": "Channel 9 (Myanmar)",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/6/6e/Channel_9_Myanmar_Logo.jpg",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mmtvs.exliatycl.online/channel9/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_channel_k",
+      "name": "Channel K",
+      "logo": "https://i.imgur.com/6PqxuhF.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mmtvs.exliatycl.online/channelk/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_dvb_tv",
+      "name": "DVB TV",
+      "logo": "https://i.imgur.com/VdezHOv.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-stream.dvb.no/hls/stream_src/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_fortune_tv",
+      "name": "Fortune TV",
+      "logo": "https://i.imgur.com/MM5evnD.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_hluttaw_s_d",
+      "name": "Hluttaw S & D",
+      "logo": "https://i.imgur.com/Gffq8ks.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_m_entertainment_channel",
+      "name": "M Entertainment Channel",
+      "logo": "https://i.imgur.com/6PcdTZ2.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mmtvs.exliatycl.online/mchannel/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mrtv",
+      "name": "MRTV",
+      "logo": "https://i.imgur.com/uyv7oJH.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MRTV-HD/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mrtv_entertainment",
+      "name": "MRTV Entertainment",
+      "logo": "https://i.imgur.com/c9q6oT0.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mrtv_farmer",
+      "name": "MRTV Farmer",
+      "logo": "https://i.imgur.com/f4PWvrW.jpg",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MRTV-FARMER/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mrtv_news",
+      "name": "MRTV News",
+      "logo": "https://i.imgur.com/5eK8Bc4.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mrtv_nrc",
+      "name": "MRTV NRC",
+      "logo": "https://i.imgur.com/5aLFslk.jpg",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mrtv_sports",
+      "name": "MRTV Sports",
+      "logo": "https://i.imgur.com/cFTR4kC.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mwd",
+      "name": "MWD",
+      "logo": "https://i.imgur.com/zyTQG9F.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://203.81.84.130/hls/mwd/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mwd_documentary",
+      "name": "MWD Documentary",
+      "logo": "https://i.imgur.com/4XV7cjU.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://203.81.84.130/hls/mwd_document/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mwd_movies",
+      "name": "MWD Movies",
+      "logo": "https://i.imgur.com/5KRsqeF.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://203.81.84.130/hls/mwd_movie/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_mwd_variety",
+      "name": "MWD Variety",
+      "logo": "https://i.imgur.com/wb3Ku8X.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://203.81.84.130/hls/mwd_variety/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_myanmar_international_tv",
+      "name": "Myanmar International TV",
+      "logo": "https://i.imgur.com/ClmWqE5.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mrtvott.com/cache/MITV/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mm_uni_tv",
+      "name": "Uni TV",
+      "logo": "https://admin.unitvmm.com/storage/images/channels/01KZND8DJVF4FBDKRQRXVN3KXP.png",
+      "group": "Myanmar",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.unitvmm.com/live/unitv01/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "fi",
+  "name": "FI",
+  "channels": [
+    {
+      "id": "fi_eveo",
+      "name": "Eveo",
+      "logo": "https://i.imgur.com/fFIq7tY.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_hero",
+      "name": "Hero",
+      "logo": "https://i.imgur.com/4t5JQLY.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/hero/live.m3u8?hd=true",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_himlen_tv7",
+      "name": "Himlen TV7",
+      "logo": "https://i.imgur.com/k8a7KNn.png",
+      "group": "Sweden",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_jim",
+      "name": "Jim",
+      "logo": "https://i.imgur.com/PkMgY0K.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/jim/live.m3u8?hd=true",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_jrtv_jarviradio",
+      "name": "JRTV Jarviradio",
+      "logo": "https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_liv",
+      "name": "Liv",
+      "logo": "https://i.imgur.com/k6NsXBj.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/liv/live.m3u8?hd=true",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_mtv_ava",
+      "name": "MTV Ava",
+      "logo": "https://i.imgur.com/WxNCiAk.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/ava/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_mtv_sub",
+      "name": "MTV Sub",
+      "logo": "https://i.imgur.com/rmV8LO1.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/sub/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_mtv_uutiset",
+      "name": "MTV Uutiset",
+      "logo": "https://i.imgur.com/ZO8ShOK.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.streaming.a2d.tv/asset/20025962.isml/.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_mtv3",
+      "name": "MTV3",
+      "logo": "https://i.imgur.com/C5rQbBM.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/mtv3/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_nar_tv",
+      "name": "Nar-TV",
+      "logo": "https://i.imgur.com/Ht5yePq.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_national_geographic_finland",
+      "name": "National Geographic (Finland)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_navahang_tv",
+      "name": "Navahang TV",
+      "logo": "https://i.imgur.com/YteKXJy.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://hls.navahang.live/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_nelonen",
+      "name": "Nelonen",
+      "logo": "https://i.imgur.com/BFbCyfY.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/nelonen/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_nopola_news",
+      "name": "Nopola News",
+      "logo": "https://i.imgur.com/vDoQaGl.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_onni_tv",
+      "name": "Onni TV",
+      "logo": "https://i.imgur.com/Vba4jUk.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_star_channel",
+      "name": "STAR Channel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-fi.tvkaista.net/star-channel/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_taevas_tv7",
+      "name": "Taevas TV7",
+      "logo": "https://i.imgur.com/usXedIj.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_taivas_tv7",
+      "name": "Taivas TV7",
+      "logo": "https://i.imgur.com/JyJNiXy.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_yle_teema_fem",
+      "name": "Yle Teema & Fem",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_yle_tv1",
+      "name": "Yle TV1",
+      "logo": "https://i.imgur.com/6yXZwUL.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_yle_tv2",
+      "name": "Yle TV2",
+      "logo": "https://i.imgur.com/4xkc6PL.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fi_ylex",
+      "name": "YleX",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/YleX.svg/960px-YleX.svg.png",
+      "group": "Finland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

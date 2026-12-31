@@ -1,0 +1,21 @@
+{
+  "id": "eh",
+  "name": "EH",
+  "channels": [
+    {
+      "id": "eh_rasd_tv_1080i",
+      "name": "RASD TV (1080i)",
+      "logo": "https://i.imgur.com/9Pb8806.png",
+      "group": "Western Sahara",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "bj",
+  "name": "BJ",
+  "channels": [
+    {
+      "id": "bj_benin_tv_junior",
+      "name": "Benin TV Junior",
+      "logo": "https://i.imgur.com/bWxjtuJ.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_benin_web_tv",
+      "name": "Benin Web TV",
+      "logo": "https://i.imgur.com/CYy4n0N.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.beninwebtv.bj/2/live/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_daabaaru_tv",
+      "name": "Daabaaru TV",
+      "logo": "https://i.imgur.com/G4niWUp.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.daabaaru.bj/hls/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_digital_channel",
+      "name": "Digital Channel",
+      "logo": "https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_eden_tv",
+      "name": "Eden TV",
+      "logo": "https://i.imgur.com/4ClnG0x.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://rtmp.edentv.bj/hls/stream.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_hc2_tv",
+      "name": "HC2 TV",
+      "logo": "https://i.imgur.com/CV38429.jpeg",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.hc2tv.bj/2/live/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_icone_tv",
+      "name": "ICONE TV",
+      "logo": "https://i.imgur.com/Aws11wj.jpeg",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_kassouatv",
+      "name": "KassouaTV",
+      "logo": "https://i.imgur.com/EfX3HNG.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://playtv4k.live/live/kassouatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_le_nouveau_manager_tv",
+      "name": "Le Nouveau Manager TV",
+      "logo": "https://i.imgur.com/pEoOtEf.jpeg",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://lnmlive.com/live/lnmtv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_like_gecko_chrome_119_0_0_0_safari_537_36_group_title_benin_ortb_tv_1080i",
+      "name": "like Gecko) Chrome/119.0.0.0 Safari/537.36\" group-title=\"Benin\",ORTB TV (1080i)",
+      "logo": "https://i.imgur.com/o6zAR88.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_speedline_tv",
+      "name": "Speedline TV",
+      "logo": "https://i.imgur.com/1lXShsh.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bj_tvc_benin",
+      "name": "TVC Benin",
+      "logo": "https://i.imgur.com/oUnEYl5.png",
+      "group": "Benin",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.tvcbenin.com/direct/729c37a1d3319ee21991227b1f84c687.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

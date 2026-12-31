@@ -1,0 +1,231 @@
+{
+  "id": "sn",
+  "name": "SN",
+  "channels": [
+    {
+      "id": "sn_a2i_music",
+      "name": "A2i Music",
+      "logo": "https://i.imgur.com/Fykhzxh.jpg",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_a2i_naija",
+      "name": "A2i Naija",
+      "logo": "https://i.imgur.com/yq7ghPE.jpg",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_a2i_religion",
+      "name": "A2i Religion",
+      "logo": "https://i.imgur.com/54WrwyN.jpg",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_ahlou_sunnah_tv",
+      "name": "Ahlou Sunnah TV",
+      "logo": "https://sunnahmediagroupe.com/logo.webp",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv.sunnahmediagroupe.com/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_amani_tv",
+      "name": "Amani TV",
+      "logo": "https://i.imgur.com/0cY4K7G.png",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://goccn.cloud/hls/amanitv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_chabiba_tv",
+      "name": "Chabiba TV",
+      "logo": "https://i.imgur.com/qVTOklV.png",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_cnm_tv",
+      "name": "CNM TV",
+      "logo": "https://i.ibb.co/0cfdGKv/1630802325205.jpg",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_diaspora_24",
+      "name": "Diaspora 24",
+      "logo": "https://i.imgur.com/4devfx1.png",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_gms_tv",
+      "name": "GMS TV",
+      "logo": "https://i.imgur.com/Ue02CIH.png",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_louga_tv",
+      "name": "Louga TV",
+      "logo": "https://i.ibb.co/xXZ5kFy/unnamed.jpg",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_one_nation_tv",
+      "name": "One Nation TV",
+      "logo": "https://i.imgur.com/RGHbkZU.png",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://endour.net/hls/One_nationtv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_seneweb_tv",
+      "name": "Seneweb TV",
+      "logo": "https://i.imgur.com/i9P2qjs.png",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_senjeunes_tv",
+      "name": "SenJeunes TV",
+      "logo": "https://i.imgur.com/MeCSPsI.jpg",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_sunulabel_tv",
+      "name": "SunuLabel TV",
+      "logo": "https://i.imgur.com/Ibp7IBk.jpeg",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sn_telemusik_senegal",
+      "name": "TeleMusik Senegal",
+      "logo": "https://i.imgur.com/dPAPLsd.png",
+      "group": "Senegal",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

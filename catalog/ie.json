@@ -1,0 +1,231 @@
+{
+  "id": "ie",
+  "name": "IE",
+  "channels": [
+    {
+      "id": "ie_cula4",
+      "name": "Cula4",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://41.180.140.146:4200/bysid/2106",
+          "quality": "576p",
+          "userAgent": "Win64",
+          "referrer": "https://www.cula4.com"
+        }
+      ]
+    },
+    {
+      "id": "ie_dublin_community_television",
+      "name": "Dublin Community Television",
+      "logo": "https://i.imgur.com/Jmvq8qA.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_f1_channel",
+      "name": "F1 Channel",
+      "logo": "https://i.imgur.com/cjXzWsI.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_ireland_tg4_hd",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Ireland\",TG4 HD",
+      "logo": "https://i.imgur.com/XiAKb4E.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://fastly.live.brightcove.com/6383454185112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODM0NTQxODUxMTIifQ.ew7cLos627bxwnnm45ZoK0PsMsrjzqNbHNbqGJwYM9g/chunklist-dvr_hls720p.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "fastly.live.brightcove.com"
+        }
+      ]
+    },
+    {
+      "id": "ie_oireachtas_tv",
+      "name": "Oireachtas TV",
+      "logo": "https://i.imgur.com/aC4fsCI.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_oireachtas_tv_committee_room_1",
+      "name": "Oireachtas TV Committee Room 1",
+      "logo": "https://i.imgur.com/JLYqKC0.jpg",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_oireachtas_tv_committee_room_2",
+      "name": "Oireachtas TV Committee Room 2",
+      "logo": "https://i.imgur.com/2Wxx2jK.jpg",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_oireachtas_tv_committee_room_3",
+      "name": "Oireachtas TV Committee Room 3",
+      "logo": "https://i.imgur.com/EoAQeg5.jpg",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_oireachtas_tv_committee_room_4",
+      "name": "Oireachtas TV Committee Room 4",
+      "logo": "https://i.imgur.com/U9U4rgs.jpg",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_oireachtas_tv_dail_eireann",
+      "name": "Oireachtas TV Dail Eireann",
+      "logo": "https://i.imgur.com/mexKiS0.jpg",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_oireachtas_tv_seanad_eireann",
+      "name": "Oireachtas TV Seanad Eireann",
+      "logo": "https://i.imgur.com/c5TI2DT.jpg",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_premier_sports_1",
+      "name": "Premier Sports 1",
+      "logo": "https://i.imgur.com/eOybZMU.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://94.130.33.171:8089/160/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_rtejr",
+      "name": "RTEjr",
+      "logo": "https://i.imgur.com/E3jxqu9.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://41.180.140.146:4200/bysid/2117",
+          "quality": "Auto",
+          "userAgent": "Win64",
+          "referrer": "https://www.rte.ie/"
+        }
+      ]
+    },
+    {
+      "id": "ie_sky_news",
+      "name": "Sky News",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ie_tg4",
+      "name": "TG4",
+      "logo": "https://i.imgur.com/XiAKb4E.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

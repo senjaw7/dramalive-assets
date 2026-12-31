@@ -1,0 +1,186 @@
+{
+  "id": "si",
+  "name": "SI",
+  "channels": [
+    {
+      "id": "si_arena_sport_1_premium",
+      "name": "Arena Sport 1 Premium",
+      "logo": "https://i.imgur.com/csv6YsL.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vhWLdkJ_3C0RZgs4W19uhl8S3kU0l__4SxERjFMDgcT6",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_exodus_tv",
+      "name": "Exodus TV",
+      "logo": "https://i.imgur.com/WKr5ncQ.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://584943999.r.worldssl.net/584943999/_definst_/vzivo/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_folx_slovenija",
+      "name": "Folx Slovenija",
+      "logo": "https://i.imgur.com/RK1IASU.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://folxsloapp.b-cdn.net/1080p/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_history_slovenia",
+      "name": "History (Slovenia)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_kanal_a",
+      "name": "Kanal A",
+      "logo": "https://i.imgur.com/JHNpcqF.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamer01.xploretv.si/__cl/cg:prod/__c/A1_SI_AKANALHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_televizija_urslja",
+      "name": "Televizija Urslja",
+      "logo": "https://i.imgur.com/PZwdXlN.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://ott.sgn.net/hls/tvurslja.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_trzic_tv",
+      "name": "Trzic TV",
+      "logo": "https://i.imgur.com/VZiaoqz.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vpn.video2go.live:444/trzic/tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_tv_slo_1",
+      "name": "TV SLO 1",
+      "logo": "https://i.imgur.com/E3YmlxF.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO1HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_tv_slo_1_hd",
+      "name": "TV SLO 1 HD",
+      "logo": "https://i.imgur.com/E3YmlxF.png",
+      "group": "Bosnia and Herzegovina",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_tv_slo_2_hd",
+      "name": "TV SLO 2 HD",
+      "logo": "https://i.imgur.com/OPlzjjv.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_tv_slo_3",
+      "name": "TV SLO 3",
+      "logo": "https://i.imgur.com/yPb2FKg.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO3HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "si_tv_veseljak_golica_hd",
+      "name": "TV Veseljak Golica HD",
+      "logo": "https://i.imgur.com/49VrbSW.png",
+      "group": "Slovenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

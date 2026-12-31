@@ -1,0 +1,171 @@
+{
+  "id": "xk",
+  "name": "XK",
+  "channels": [
+    {
+      "id": "xk_kohavision",
+      "name": "Kohavision",
+      "logo": "https://i.imgur.com/LOi9yma.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_rtk_3",
+      "name": "RTK 3",
+      "logo": "https://i.imgur.com/Ut9VcT3.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_rtv21",
+      "name": "RTV21",
+      "logo": "https://i.imgur.com/AqQltGh.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_t7",
+      "name": "T7",
+      "logo": "https://i.imgur.com/b7FvSJj.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_tv_arberia_3_femije",
+      "name": "TV Arberia 3 Femije",
+      "logo": "https://i.imgur.com/zLRzyVS.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ssh101.bozztv.com/ssh101/rtvarberia3/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_tv_arberia_4_muzike",
+      "name": "TV Arberia 4 Muzike",
+      "logo": "https://i.imgur.com/zLRzyVS.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ssh101.bozztv.com/ssh101/rtvarberia4/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_tv_arberia_retro_hits",
+      "name": "TV Arberia Retro Hits",
+      "logo": "https://i.imgur.com/zLRzyVS.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ssh101.bozztv.com/ssh101/rtvarberiaretro/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_tv_arta",
+      "name": "TV Arta",
+      "logo": "https://i.imgur.com/MAhJkK9.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_tv_dielli",
+      "name": "TV Dielli",
+      "logo": "https://i.imgur.com/kLl3ar5.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://stream.tvdielli.com:8081/dielli/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_tv_opoja",
+      "name": "TV Opoja",
+      "logo": "https://i.imgur.com/hxi4Qiq.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "xk_tv_syri",
+      "name": "TV Syri",
+      "logo": "https://i.imgur.com/ZQuFosn.png",
+      "group": "Kosovo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

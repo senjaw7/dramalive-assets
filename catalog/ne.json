@@ -1,0 +1,66 @@
+{
+  "id": "ne",
+  "name": "NE",
+  "channels": [
+    {
+      "id": "ne_dounia_tv",
+      "name": "Dounia TV",
+      "logo": "https://i.imgur.com/ENBCDaQ.png",
+      "group": "Niger",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ne_saraounia_tv",
+      "name": "Saraounia TV",
+      "logo": "https://i.imgur.com/O8XIcpH.png",
+      "group": "Niger",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ne_tal_tv",
+      "name": "Tal TV",
+      "logo": "https://i.imgur.com/KWMP0t1.png",
+      "group": "Niger",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mediaserver1.castpin.com/hls/taltv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ne_tele_sahel",
+      "name": "Tele Sahel",
+      "logo": "https://i.imgur.com/vboq428.png",
+      "group": "Niger",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mediaserver1.castpin.com/hls/telesahel/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

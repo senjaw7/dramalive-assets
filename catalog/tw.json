@@ -1,0 +1,568 @@
+{
+  "id": "tw",
+  "name": "TW",
+  "channels": [
+    {
+      "id": "tw_beautiful_life_tv",
+      "name": "Beautiful Life TV",
+      "logo": "https://i.imgur.com/hkwcBM9.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_cgntv_chinese",
+      "name": "CGNTV Chinese",
+      "logo": "https://i.imgur.com/bPoPAbR.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_cti_entertainment",
+      "name": "CTi Entertainment",
+      "logo": "https://i.imgur.com/FLzDLMv.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_cti_variety",
+      "name": "CTi Variety",
+      "logo": "https://i.imgur.com/tqsKObw.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://23.237.10.66:16372",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_cts",
+      "name": "CTS",
+      "logo": "https://upload.wikimedia.org/wikipedia/zh/8/8a/CTS_Logo.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "rtmp://59.124.75.138:1935/sat/tv111",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_cts_news",
+      "name": "CTS News",
+      "logo": "https://i.imgur.com/V1EVtRm.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://seb.sason.top/sc/hsxw_fhd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_daai_1",
+      "name": "DaAi 1",
+      "logo": "https://i.imgur.com/KdJi9af.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://pulltv1.wanfudaluye.com/live/tv1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_daai_2",
+      "name": "DaAi 2",
+      "logo": "https://i.imgur.com/KdJi9af.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_dali_tv",
+      "name": "Dali TV",
+      "logo": "https://i.imgur.com/pFIMLsA.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_discovery_asia_taiwan",
+      "name": "Discovery Asia Taiwan",
+      "logo": "https://i.imgur.com/foLICwL.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://125.227.210.55:1004/VideoInput/play.ts",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ebc_financial_news",
+      "name": "EBC Financial News",
+      "logo": "https://i.imgur.com/uFDkOhV.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://seb.sason.top/sc/dscjxw_fhd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ebc_foreign_movie",
+      "name": "EBC Foreign Movie",
+      "logo": "https://i.imgur.com/oUhYdea.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ebc_movie",
+      "name": "EBC Movie",
+      "logo": "https://i.imgur.com/wCHFqoD.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ebc_news",
+      "name": "EBC News",
+      "logo": "https://i.imgur.com/QFZs80p.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://seb.sason.top/sc/dsxw_fhd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ebc_variety",
+      "name": "EBC Variety",
+      "logo": "https://i.imgur.com/H0lfVpg.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ftv_taiwan",
+      "name": "FTV (Taiwan)",
+      "logo": "https://i.imgur.com/q8ahtbT.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        },
+        {
+          "label": "سيرفر 2 (720p)",
+          "url": "http://seb.sason.top/ptv/ftv.php?id=tw",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ftv_one",
+      "name": "FTV One",
+      "logo": "https://i.imgur.com/HBT2o0I.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://seb.sason.top/ptv/ftv.php?id=dy",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_good_2",
+      "name": "Good 2",
+      "logo": "https://i.imgur.com/YxFRoft.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.streamingfast.net/osmflivech2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_good_tv_taiwan",
+      "name": "Good TV (Taiwan)",
+      "logo": "https://i.imgur.com/k28Kc3o.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.streamingfast.net/osmflivech1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_hakka_tv",
+      "name": "Hakka TV",
+      "logo": "https://i.imgur.com/1CdGSbU.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_indigenous_tv",
+      "name": "Indigenous TV",
+      "logo": "https://i.imgur.com/vmk4F9u.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_mtv_taiwan",
+      "name": "MTV (Taiwan)",
+      "logo": "https://i.imgur.com/b9rvTjr.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_pts_3",
+      "name": "PTS 3",
+      "logo": "https://i.imgur.com/I6sVDDt.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_set_news",
+      "name": "SET News",
+      "logo": "https://i.imgur.com/EGVbAvJ.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://seb.sason.top/sc/sllive_fhd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_sjtv",
+      "name": "SJTV",
+      "logo": "https://i.imgur.com/PTsFn9B.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_supreme_master_tv",
+      "name": "Supreme Master TV",
+      "logo": "https://i.imgur.com/kFMHayP.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://lbs-us1.suprememastertv.com/720p.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_taiwan_indigenous_tv",
+      "name": "Taiwan Indigenous TV",
+      "logo": "https://i.imgur.com/QqIdVqz.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_taiwan_plus_tv",
+      "name": "Taiwan Plus TV",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ttv_taiwan",
+      "name": "TTV (Taiwan)",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_ttv_news",
+      "name": "TTV News",
+      "logo": "https://i.imgur.com/AfkK0gv.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_tvbs_news",
+      "name": "TVBS News",
+      "logo": "https://i.imgur.com/171lwfg.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://seb.sason.top/sc/tvbsxw_fhd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_tvbs_asia",
+      "name": "TVBS-Asia",
+      "logo": "https://i.imgur.com/4S1rkhm.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_videoland_drama",
+      "name": "Videoland Drama",
+      "logo": "https://drama.videoland.com.tw/images/drama_logo.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_videoland_max_tv",
+      "name": "Videoland Max TV",
+      "logo": "https://i.imgur.com/YGOpkiy.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_videoland_movie",
+      "name": "Videoland Movie",
+      "logo": "https://i.imgur.com/nrurO3e.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_videoland_sports",
+      "name": "Videoland Sports",
+      "logo": "https://i.imgur.com/9FCjq5E.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tw_wxtv",
+      "name": "WXTV",
+      "logo": "https://i.imgur.com/s8tiTeb.png",
+      "group": "Taiwan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

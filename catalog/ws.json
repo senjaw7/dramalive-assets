@@ -1,0 +1,21 @@
+{
+  "id": "ws",
+  "name": "WS",
+  "channels": [
+    {
+      "id": "ws_tv3_samoa",
+      "name": "TV3 (Samoa)",
+      "logo": "https://i.imgur.com/VT2Tqmr.png",
+      "group": "Samoa",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

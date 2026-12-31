@@ -1,0 +1,51 @@
+{
+  "id": "mc",
+  "name": "MC",
+  "channels": [
+    {
+      "id": "mc_monaco_info",
+      "name": "Monaco Info",
+      "logo": "https://i.imgur.com/dIrKYH7.png",
+      "group": "Monaco",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://webtv.monacoinfo.com/live/prod/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mc_superyacht_tv",
+      "name": "Superyacht TV",
+      "logo": "https://i.imgur.com/cgjgjE1.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sy.wns.live/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mc_tv_monaco",
+      "name": "TV Monaco",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

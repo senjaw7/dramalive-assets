@@ -1,0 +1,81 @@
+{
+  "id": "bq",
+  "name": "BQ",
+  "channels": [
+    {
+      "id": "bq_bonaire_tv",
+      "name": "Bonaire.tv",
+      "logo": "https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png",
+      "group": "Bonaire",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bq_energia_tv",
+      "name": "Energia TV",
+      "logo": "https://i.imgur.com/GVKjI5c.jpeg",
+      "group": "Aruba",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bq_live99fm",
+      "name": "Live99FM",
+      "logo": "https://i.imgur.com/U43UrQT.png",
+      "group": "Bonaire",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://media.streambrothers.com:1936/8014/8014/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bq_nostv_bonaire",
+      "name": "NosTV Bonaire",
+      "logo": "https://i.imgur.com/GINI6oP.png",
+      "group": "Bonaire",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://streaming.flamingotv.net/nostv/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "bq_nostv_bonaire_2",
+      "name": "NosTV Bonaire 2",
+      "logo": "https://i.imgur.com/9pQdGw1.png",
+      "group": "Bonaire",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream2.nostvbonaire.com/hls/0/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

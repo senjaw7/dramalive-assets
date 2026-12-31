@@ -1,0 +1,2271 @@
+{
+  "id": "ua",
+  "name": "UA",
+  "channels": [
+    {
+      "id": "ua_1_1_international_hd",
+      "name": "1+1 International HD",
+      "logo": "https://i.imgur.com/LOY0rtp.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_1_1_marafon",
+      "name": "1+1 Marafon",
+      "logo": "https://i.imgur.com/smQKa2G.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_100_news",
+      "name": "100% NEWS",
+      "logo": "https://i.imgur.com/bSXKdK5.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_24_kanal",
+      "name": "24 Kanal",
+      "logo": "https://pbs.twimg.com/profile_images/1498285886714298374/EMSJzC-0_400x400.jpg",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_36_6_tv",
+      "name": "36.6 TV",
+      "logo": "https://i.imgur.com/sC0K5BZ.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_apostrophe_tv",
+      "name": "Apostrophe TV",
+      "logo": "https://i.imgur.com/LCXvbQX.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_army_tv",
+      "name": "Army TV",
+      "logo": "https://i.imgur.com/pGByjbh.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_atr",
+      "name": "ATR",
+      "logo": "https://i.imgur.com/lRJAXC7.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_avers",
+      "name": "Avers",
+      "logo": "https://i.imgur.com/rHHz94D.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://avers.pp.ua/hls/efir.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_balta_tv_768p",
+      "name": "Balta TV (768p)",
+      "logo": "https://cdn.teleon.tv/logo/balta-tv-ua.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://194.50.51.34/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_bambarbia_tv",
+      "name": "BamBarBia.TV",
+      "logo": "https://i.imgur.com/zdRvy87.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_black_sea_tv",
+      "name": "Black Sea TV",
+      "logo": "https://i.imgur.com/D8YJzHV.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_channel_11_ukraine",
+      "name": "Channel 11 (Ukraine)",
+      "logo": "https://i.imgur.com/y78saaG.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_channel_24_ukraine",
+      "name": "Channel 24 (Ukraine)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_channel_5_ukraine",
+      "name": "Channel 5 (Ukraine)",
+      "logo": "https://i.imgur.com/a9JJXPk.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_channel_7_ukraine",
+      "name": "Channel 7 Ukraine",
+      "logo": "https://i.imgur.com/9Ll0BIo.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_channel_8_ukraine",
+      "name": "Channel 8 (Ukraine)",
+      "logo": "https://i.imgur.com/6Sr5vJD.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_cherniveckiy_promin",
+      "name": "Cherniveckiy promin",
+      "logo": "https://i.imgur.com/O9nQ5po.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://langate.tv/promin/live_720/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_chp_info",
+      "name": "ChP info",
+      "logo": "https://i.imgur.com/2cYzroj.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_dacha",
+      "name": "Dacha",
+      "logo": "https://i.imgur.com/xq6p9BZ.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_dim",
+      "name": "DIM",
+      "logo": "https://i.imgur.com/3cjaXIF.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_dnipro_tv",
+      "name": "Dnipro TV",
+      "logo": "https://i.imgur.com/mbPTVh1.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_donbass_online",
+      "name": "Donbass Online",
+      "logo": "https://i.imgur.com/8h3kOI1.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://176.110.1.30:1935/live/donbasonline/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_eko_tv",
+      "name": "Eko TV",
+      "logo": "https://i.imgur.com/WovATGb.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8",
+          "quality": "720p",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_espreso_tv",
+      "name": "Espreso TV",
+      "logo": "https://i.imgur.com/xNatV8K.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_ewtn_ukraine",
+      "name": "EWTN Ukraine",
+      "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_filmua_live",
+      "name": "FilmUA Live",
+      "logo": "https://i.imgur.com/kizTBgS.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_filmuadrama",
+      "name": "FilmUADrama",
+      "logo": "https://i.imgur.com/Hnwsh5d.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_freedom",
+      "name": "FREEDOM",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash4.antik.sk/live/test_uatv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_git",
+      "name": "GIT",
+      "logo": "https://i.imgur.com/b5K5Uwh.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.uagit.tv/gittv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_glas",
+      "name": "Glas",
+      "logo": "https://i.imgur.com/l5FEP9w.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_happy_radio_tv",
+      "name": "Happy Radio TV",
+      "logo": "https://i.imgur.com/PAw36qJ.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.mediacp.eu:8081/happyradio/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_herson_plyus",
+      "name": "Herson Plyus",
+      "logo": "https://i.imgur.com/DKDVoyD.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://46.175.163.130/ks_plus/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_history_ukraine",
+      "name": "History Ukraine",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://dtv.vol.net.ua/History_HD/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_history2_ukraine",
+      "name": "History2 Ukraine",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://dtv.vol.net.ua/H2-HD/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_hollywood_ukraine",
+      "name": "Hollywood Ukraine",
+      "logo": "https://i.imgur.com/eVqPfRk.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://dtv.vol.net.ua/Hollywood-HD/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_hope_channel_ukraine",
+      "name": "Hope Channel Ukraine",
+      "logo": "https://i.imgur.com/mUx2P29.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_i_ua_tv",
+      "name": "I-UA.tv",
+      "logo": "https://i.imgur.com/t1OABVZ.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_inter",
+      "name": "Inter+",
+      "logo": "https://i.imgur.com/Y392Hh4.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_irt",
+      "name": "IRT",
+      "logo": "https://i.imgur.com/tDTUIRm.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_islandia",
+      "name": "Islandia",
+      "logo": "https://i.imgur.com/9ql4jXv.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_itv",
+      "name": "ITV",
+      "logo": "https://i.imgur.com/NZdT9yJ.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_izmail_tv_384p",
+      "name": "Izmail TV (384p)",
+      "logo": "https://i.imgur.com/CxsUpGz.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_k2",
+      "name": "K2",
+      "logo": "https://i.imgur.com/NMhydr5.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_kus_kus",
+      "name": "Kus-Kus",
+      "logo": "https://i.imgur.com/4a4qX0P.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_kyiv",
+      "name": "Kyiv",
+      "logo": "https://i.imgur.com/TVuCY4N.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_lale",
+      "name": "Lale",
+      "logo": "https://i.imgur.com/CNhqVHd.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_149_0_0_0_safari_537_3_group_title_bulgaria_viasat_kino_ukraine_bulgaria",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Bulgaria\",Viasat Kino (Ukraine) Bulgaria",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
+      "group": "Bulgaria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://85.14.32.26:8800/udp/239.100.10.100:5000",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_ukraine_my_ukraina",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Ukraine\",My Ukraina+",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%D0%9C%D0%B8-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2B_%282024%29.svg/250px-%D0%9C%D0%B8-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2B_%282024%29.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_152_0_0_0_safari_537_36_group_title_ukraine_konkurent_ukraine",
+      "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Konkurent Ukraine",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%9A%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D1%82_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0_%282025%29.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMtY2RuMi5keXZ5YXBwLmNvbS9rb25rdXJlbnQtdWtyYWluYS90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg/dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmphR0Z1Ym1Wc1gybGtJam96TVRFc0ltTm9ZVzV1Wld4ZmJtRnRaU0k2SWx4MU1EUXhZVngxTURRelpWeDFNRFF6WkZ4MU1EUXpZVngxTURRME0xeDFNRFEwTUZ4MU1EUXpOVngxTURRelpGeDFNRFEwTWlCY2RUQTBNak5jZFRBME0yRmNkVEEwTkRCY2RUQTBNekJjZFRBME5UZGNkVEEwTTJSY2RUQTBNekFpTENKcGNDSTZJakUzT0M0eE16WXVOREl1TWpJd0lpd2lZMjkxYm5SeWVTSTZJbFZyY21GcGJtVWlMQ0oxYzJWeVgybGtJam8zTkRBM0xDSjFjMlZ5WDNCb2IyNWxJam9pS3pNNE1Ea3pNRGsyTnpReU15SXNJblZ6WlhKZmNtOXNaWE1pT2xzaVkyeHBaVzUwSWwwc0luQnliMlpwYkdWZmFXUWlPalkwTnpFc0luTmxjM05wYjI1ZmFXUWlPaUprTURBNU5tSm1PQzB5TTJVMUxUUmxaVFl0WW1Vek5TMW1PREE0TXpsbFpqbGtPRFFpTENKbGJuWnBjbTl1YldWdWRDSTZJbkJ5YjJSMVkzUnBiMjRpTENKd2JHRjBabTl5YlNJNklrUmxjMnQwYjNBaUxDSjFjMlZ5WDJGblpXNTBJam9pVFc5NmFXeHNZVnd2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwWEM4MU16Y3VNellnS0V0SVZFMU1MQ0JzYVd0bElFZGxZMnR2S1NCRGFISnZiV1ZjTHpFMU1pNHdMakF1TUNCVFlXWmhjbWxjTHpVek55NHpOaUlzSW1WNGNDSTZNVGM0T0RNek5qTXdOSDAuOGgzdDlhSkFPUjh0djhvX0NZWjlDbHVuaTVvZ2NiRVFVcC1SbThlcUMwNA==",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+          "referrer": "http://live.tvstitch.com/"
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_152_0_0_0_safari_537_36_group_title_ukraine_lux_tv",
+      "name": "like Gecko) Chrome/152.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Lux TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/87/Lux_TV_2.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxrSWpvaU56ZGpabVUzTkdJdE1USmtaQzAwTTJSbExXSmtNVGt0WVRKaFptUmtabUUwT0RWaElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hOekk0TnpOOS5GV2NmZDBhOV93dEVONmozWS1GaFNFYzFjbV9uamh1VVZmWjhiZzVLcG84",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+          "referrer": "http://live.tvstitch.com/"
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_estonia_viasat_kino_action",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Estonia\",Viasat Kino Action",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_estonia_viasat_kino_comedy",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Estonia\",Viasat Kino Comedy",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_estonia_viasat_kino_world",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Estonia\",Viasat Kino World",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_world",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_international_inter_hd",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"International\",Inter+ HD",
+      "logo": "https://i.imgur.com/Y392Hh4.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_international_viasat_kino_action",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"International\",Viasat Kino Action",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_international_viasat_kino_comedy",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"International\",Viasat Kino Comedy",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_international_viasat_kino_world",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"International\",Viasat Kino World",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_world",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_latvia_viasat_kino_action",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Latvia\",Viasat Kino Action",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526",
+      "group": "Latvia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_latvia_viasat_kino_comedy",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Latvia\",Viasat Kino Comedy",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506",
+      "group": "Latvia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_latvia_viasat_kino_world",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Latvia\",Viasat Kino World",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132",
+      "group": "Latvia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_world",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_lithuania_viasat_kino_action",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Lithuania\",Viasat Kino Action",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526",
+      "group": "Lithuania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_lithuania_viasat_kino_comedy",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Lithuania\",Viasat Kino Comedy",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506",
+      "group": "Lithuania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_lithuania_viasat_kino_world",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Lithuania\",Viasat Kino World",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132",
+      "group": "Lithuania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_world",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_ukraine_avtoradio_ukraine",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Avtoradio Ukraine",
+      "logo": "https://i.imgur.com/4m6ZnU3.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=avtoradio_fm",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_ukraine_pravdatut_lviv",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Ukraine\",PravdaTUT Lviv",
+      "logo": "https://i.imgur.com/IloW37o.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=pravda_lviv",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_ukraine_suspilne_donbas",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Suspilne. Donbas",
+      "logo": "https://i.imgur.com/GPXrpJC.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=suspilne-donbas",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_ukraine_viasat_kino_ukraine",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Viasat Kino (Ukraine)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_kino",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_ukraine_viasat_kino_action",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Viasat Kino Action",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_action",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_ukraine_viasat_kino_comedy",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Viasat Kino Comedy",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_comedy",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_ukraine_viasat_kino_world",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Ukraine\",Viasat Kino World",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.201.201.47/playlist.php?id=viasat_world",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_lugansk_24",
+      "name": "Lugansk 24",
+      "logo": "https://i.imgur.com/AihoVc0.png",
+      "group": "Russia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streaming.televizor-24-tochka.ru/live/29.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_m1_ukraine",
+      "name": "M1 (Ukraine)",
+      "logo": "https://i.imgur.com/wbRdUw8.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://dtv.vol.net.ua/M1-HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_mega_ukraine",
+      "name": "Mega (Ukraine)",
+      "logo": "https://i.imgur.com/Hsr0EvO.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://dtv.vol.net.ua/MEGA_HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_megogo_music",
+      "name": "Megogo Music",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_megogo_sport",
+      "name": "MEGOGO Sport",
+      "logo": "https://i.imgur.com/5JmT4mW.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://194.213.121.1:4321/udp/228.0.0.19:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_misto",
+      "name": "Misto+",
+      "logo": "https://i.imgur.com/NHjg1Jm.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://93.78.206.172:8080/stream3/stream.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_muzvar",
+      "name": "Muzvar",
+      "logo": "https://i.imgur.com/Klu5k9U.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_nashe_music",
+      "name": "NASHE Music",
+      "logo": "https://i.imgur.com/ienkbOc.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_national_geographic_wild_ukraine",
+      "name": "National Geographic Wild (Ukraine)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_novosilky_tv",
+      "name": "Novosilky TV",
+      "logo": "https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_novyny_live",
+      "name": "Novyny.Live",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/NL_UA.svg/960px-NL_UA.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "rtmp://95.67.11.153/klive/stream",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_ntk_tv",
+      "name": "NTK TV",
+      "logo": "https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.ntktv.ua/s/ntk/ntk.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_ntn_ukraine_1080i",
+      "name": "NTN (Ukraine) (1080i)",
+      "logo": "https://i.imgur.com/AmyCNJv.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_obozrevatel_tv",
+      "name": "Obozrevatel TV",
+      "logo": "https://i.imgur.com/ubldSBv.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_obshchestvennoe_nezavisimoe_televidenie",
+      "name": "Obshchestvennoe Nezavisimoe Televidenie",
+      "logo": "https://i.imgur.com/jFP50g2.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_one_planet",
+      "name": "One Planet",
+      "logo": "https://i.imgur.com/N7FBNjV.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://dtv.vol.net.ua/OnePlanet/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_orbita_tv",
+      "name": "Orbita TV",
+      "logo": "https://i.ibb.co/Bj4T9wB/logo-Orbita-fin14.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://ftp.orbita.dn.ua/hls/orbita.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_otv_ukraine",
+      "name": "OTV (Ukraine)",
+      "logo": "https://i.imgur.com/TkGGGAj.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_pershiy_xtv_media",
+      "name": "Pershiy XTV Media",
+      "logo": "https://i.imgur.com/M7oDym3.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_pershyi",
+      "name": "Pershyi",
+      "logo": "https://i.imgur.com/osTQLED.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_pervyy_gorodskoy_odessa",
+      "name": "Pervyy gorodskoy. Odessa",
+      "logo": "https://i.imgur.com/8qdc6aO.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://91.194.79.46:8081/stream2/channel2/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_pixel_tv",
+      "name": "Pixel TV",
+      "logo": "https://i.imgur.com/ECro8Ah.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_plusplus",
+      "name": "PLUSPLUS",
+      "logo": "https://i.imgur.com/9bPhStm.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://194.213.121.1:4321/udp/228.0.3.61:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_pravdatut",
+      "name": "PravdaTUT",
+      "logo": "https://i.imgur.com/gvgFoFB.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_prokino",
+      "name": "Prokino",
+      "logo": "https://i.imgur.com/Vm9nbi8.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://dtv.vol.net.ua/ProKino/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_ptv_ukraine",
+      "name": "PTV (Ukraine)",
+      "logo": "https://i.imgur.com/WDHoSVz.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_rada_tv",
+      "name": "Rada TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_raz_3_international",
+      "name": "RAZ 3 International",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_renome_tv",
+      "name": "Renome TV",
+      "logo": "https://i.imgur.com/qL1uNlW.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_reporter",
+      "name": "Reporter",
+      "logo": "https://i.imgur.com/LyA3kBR.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_rivne_1",
+      "name": "Rivne 1",
+      "logo": "https://i.imgur.com/ytz7jYV.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_rybalka",
+      "name": "Rybalka",
+      "logo": "https://i.imgur.com/NafW0xT.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_sfera_tv",
+      "name": "Sfera-TV",
+      "logo": "https://i.imgur.com/S1h1t0G.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_simon",
+      "name": "Simon",
+      "logo": "https://i.imgur.com/FfYVCJC.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://hls.simon.ua/live-HD/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_sk_1",
+      "name": "SK 1",
+      "logo": "https://i.imgur.com/XiXwr5h.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_sonce",
+      "name": "Sonce",
+      "logo": "https://i.imgur.com/MrkQLTp.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "curl/8.16.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_super",
+      "name": "Super+",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Super%2B_UA_%282024%29.svg/960px-Super%2B_UA_%282024%29.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://dtv.vol.net.ua/super_plus/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_cherkasy",
+      "name": "Suspilne. Cherkasy",
+      "logo": "https://i.imgur.com/VghLoDS.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_chernihiv",
+      "name": "Suspilne. Chernihiv",
+      "logo": "https://i.imgur.com/WBChVXj.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_chernivtsi",
+      "name": "Suspilne. Chernivtsi",
+      "logo": "https://i.imgur.com/mzYRGp2.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_dnipro",
+      "name": "Suspilne. Dnipro",
+      "logo": "https://i.imgur.com/nMHd9FK.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_ivano_frankivsk",
+      "name": "Suspilne. Ivano-Frankivsk",
+      "logo": "https://i.imgur.com/ApKFK5p.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_kharkiv",
+      "name": "Suspilne. Kharkiv",
+      "logo": "https://i.imgur.com/D00PIKE.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_kherson",
+      "name": "Suspilne. Kherson",
+      "logo": "https://i.imgur.com/HUyl87C.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_khmelnytskyi",
+      "name": "Suspilne. Khmelnytskyi",
+      "logo": "https://i.imgur.com/uoTcTbU.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_kropyvnytskyi",
+      "name": "Suspilne. Kropyvnytskyi",
+      "logo": "https://i.imgur.com/zzYJr87.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_krym",
+      "name": "Suspilne. Krym",
+      "logo": "https://i.imgur.com/m7znCes.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_kultura",
+      "name": "Suspilne. Kultura",
+      "logo": "https://i.imgur.com/hHMJV8e.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_kyiv",
+      "name": "Suspilne. Kyiv",
+      "logo": "https://i.imgur.com/MeR1dJw.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_lutsk",
+      "name": "Suspilne. Lutsk",
+      "logo": "https://i.imgur.com/QIin5nZ.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_lviv",
+      "name": "Suspilne. Lviv",
+      "logo": "https://i.imgur.com/1fBopUs.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_mykolaiv",
+      "name": "Suspilne. Mykolaiv",
+      "logo": "https://i.imgur.com/bdOmdT4.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_odesa",
+      "name": "Suspilne. Odesa",
+      "logo": "https://i.imgur.com/giTdUK9.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_poltava",
+      "name": "Suspilne. Poltava",
+      "logo": "https://i.imgur.com/xT5TsKN.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_rivne",
+      "name": "Suspilne. Rivne",
+      "logo": "https://i.imgur.com/GlwZw2S.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_sport",
+      "name": "Suspilne. Sport",
+      "logo": "https://i.imgur.com/16IhU0M.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_sumy",
+      "name": "Suspilne. Sumy",
+      "logo": "https://i.imgur.com/U5GQiUz.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_ternopil",
+      "name": "Suspilne. Ternopil",
+      "logo": "https://i.imgur.com/rxXyCY7.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_uzhhorod",
+      "name": "Suspilne. Uzhhorod",
+      "logo": "https://i.imgur.com/5zYTBJ1.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_vinnytsia",
+      "name": "Suspilne. Vinnytsia",
+      "logo": "https://i.imgur.com/g84PWbj.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_zaporizhzhya",
+      "name": "Suspilne. Zaporizhzhya",
+      "logo": "https://i.imgur.com/SZWteS9.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_suspilne_zhytomyr",
+      "name": "Suspilne. Zhytomyr",
+      "logo": "https://i.imgur.com/lCv1Xaq.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_svarozhychy",
+      "name": "Svarozhychy",
+      "logo": "https://i.imgur.com/VnAgQA4.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_telekanal_rai",
+      "name": "Telekanal RAI",
+      "logo": "https://i.imgur.com/Ouv51WB.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream.rai.ua/rai/stream.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_trk_aleks",
+      "name": "TRK Aleks",
+      "logo": "https://i.imgur.com/1uW5ex8.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://46.46.112.223/live/livestream1.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_trk_ildana",
+      "name": "TRK Ildana",
+      "logo": "https://i.imgur.com/cN7VRYv.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://pravdatytkyiv.cdn-01.cosmonova.net.ua/hls/pradva-tut-ildana_ua_hi/index.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tuso",
+      "name": "TUSO",
+      "logo": "https://i.imgur.com/kb4B9wN.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tuso.cdn-01.cosmonova.net.ua/hls/tuso_ua.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tv_4",
+      "name": "TV-4",
+      "logo": "https://i.imgur.com/gOtk81v.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vs2126.vcdn.biz/c27a63fda28be51f87a7d0046de1f4b8_megogo/live/hls/b/700_2490/u_sid/0/o/71044361/rsid/393818da-edd4-44bd-b2db-4ebf226abd3d/u_uid/0/u_vod/1/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/5.63.189.224*asn/u_did/web_0voqy4czLIxD4iwJZ0z0GctEMa9GIH7A/type.live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tv7_kharkiv",
+      "name": "TV7 Kharkiv",
+      "logo": "https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tv7",
+      "name": "TV7+",
+      "logo": "https://i.imgur.com/PcTDZ8e.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv7plus.com/hls/tv7_site.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tva_ukraine",
+      "name": "TVA (Ukraine)",
+      "logo": "https://i.imgur.com/PtTQ5lv.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tvoye_kino_action",
+      "name": "Tvoye Kino Action",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://194.213.121.1:4321/udp/228.0.3.174:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tvoye_kino_hit",
+      "name": "Tvoye Kino Hit",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://194.213.121.1:4321/udp/228.0.3.173:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_tvoye_kino_relax",
+      "name": "Tvoye Kino Relax",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://194.213.121.1:4321/udp/228.0.3.175:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_u_travel",
+      "name": "U Travel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://194.213.121.1:4321/udp/228.0.0.42:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_upl_tv",
+      "name": "UPL.TV",
+      "logo": "https://s4.vcdn.biz/static/f/9219528031/image.jpg",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://dtv.vol.net.ua/UPL-TV/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_viasat_explore_ukraine",
+      "name": "Viasat Explore (Ukraine)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f9/Viasat_Explore_2026_II.svg/revision/latest?cb=20260515082447",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://dtv.vol.net.ua/Viasat-Explore/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_viasat_kino_ukraine_balkan",
+      "name": "Viasat Kino (Ukraine) Balkan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://176.61.157.250/TV1000/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_viasat_kino_ukraine_romania_576i",
+      "name": "Viasat Kino (Ukraine) Romania (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_z",
+      "name": "Z",
+      "logo": "https://i.imgur.com/E5aV5aa.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.ztv.zp.ua/hls/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

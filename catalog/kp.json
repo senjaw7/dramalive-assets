@@ -1,0 +1,96 @@
+{
+  "id": "kp",
+  "name": "KP",
+  "channels": [
+    {
+      "id": "kp_korean_central_television",
+      "name": "Korean Central Television",
+      "logo": "https://i.imgur.com/p02AEOF.png",
+      "group": "North Korea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.koryocdn.org/kctv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kp_like_gecko_chrome_118_0_4044_138_safari_537_36_group_title_international_korean_central_television_sd",
+      "name": "like Gecko) Chrome/118.0.4044.138 Safari/537.36\" group-title=\"International\",Korean Central Television SD",
+      "logo": "https://i.imgur.com/p02AEOF.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://streamer.nknews.org/tvdash/stream.mpd",
+          "quality": "SD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36",
+          "referrer": "https://kcnawatch.org/"
+        }
+      ]
+    },
+    {
+      "id": "kp_like_gecko_chrome_118_0_4044_138_safari_537_36_group_title_north_korea_korean_central_television_sd",
+      "name": "like Gecko) Chrome/118.0.4044.138 Safari/537.36\" group-title=\"North Korea\",Korean Central Television SD",
+      "logo": "https://i.imgur.com/p02AEOF.png",
+      "group": "North Korea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://streamer.nknews.org/tvdash/stream.mpd",
+          "quality": "SD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36",
+          "referrer": "https://kcnawatch.org/"
+        }
+      ]
+    },
+    {
+      "id": "kp_mansudae_television",
+      "name": "Mansudae Television",
+      "logo": "https://i.imgur.com/7xowUs2.png",
+      "group": "North Korea",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.koryocdn.org/mansudae/89132171/video.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kp_ryongnamsan_television_1080i",
+      "name": "Ryongnamsan Television (1080i)",
+      "logo": "https://i.imgur.com/1BHJjY4.png",
+      "group": "North Korea",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.koryocdn.org/ryongnamsan/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kp_sports_television",
+      "name": "Sports Television",
+      "logo": "https://i.imgur.com/HvFpGeH.png",
+      "group": "North Korea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.koryocdn.org/sports/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

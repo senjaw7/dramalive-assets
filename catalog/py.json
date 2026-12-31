@@ -1,0 +1,1011 @@
+{
+  "id": "py",
+  "name": "PY",
+  "channels": [
+    {
+      "id": "py_4dmas_noticias_tv",
+      "name": "4Dmas Noticias TV",
+      "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_5dias_tv",
+      "name": "5Dias TV",
+      "logo": "https://i.imgur.com/AX25tmv.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_a24_paraguay",
+      "name": "A24 Paraguay",
+      "logo": "https://i.imgur.com/XWBmjBk.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://a24-live.argosworkspace.com/a24/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_abc_tv_paraguay",
+      "name": "ABC-TV Paraguay",
+      "logo": "https://i.imgur.com/OqfBMGy.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_agr_fm_tv",
+      "name": "AGR FM TV",
+      "logo": "https://i.imgur.com/tg6EjTU.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_alcance_fm_play_tv",
+      "name": "Alcance FM PLAY TV",
+      "logo": "https://i.imgur.com/ymcWecA.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_alt_media_tv",
+      "name": "Alt Media TV",
+      "logo": "https://i.imgur.com/YkOgWMc.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_america_paraguay",
+      "name": "America Paraguay",
+      "logo": "https://i.imgur.com/0COKxet.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://america-live.argosworkspace.com/america/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_bruno_masi_tv",
+      "name": "Bruno Masi TV",
+      "logo": "https://i.ibb.co/QFmyjZN/unnamed-1.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_cad_tv",
+      "name": "CAD TV",
+      "logo": "https://i.imgur.com/lafmmRa.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_canal_5_tv_max",
+      "name": "Canal 5 TV Max",
+      "logo": "https://i.imgur.com/6oihaDM.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_canal_8_c_c_producciones",
+      "name": "Canal 8 C&C Producciones",
+      "logo": "https://i.imgur.com/SVj5fjg.jpg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_canal_8_vision_tv",
+      "name": "Canal 8 Vision TV",
+      "logo": "https://i.imgur.com/mKju6hk.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.visioncomunicaciones.com.py/"
+        }
+      ]
+    },
+    {
+      "id": "py_canal_guapa",
+      "name": "Canal Guapa",
+      "logo": "https://canalguapa.tv/guapa-isologo.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://guapa-live.argosworkspace.com/guapa/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_canal_pro",
+      "name": "Canal Pro",
+      "logo": "https://i.imgur.com/h7qelDq.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://www.desde-paraguay.com/pro.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://www.canalpro.com.py/en-vivo"
+        }
+      ]
+    },
+    {
+      "id": "py_caritas_tv",
+      "name": "Caritas TV",
+      "logo": "https://i.ibb.co/rwkpQx6/unnamed-2.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_cosmos_tv",
+      "name": "Cosmos TV",
+      "logo": "https://i.imgur.com/dAMyExY.jpg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_del_rey_tv",
+      "name": "Del Rey TV",
+      "logo": "https://i.imgur.com/Zjxvg9u.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://tvonline.com.py/"
+        }
+      ]
+    },
+    {
+      "id": "py_dismar_radio_tv",
+      "name": "Dismar Radio TV",
+      "logo": "https://i.imgur.com/KOuxdMD.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_e40",
+      "name": "E40",
+      "logo": "https://i.imgur.com/0RypDUY.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.estacion40.com.py/"
+        }
+      ]
+    },
+    {
+      "id": "py_farra_play",
+      "name": "Farra Play",
+      "logo": "https://i.imgur.com/bXWzstH.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream.farra.com.py/live/farra_low.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_gen",
+      "name": "Gen",
+      "logo": "https://i.imgur.com/vEMnZF4.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv.mitvparaguay.com/hls?origin=https%3A//www.gen.com.py&referer=https%3A//gentv.desdepylabs.com/External/gentv&type=hls&url=https%3A%2F%2Fcopacogen.desdeparaguay.net%2Fgentv%2Fgentv_py_baja%2Fchunklist_w2016222336.m3u8%3Fk%3D6de8e821fe4afa30bafdeab37d3d09300b830f37e1c3a1499ce23c9220df2ba8%26exp%3D1794402945",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https%3A//gentv.desdepylabs.com/External/gentv"
+        }
+      ]
+    },
+    {
+      "id": "py_go_tv",
+      "name": "GO TV",
+      "logo": "https://i.ibb.co/jkvYVyz/Captura.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_hei_now",
+      "name": "HEi Now",
+      "logo": "https://i.imgur.com/oMHiGRN.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.heinow.com.py/"
+        }
+      ]
+    },
+    {
+      "id": "py_invasiva_tv",
+      "name": "Invasiva TV",
+      "logo": "https://i.imgur.com/R9E6jEC.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv-omega-nine.vercel.app/hls/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_latele",
+      "name": "Latele",
+      "logo": "https://i.imgur.com/Qcf6Qev.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.latele.com.py/en-vivo"
+        }
+      ]
+    },
+    {
+      "id": "py_like_geck0_chrome_102_0_0_0_safari_537_37_group_title_paraguay_tigo_sports_1280p",
+      "name": "like Geck0) Chrome/102.0.0.0 Safari/537.37\" group-title=\"Paraguay\",Tigo Sports+ (1280p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "referrer": "https://www.tigosports.com.py/"
+        }
+      ]
+    },
+    {
+      "id": "py_los_angeles_tv_radio",
+      "name": "Los Angeles TV Radio",
+      "logo": "https://i.imgur.com/CaNdkpJ.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_mega_tv_paraguay",
+      "name": "Mega TV (Paraguay)",
+      "logo": "https://i.imgur.com/CaA7l86.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://www.desde-paraguay.com/mega.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_mitv",
+      "name": "MiTV",
+      "logo": "https://i.imgur.com/sgrEt9z.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_nande_portetepe_tv",
+      "name": "Nande Portetepe TV",
+      "logo": "https://i.imgur.com/3taT6JK.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_nandejara_ne_e_tv",
+      "name": "Nandejara Ne'e TV",
+      "logo": "https://i.imgur.com/VFxuBdL.jpg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_nanduti",
+      "name": "Nanduti",
+      "logo": "https://i.imgur.com/AsuVsLa.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://nanduti.b-cdn.net/Source.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://nanduti.com.py/nanduti-tv"
+        }
+      ]
+    },
+    {
+      "id": "py_next_hd",
+      "name": "Next HD",
+      "logo": "https://i.imgur.com/c2rF3SS.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_npy",
+      "name": "NPY",
+      "logo": "https://i.imgur.com/pUEkaiW.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.npy.com.py/"
+        }
+      ]
+    },
+    {
+      "id": "py_oasis_tv_paraguay",
+      "name": "Oasis TV (Paraguay)",
+      "logo": "https://i.imgur.com/u9umNKp.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_occidental_tv",
+      "name": "Occidental TV",
+      "logo": "https://i.imgur.com/8IRBA9h.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_oviedo_tv",
+      "name": "Oviedo TV",
+      "logo": "https://i.imgur.com/6OlfgSQ.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_paraguay_tv",
+      "name": "Paraguay TV",
+      "logo": "https://i.imgur.com/TWnTZ3c.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_paravision",
+      "name": "Paravision",
+      "logo": "https://i.imgur.com/yd9Dw2G.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_popu_tv",
+      "name": "Popu TV",
+      "logo": "https://i.imgur.com/UqCogyZ.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://190.108.83.69:8000/play/a070/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_productiva_tv",
+      "name": "Productiva TV",
+      "logo": "https://i.imgur.com/KXHK7UP.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_radio_colmenar_92_5_fm",
+      "name": "Radio Colmenar 92.5 FM",
+      "logo": "https://i.imgur.com/LniNLO1.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvdatta.com:3041/live/colmenarlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_radio_guaira_tv",
+      "name": "Radio Guaira TV",
+      "logo": "https://i.imgur.com/kLanG1t.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvdatta.com:3991/live/guairatvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_radio_san_cristobal_88_7_fm",
+      "name": "Radio San Cristobal 88.7 FM",
+      "logo": "https://i.imgur.com/zaJhBdj.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_radio_tv_el_arca_del_pacto",
+      "name": "Radio TV El Arca del Pacto",
+      "logo": "https://i.imgur.com/Oq0i3Rb.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_rb_tv",
+      "name": "RB TV",
+      "logo": "https://i.imgur.com/EMFAFX0.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_rcc_tv",
+      "name": "RCC TV",
+      "logo": "https://i.imgur.com/sd9iOIh.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_red_digital",
+      "name": "Red Digital",
+      "logo": "https://i.imgur.com/3jj0MQP.jpg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_red_interior_tv",
+      "name": "Red Interior TV",
+      "logo": "https://i.imgur.com/z89GLCw.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_regional_tv_yaguaron",
+      "name": "Regional TV Yaguaron",
+      "logo": "https://i.imgur.com/iL5JnSy.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_republica_tv",
+      "name": "Republica TV",
+      "logo": "https://i.ibb.co/qYRw4JP/Captura.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_senado_tv",
+      "name": "Senado TV",
+      "logo": "https://i.imgur.com/LzgODUS.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_snt",
+      "name": "SNT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv.mitvparaguay.com/hls?device_id=dev-461bff6d-cacc-48ea-94b8-02271afb3525&id=snt",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_suceso_tv",
+      "name": "Suceso TV",
+      "logo": "https://i.imgur.com/BwRNes1.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_sur_tv_itapua",
+      "name": "SUR TV Itapua",
+      "logo": "https://i.imgur.com/ltJQvZd.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_telefuturo_paraguay",
+      "name": "Telefuturo (Paraguay)",
+      "logo": "https://i.imgur.com/6lVrFvb.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_trece_paraguay",
+      "name": "Trece (Paraguay)",
+      "logo": "https://i.imgur.com/cgIv5QK.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_tropicalia_93_9_fm",
+      "name": "Tropicalia 93.9 FM",
+      "logo": "https://i.imgur.com/oMML5Ue.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_tv_aire",
+      "name": "TV Aire",
+      "logo": "https://i.imgur.com/7gHFKPZ.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_tv_camara_paraguay",
+      "name": "TV Camara (Paraguay)",
+      "logo": "https://i.imgur.com/8Jl0h8F.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.170.130.224:8000/play/a03x/index.m3u8?hls",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_tv_canindeyu",
+      "name": "TV Canindeyu",
+      "logo": "https://i.imgur.com/cateqjx.jpeg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_unicanal",
+      "name": "Unicanal",
+      "logo": "https://i.imgur.com/cgTD2TW.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_union_tv",
+      "name": "Union TV",
+      "logo": "https://i.imgur.com/No9YzNC.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_uniradio_tv",
+      "name": "UniRadio TV",
+      "logo": "https://i.imgur.com/Co3YrU0.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_venus_media",
+      "name": "Venus Media",
+      "logo": "https://i.imgur.com/XwmUbfp.png",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "py_villa_elisa_radio_tv",
+      "name": "Villa Elisa Radio TV",
+      "logo": "https://i.imgur.com/ryzCsvy.jpg",
+      "group": "Paraguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

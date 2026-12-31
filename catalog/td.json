@@ -1,0 +1,21 @@
+{
+  "id": "td",
+  "name": "TD",
+  "channels": [
+    {
+      "id": "td_tele_tchad",
+      "name": "Tele Tchad",
+      "logo": "https://i.imgur.com/udSzfHD.png",
+      "group": "Chad",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "id": "be",
+  "name": "بلجيكا",
+  "channels": [
+    {
+      "id": "be_actv_belgium_504p",
+      "name": "ACTV (Belgium) (504p)",
+      "logo": "https://files.catbox.moe/8v2y8m.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_atv_belgium",
+      "name": "ATV (Belgium)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_bam_tv",
+      "name": "BAM-TV",
+      "logo": "https://i.imgur.com/9UmR6cs.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://bamlive.tv/hls/bamtv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_bel_rtl",
+      "name": "Bel RTL",
+      "logo": "https://i.imgur.com/0DUprIW.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_bouke_504p",
+      "name": "Bouke (504p)",
+      "logo": "https://i.imgur.com/STLavel.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_bruzz",
+      "name": "Bruzz",
+      "logo": "https://i.imgur.com/OYlYidF.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_bx1_504p",
+      "name": "BX1 (504p)",
+      "logo": "https://i.imgur.com/0OkSa6c.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_canal_z",
+      "name": "Canal Z",
+      "logo": "https://i.imgur.com/qtiGLzZ.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_canal_zoom",
+      "name": "Canal Zoom",
+      "logo": "https://i.imgur.com/JUNP8Rx.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvlocales-live.freecaster.com/live/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5.isml/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_ebs",
+      "name": "EbS",
+      "logo": "https://i.imgur.com/DIIRPNN.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streams.prd.commavservices.eu/live/ebs/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        },
+        {
+          "label": "سيرفر 2 (1080p)",
+          "url": "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_fun_vision",
+      "name": "Fun Vision",
+      "logo": "https://i.imgur.com/AhkKr7Y.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_hln_live",
+      "name": "HLN Live",
+      "logo": "https://i.ibb.co/zbCrZG9/hq-hln.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://dpg-eventstreams.akamaized.net/hlnlivesrt-xmr/streamx/hlnlivesrt_720p.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_japanimtv",
+      "name": "JapanimTV",
+      "logo": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://foxkidstv.be:3369/stream/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_kanaal_z",
+      "name": "Kanaal Z",
+      "logo": "https://i.imgur.com/YzgYJxM.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_klara",
+      "name": "Klara",
+      "logo": "https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_la_une",
+      "name": "La Une",
+      "logo": "https://i.imgur.com/jMwZp7z.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_matele",
+      "name": "Matele",
+      "logo": "https://i.imgur.com/rw72POr.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.matele.be/hls/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_mnm",
+      "name": "MNM",
+      "logo": "https://i.imgur.com/L4cD18H.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-radio-cf-vrt.akamaized.net/groupa/live/bac277a1-306d-44a0-8e2e-e5b9c07fa270/live.isml/.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_notele",
+      "name": "Notele",
+      "logo": "https://i.imgur.com/fGS55nR.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_q_music",
+      "name": "Q-Music",
+      "logo": "https://i.imgur.com/VX5e9Xt.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-video.dpgmedia.net/e087512ad0c32643/out/v1/82d59bbe343b4d0896f829c59da82dc0/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_qu4tre_liege_media",
+      "name": "QU4TRE Liege Media",
+      "logo": "https://i.imgur.com/GHFuvmZ.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_radio_1_belgium",
+      "name": "Radio 1 (Belgium)",
+      "logo": "https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_radio_2",
+      "name": "Radio 2",
+      "logo": "https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_radio_contact",
+      "name": "Radio Contact",
+      "logo": "https://i.imgur.com/32mmGvB.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://contact-live-hls.akamaized.net/hls/live/2038650/CONTACT-Live-HLS/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_sterk_tv",
+      "name": "Sterk TV",
+      "logo": "https://i.imgur.com/bIheNAI.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_stubru",
+      "name": "StuBru",
+      "logo": "https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_tele_mb",
+      "name": "Tele MB",
+      "logo": "https://i.imgur.com/XAggjM4.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvlocales-live.freecaster.com/telemb/95d2f6ca-817a-48c0-aba5-6323a621c2d6/95d2f6ca-817a-48c0-aba5-6323a621c2d6.isml/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_telesambre_504p",
+      "name": "Telesambre (504p)",
+      "logo": "https://i.imgur.com/TuIAkA3.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_tipik",
+      "name": "Tipik",
+      "logo": "https://i.imgur.com/LKLjnrp.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://41.205.93.154/TIPIK/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_tv_lux_belgium",
+      "name": "TV Lux (Belgium)",
+      "logo": "https://i.imgur.com/ljbdWkC.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvlocales-live.freecaster.com/tvlux/95d2f632-0780-4ac1-9895-9e50212dd3b6/95d2f632-0780-4ac1-9895-9e50212dd3b6.isml/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_tvcom",
+      "name": "TVcom",
+      "logo": "https://i.imgur.com/3KuRD19.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvlocales-live.freecaster.com/tvcom/95d2f656-ba85-4e13-affc-f1936be1a86d/95d2f656-ba85-4e13-affc-f1936be1a86d.isml/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "be_vedia",
+      "name": "Vedia",
+      "logo": "https://i.imgur.com/7LnH6yu.png",
+      "group": "Belgium",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305/95d2f480-b0b0-4027-9f4a-057183312305.isml/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

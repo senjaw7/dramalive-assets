@@ -1,0 +1,21 @@
+{
+  "id": "mr",
+  "name": "موريتانيا",
+  "channels": [
+    {
+      "id": "mr_sahara_24",
+      "name": "Sahara 24",
+      "logo": "https://i.imgur.com/pnzWYwT.png",
+      "group": "Mauritania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

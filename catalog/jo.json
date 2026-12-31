@@ -1,0 +1,276 @@
+{
+  "id": "jo",
+  "name": "الأردن",
+  "channels": [
+    {
+      "id": "jo_alerth_alnabawi_channel",
+      "name": "Alerth Alnabawi Channel",
+      "logo": "https://i.imgur.com/iYibJxK.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://82.212.74.2:8000/live/7307.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_alhaqeqa_aldawlia",
+      "name": "Alhaqeqa Aldawlia",
+      "logo": "",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ghaasiflu.online/alhqeqa/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_altaghier_tv",
+      "name": "Altaghier TV",
+      "logo": "https://i.imgur.com/YTyCBvB.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_amman_tv",
+      "name": "Amman TV",
+      "logo": "https://i.imgur.com/5l7kw0b.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_archive",
+      "name": "Jordan Archive",
+      "logo": "https://i.imgur.com/8UrCl4k.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_comedy",
+      "name": "Jordan Comedy",
+      "logo": "https://i.imgur.com/DuwwoO2.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_drama",
+      "name": "Jordan Drama",
+      "logo": "https://i.imgur.com/gvIAEsJ.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_kitchen",
+      "name": "Jordan Kitchen",
+      "logo": "https://i.imgur.com/B45qcQX.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_songs",
+      "name": "Jordan Songs",
+      "logo": "https://i.imgur.com/1DE7Gmw.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_sport",
+      "name": "Jordan Sport",
+      "logo": "https://i.imgur.com/2EmrZPQ.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_tourism",
+      "name": "Jordan Tourism",
+      "logo": "https://i.imgur.com/gpeIoU9.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_jordan_tv",
+      "name": "Jordan TV",
+      "logo": "https://i.imgur.com/0XozB5N.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_kaifa_tv",
+      "name": "Kaifa TV",
+      "logo": "https://i.imgur.com/zGGeSQg.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://82.212.74.2:8000/live/7311.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_melody_fm",
+      "name": "Melody FM",
+      "logo": "https://i.imgur.com/J8omcNz.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_radio_fann_jordan_studio",
+      "name": "Radio Fann Jordan Studio",
+      "logo": "https://cdn-profiles.tunein.com/s142626/images/logod.jpg",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.63.116.205/hls2/stream1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_radio_yaqeen_jordan_city_view",
+      "name": "Radio Yaqeen Jordan City View",
+      "logo": "https://i.imgur.com/wHOQU0R.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.63.116.205/hls4/stream1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_rotana_radio_jordan_studio",
+      "name": "Rotana Radio Jordan Studio",
+      "logo": "https://i.imgur.com/xGDjlp5.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.63.116.205/hls/stream1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jo_rotana_tarab_jordan_city_view",
+      "name": "Rotana Tarab Jordan City View",
+      "logo": "https://i.imgur.com/NjgOBts.png",
+      "group": "Jordan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.63.116.205/hls3/stream1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

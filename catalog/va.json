@@ -1,0 +1,21 @@
+{
+  "id": "va",
+  "name": "VA",
+  "channels": [
+    {
+      "id": "va_vatican_media",
+      "name": "Vatican Media",
+      "logo": "https://i.imgur.com/9cUUx8H.png",
+      "group": "Vatican City",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

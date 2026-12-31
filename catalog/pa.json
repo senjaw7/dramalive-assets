@@ -1,0 +1,351 @@
+{
+  "id": "pa",
+  "name": "PA",
+  "channels": [
+    {
+      "id": "pa_a_r_canal",
+      "name": "A&R Canal",
+      "logo": "https://i.imgur.com/ejRJqSI.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://51.222.9.192:3589/stream/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_btv_panama",
+      "name": "BTV Panama",
+      "logo": "https://i.imgur.com/CiYVtgB.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/btvpanama/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_corazon_tv",
+      "name": "Corazon TV",
+      "logo": "https://i.imgur.com/HVdbXku.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://181.79.86.130:8000/play/a05d/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_dreiko_tv",
+      "name": "Dreiko TV",
+      "logo": "https://i.imgur.com/k8U0e0b.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8020/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_fabulosa_estereo_100_5_fm",
+      "name": "Fabulosa Estereo 100.5 FM",
+      "logo": "https://i.imgur.com/YFmzkOp.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_hosanna_vision",
+      "name": "Hosanna Vision",
+      "logo": "https://i.imgur.com/v0tc51l.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://1206618505.rsc.cdn77.org/LS-ATL-59020-1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_laxitosa_panama",
+      "name": "LaXitosa Panama",
+      "logo": "https://i.imgur.com/Pt4F9Xz.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmvideo2.livecastv.com/lax953/lax953/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_mas23_tv",
+      "name": "Mas23 TV",
+      "logo": "https://i.imgur.com/y0h8dlX.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://movil.ejeserver.com/live/mas23tv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_minfav_tv",
+      "name": "MINFAV TV",
+      "logo": "https://i.ibb.co/Vj5nNbF/FAV-TV-LOGO-BLANCO.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mp.panelchs.com:1936/8044/8044/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_nex_tv_canal_21",
+      "name": "Nex TV Canal 21",
+      "logo": "https://i.imgur.com/QQBd052.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://movil.ejeserver.com/live/nextv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_pindin_tv",
+      "name": "Pindin TV",
+      "logo": "https://i.imgur.com/UaQC0l8.jpeg",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_planet_100_9_fm",
+      "name": "Planet 100.9 FM",
+      "logo": "https://i.imgur.com/8ZIBs8l.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_plus_tv",
+      "name": "Plus TV",
+      "logo": "https://i.imgur.com/MmpwhAG.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp4.myplaytv.com:1936/plustv/plustv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_radio_ancon",
+      "name": "Radio Ancon",
+      "logo": "https://i.imgur.com/xum8PNe.jpg",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://www.streaming507.net:19360/anconvideo/anconvideo.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_radio_hogar",
+      "name": "Radio Hogar",
+      "logo": "https://i.imgur.com/P4A1Zwl.jpg",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://www.streaming507.net:19360/videoradiohogar/videoradiohogar.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_super_q_panama",
+      "name": "Super Q Panama",
+      "logo": "https://i.imgur.com/ocTnqi7.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_telemetro",
+      "name": "Telemetro",
+      "logo": "https://i.imgur.com/vJJrGgV.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://181.78.121.15:8000/play/a001/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_tropi_q_99_7_fm",
+      "name": "Tropi Q 99.7 FM",
+      "logo": "https://i.imgur.com/5rPdHhb.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_tropical_moon_cumbia_tv",
+      "name": "Tropical Moon Cumbia TV",
+      "logo": "https://i.imgur.com/jL1kLyS.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://srv2.tropicalmoonmedia.com/cumbiatv/cumbiatv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_tropical_moon_eventos_tv",
+      "name": "Tropical Moon Eventos TV",
+      "logo": "https://i.imgur.com/RklPmml.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://srv2.tropicalmoonmedia.com/eventostv/eventostv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_tropical_moon_urban_tv",
+      "name": "Tropical Moon Urban TV",
+      "logo": "https://i.imgur.com/WcM7BP5.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://sistemastr.tropicalmoonmedia.com/live/D8E123ACA054EF85B153C354A481A406/4.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_tvmax",
+      "name": "TVMax",
+      "logo": "https://i.imgur.com/XcrkfGh.png",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a27a/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "pa_vision_latina",
+      "name": "Vision Latina",
+      "logo": "https://i.imgur.com/TG30lWA.jpg",
+      "group": "Panama",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "id": "ke",
+  "name": "KE",
+  "channels": [
+    {
+      "id": "ke_3_stones_tv",
+      "name": "3 Stones TV",
+      "logo": "https://i.imgur.com/im3g7T2.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_akili_kids",
+      "name": "Akili Kids!",
+      "logo": "https://i.imgur.com/xFm2co6.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_aviation_tv",
+      "name": "Aviation TV",
+      "logo": "https://i.imgur.com/WOU9z5G.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://streamer02.nbo1.angani.co:1935/aviationtv/myStream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_btl_tv_kenya",
+      "name": "BTL TV (Kenya)",
+      "logo": "https://i.imgur.com/4r09woD.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/638da5440743c/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_capuchin_tv",
+      "name": "Capuchin TV",
+      "logo": "https://i.imgur.com/VCDSjX7.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_clergy_tv",
+      "name": "Clergy TV",
+      "logo": "https://i.imgur.com/RcxBEUo.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_cmtv_kenya",
+      "name": "CMTv Kenya",
+      "logo": "https://i.imgur.com/ewHBokK.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_dacwa_tv",
+      "name": "Dacwa TV",
+      "logo": "https://i.imgur.com/rMqrLzV.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://ap02.iqplay.tv:8082/iqb8002/d13w1/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_ebn_tv",
+      "name": "EBN TV",
+      "logo": "https://i.imgur.com/NvxqoEn.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_elevate_tv",
+      "name": "Elevate TV",
+      "logo": "https://i.imgur.com/M7xaQ7o.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_gbs_tv",
+      "name": "GBS TV",
+      "logo": "https://i.imgur.com/2AP1xVg.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_great_commission_tv",
+      "name": "Great Commission TV",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Great%20Commission%20TV.jpeg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_gtn_tv",
+      "name": "GTN TV",
+      "logo": "https://i.imgur.com/CSCZW6L.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_heaven_bound_tv",
+      "name": "Heaven Bound TV",
+      "logo": "https://i.imgur.com/pwnesmW.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://goliveafrica.media:9998/live/62580b337c021/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_hlc_tv",
+      "name": "HLC TV",
+      "logo": "https://i.imgur.com/TPZoSXM.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_ictv",
+      "name": "ICTV",
+      "logo": "https://i.imgur.com/0kMhqK3.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_inooro_tv",
+      "name": "Inooro TV",
+      "logo": "https://i.imgur.com/5qFJtmo.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_jcm_tv",
+      "name": "JCM TV",
+      "logo": "https://i.imgur.com/28YB7dD.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_k24",
+      "name": "K24",
+      "logo": "https://i.imgur.com/SUjo6Bm.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_kameme_tv",
+      "name": "Kameme TV",
+      "logo": "https://i.imgur.com/z0yttDX.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kamemetv.co.ke/hls/ktv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_kass_tv",
+      "name": "Kass TV",
+      "logo": "https://i.imgur.com/MW8wZ5v.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_lolwe_tv",
+      "name": "Lolwe TV",
+      "logo": "https://i.imgur.com/tjZ1cOP.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_luyaa_tv",
+      "name": "Luyaa TV",
+      "logo": "https://i.imgur.com/bnq7DNt.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://goliveafrica.media:9998/live/659e7c6432815/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_mashariki_tv",
+      "name": "Mashariki TV",
+      "logo": "https://i.imgur.com/5Qcwpg5.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_meru_tv",
+      "name": "MERU TV",
+      "logo": "https://i.imgur.com/EPmWNfz.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_mof_tv",
+      "name": "MOF TV",
+      "logo": "https://i.imgur.com/XVBNfaa.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_morning_cloud_tv",
+      "name": "Morning Cloud TV",
+      "logo": "https://i.imgur.com/Lxfd2ip.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_muugi_tv",
+      "name": "Muugi TV",
+      "logo": "https://i.imgur.com/7XCR2Wi.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://goliveafrica.media:9998/live/62b3ffb71a3d6/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_ndurumeni_tv",
+      "name": "Ndurumeni TV",
+      "logo": "https://i.imgur.com/OvmySNw.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://goliveafrica.media:9998/live/6389d571d20af/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_nice_tv_kenya",
+      "name": "Nice TV Kenya",
+      "logo": "https://i.imgur.com/UawxLTW.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_njata_tv",
+      "name": "Njata TV",
+      "logo": "https://i.imgur.com/246CBAW.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_pillar_tv",
+      "name": "Pillar TV",
+      "logo": "https://i.imgur.com/9kCxFqj.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_ppp_tv",
+      "name": "PPP TV",
+      "logo": "https://i.imgur.com/m0Qdisc.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.pppfan.com/hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_raia_tv",
+      "name": "Raia TV",
+      "logo": "https://i.imgur.com/IyFULjw.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_urejesho_tv_africa",
+      "name": "Urejesho TV Africa",
+      "logo": "https://i.imgur.com/u7xDXEt.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_utv_kenya",
+      "name": "UTV (Kenya)",
+      "logo": "https://i.imgur.com/yN4e2up.png",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ke_younib_media_tv",
+      "name": "YOUNIB Media TV",
+      "logo": "https://i.imgur.com/LtiPOYG.jpg",
+      "group": "Kenya",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

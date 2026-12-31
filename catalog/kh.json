@@ -1,0 +1,381 @@
+{
+  "id": "kh",
+  "name": "KH",
+  "channels": [
+    {
+      "id": "kh_apsara_tv11",
+      "name": "Apsara TV11",
+      "logo": "https://i.imgur.com/9wJe71I.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.ams.com.kh/app/stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_ardb_tv",
+      "name": "ARDB TV",
+      "logo": "https://i.imgur.com/yOncWla.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_bayon_tv",
+      "name": "Bayon TV",
+      "logo": "https://i.imgur.com/Gry2KEN.jpg",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_btv_news",
+      "name": "BTV News",
+      "logo": "https://i.imgur.com/sUHiRj3.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_ctn_cambodia",
+      "name": "CTN (Cambodia)",
+      "logo": "https://i.imgur.com/r523kOq.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_ctv_9",
+      "name": "CTV 9",
+      "logo": "https://i.imgur.com/jgVJt2G.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_ctv8_hd",
+      "name": "CTV8 HD",
+      "logo": "https://i.imgur.com/yrdr4Po.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ip.pdtvhd.com/Khmer/streams/CTV8HD.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_d_music_1280p",
+      "name": "D Music (1280p)",
+      "logo": "",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_eac_news_tv",
+      "name": "EAC News TV",
+      "logo": "https://i.imgur.com/EuYhS9Z.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.eac-news.com/LiveApp/streams/eacnews.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_ebc_general_education",
+      "name": "EBC General Education",
+      "logo": "https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://iptv.ebc.edu.kh/iptv/channel/1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_ebc_lifelong_learning",
+      "name": "EBC Lifelong Learning",
+      "logo": "https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://iptv.ebc.edu.kh/iptv/channel/2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_fresh_news",
+      "name": "Fresh News",
+      "logo": "https://i.imgur.com/bV6sawt.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_itv_hd",
+      "name": "iTV HD",
+      "logo": "https://i.imgur.com/qIPvw8N.jpg",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_komsan_tv",
+      "name": "Komsan TV",
+      "logo": "https://i.imgur.com/SNTf2r3.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_msj_tv",
+      "name": "MSJ TV",
+      "logo": "https://i.imgur.com/TilslGU.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-ali7.tv360.metfone.com.kh/live/myStream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.iptvservice.site/"
+        }
+      ]
+    },
+    {
+      "id": "kh_my_tv_cambodia",
+      "name": "My TV (Cambodia)",
+      "logo": "https://i.imgur.com/lhxRefQ.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live.happywatch99.com/mytvhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_ntv_cambodia",
+      "name": "NTV (Cambodia)",
+      "logo": "https://i.imgur.com/SoBhuIb.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_one_tv_e_school_cambodia",
+      "name": "One TV E-School Cambodia",
+      "logo": "https://i.imgur.com/wLzVdeT.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_sangkem_tv",
+      "name": "Sangkem TV",
+      "logo": "https://i.imgur.com/728fAcC.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.sangkemtv.com/memfs/sangkem.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_sea_tv",
+      "name": "SEA TV",
+      "logo": "https://i.imgur.com/oZPorvg.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://seatv.netlinkbroadcaster.com/hls/test.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_town_tv",
+      "name": "Town TV",
+      "logo": "https://i.imgur.com/9fUGvVG.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_tv5_cambodia",
+      "name": "TV5 Cambodia",
+      "logo": "https://i.imgur.com/iMZLyoX.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ip.pdtvhd.com/Khmer/streams/CTV5.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_tvk_cambodia",
+      "name": "TVK (Cambodia)",
+      "logo": "https://i.imgur.com/5hPxjcl.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_tvk_2",
+      "name": "TVK 2",
+      "logo": "https://i.imgur.com/L36ptO2.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kh_wiki_tv",
+      "name": "Wiki TV",
+      "logo": "https://i.imgur.com/rnV0Ui1.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

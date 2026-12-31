@@ -1,0 +1,2421 @@
+{
+  "id": "hu",
+  "name": "HU",
+  "channels": [
+    {
+      "id": "hu_16tv_budapest",
+      "name": "16tv Budapest",
+      "logo": "https://i.imgur.com/04fCzHl.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_7_tv",
+      "name": "7.TV",
+      "logo": "https://i.imgur.com/CnUhAlK.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_alfold_tv",
+      "name": "Alfold TV",
+      "logo": "https://i.imgur.com/W6jg8iM.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_animal_planet_hungary",
+      "name": "Animal Planet (Hungary)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/animal_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_apostol_tv",
+      "name": "Apostol TV",
+      "logo": "https://i.imgur.com/C43Cc9N.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live.apostoltv.hu/live/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_arena4",
+      "name": "Arena4",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/arena4/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_atv_hungary_160p",
+      "name": "ATV (Hungary) (160p)",
+      "logo": "https://i.imgur.com/85sIvrX.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_atv_spirit",
+      "name": "ATV Spirit",
+      "logo": "https://i.imgur.com/JINE5xS.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_axn_spin_576i",
+      "name": "AXN Spin (576i)",
+      "logo": "https://i.imgur.com/uVFenKm.png",
+      "group": "Bosnia and Herzegovina",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_bajai_tv",
+      "name": "Bajai TV",
+      "logo": "https://i.imgur.com/cyReGWh.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_balaton_tv_432p",
+      "name": "Balaton TV (432p)",
+      "logo": "https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.iptvservice.eu/hls/balatontv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_berente_tv",
+      "name": "Berente TV",
+      "logo": "https://i.imgur.com/3H3Ct9f.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.streaming4u.hu/BerenteTV/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_btv_hungary",
+      "name": "BTV (Hungary)",
+      "logo": "https://i.imgur.com/0PKqn3V.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_budapest_europa_televizio",
+      "name": "Budapest Europa Televizio",
+      "logo": "https://i.imgur.com/CqqWtzo.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_city_tv_hungary",
+      "name": "City TV (Hungary)",
+      "logo": "https://i.imgur.com/u0AKhzj.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://citytv.hu/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_cool_tv_hungary",
+      "name": "Cool TV (Hungary)",
+      "logo": "https://i.imgur.com/rXJtthd.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://141.94.193.53/Cool_HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_csurgo_tv",
+      "name": "Csurgo TV",
+      "logo": "https://i.imgur.com/vVOEYuj.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_daru_tv",
+      "name": "Daru TV",
+      "logo": "https://i.imgur.com/0P7QHde.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_discovery_channel_hungary",
+      "name": "Discovery Channel (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/discovery_hungary/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_dstv_hungary",
+      "name": "DSTV (Hungary)",
+      "logo": "https://i.imgur.com/xKJoN8L.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_dtv_hungary",
+      "name": "DTV (Hungary)",
+      "logo": "https://i.imgur.com/YSpqmSO.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_egyker_tv",
+      "name": "Egyker TV",
+      "logo": "https://i.imgur.com/yhMhvPq.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_estv_420p",
+      "name": "ESTV (420p)",
+      "logo": "https://i.imgur.com/OCZ8CfK.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_ewtn_bonum_tv",
+      "name": "EWTN/Bonum TV",
+      "logo": "https://i.imgur.com/LdsRz2E.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dash2.antik.sk/live/ewtn_bonum/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_fehervar_tv",
+      "name": "Fehervar TV",
+      "logo": "https://www.fehervartv.hu/css/img/icon-1-2.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_film_cafe_romania_576i",
+      "name": "Film Cafe Romania (576i)",
+      "logo": "https://i.imgur.com/jaKRnzU.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_fix_tv",
+      "name": "FIX TV",
+      "logo": "https://i.imgur.com/PLhh0Ps.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fixhd.tv:8082/fix/1080i/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_food_network_hungary",
+      "name": "Food Network (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/fn_hungary/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_galaxy4",
+      "name": "Galaxy4",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/db/Galaxy4_2026.svg/revision/latest?cb=20260903131001",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_globo_tv_hungary",
+      "name": "Globo TV (Hungary)",
+      "logo": "https://i.imgur.com/PJ4c4jq.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.streaming4u.hu/GloboTV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_golya_tv",
+      "name": "Golya TV",
+      "logo": "https://i.imgur.com/TeK6Pzb.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream.streaming4u.hu/GolyaTV/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_gran_tv",
+      "name": "Gran TV",
+      "logo": "https://i.ibb.co/qJN7Qh2/gran-kicsi.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.medialive.hu/gran/grantvlive/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_gyongyosi_tv",
+      "name": "Gyongyosi TV",
+      "logo": "https://i.imgur.com/RHgaPCk.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_halom_tv_576i",
+      "name": "Halom TV (576i)",
+      "logo": "https://i.imgur.com/x8shi7l.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "rtmp://212.92.13.108/live/livestream1",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hangulat_tv",
+      "name": "Hangulat TV",
+      "logo": "https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hbo_2_central_europe_hd",
+      "name": "HBO 2 Central Europe HD",
+      "logo": "https://i.imgur.com/JiWBsLQ.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://141.94.193.53/HBO2_HD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hbo_3_central_europe_hd",
+      "name": "HBO 3 Central Europe HD",
+      "logo": "https://i.imgur.com/3QIHh2V.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://141.94.193.53/HBO3_HD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hbo_central_europe_hd",
+      "name": "HBO Central Europe HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://141.94.193.53/HBO_HD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hegyvidek_tv",
+      "name": "Hegyvidek TV",
+      "logo": "https://i.imgur.com/t5bw1J1.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_heti_tv",
+      "name": "Heti TV",
+      "logo": "https://i.imgur.com/9vPTuBf.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://213.163.13.122:1559/udp/239.1.10.54:2000",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hevizi_tv",
+      "name": "Hevizi TV",
+      "logo": "https://i.imgur.com/zuWQKDm.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hgtv_hungary",
+      "name": "HGTV (Hungary)",
+      "logo": "https://i.imgur.com/KMcR9z9.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/hgtv_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_hir_tv",
+      "name": "Hir TV",
+      "logo": "https://i.imgur.com/xmIUDRN.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_investigation_discovery_hungary",
+      "name": "Investigation Discovery (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/id_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_jaszsagi_tersegi_tv_440p",
+      "name": "Jaszsagi Tersegi TV (440p)",
+      "logo": "https://i.imgur.com/bsDN0lH.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_jimjam_hungary_czechia",
+      "name": "JimJam (Hungary) Czechia",
+      "logo": "https://i.imgur.com/ODhkYyx.png",
+      "group": "Czech Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_jim_jam/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_kanizsa_tv_400p",
+      "name": "Kanizsa TV (400p)",
+      "logo": "https://i.imgur.com/l02znlE.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_kapos_tv",
+      "name": "Kapos TV",
+      "logo": "https://i.imgur.com/ZMrj2C5.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloudfront63.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_karcag_tv",
+      "name": "Karcag TV",
+      "logo": "https://i.imgur.com/QcrVj3Q.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudfront41.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_kecskemeti_tv_416p",
+      "name": "Kecskemeti TV (416p)",
+      "logo": "https://i.imgur.com/yxwrX2N.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rtmp1.40e.hu:8000/live/ktv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_kiskoros_tv",
+      "name": "Kiskoros TV",
+      "logo": "https://i.imgur.com/Y74Mve1.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5cd03f21c7193.streamlock.net/kiskorostv/korostvlive/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_komaromi_televizio_400p",
+      "name": "Komaromi Televizio (400p)",
+      "logo": "https://i.imgur.com/DifVZkz.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_komlos_tv",
+      "name": "Komlos TV",
+      "logo": "https://i.imgur.com/dnITSUz.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.streaming4u.hu/KomlosTV/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_liceum_tv",
+      "name": "Liceum TV",
+      "logo": "https://i.imgur.com/Hf122ZD.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://193.225.32.62:8890/live.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_film_cafe",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Film Cafe",
+      "logo": "https://i.imgur.com/jaKRnzU.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/film_cafe/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_jimjam_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",JimJam (Hungary)",
+      "logo": "https://i.imgur.com/ODhkYyx.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/jim_jam_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_jocky_tv",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Jocky TV",
+      "logo": "https://i.imgur.com/wLawFVP.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/jocky/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_kolyokklub",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Kolyokklub",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/kolyokklub_atk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_life_tv_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Life TV (Hungary)",
+      "logo": "https://i.imgur.com/3znYv1N.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/lifetv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_m4_sport",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",M4 Sport",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.7.14/live/uatlmvixrr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_minimax_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Minimax (Hungary)",
+      "logo": "https://i.imgur.com/WWOlm1x.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/minimax_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_moziklub",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Moziklub",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Moziklub.svg/1920px-Moziklub.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/moziklub_atk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_nick_jr_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Nick Jr. (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/nick_junior_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_nicktoons_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Nicktoons (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/nicktoons_hungary/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_ozone_tv",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Ozone TV",
+      "logo": "https://i.imgur.com/eSNF9qt.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/ozone/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_sorozatklub",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Sorozatklub",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Sorozatklub.svg/1920px-Sorozatklub.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/sorozatklub_atk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_sport_1_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Sport 1 (Hungary)",
+      "logo": "https://i.imgur.com/X5X3tKC.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/sport1_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_sport_2_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",Sport 2 (Hungary)",
+      "logo": "https://i.imgur.com/UxflVoU.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/sport2_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_the_fishing_hunting_channel_hd",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",The Fishing & Hunting Channel HD",
+      "logo": "https://i.imgur.com/KcTTnUA.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_tv_paprika_hungary",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",TV Paprika (Hungary)",
+      "logo": "https://i.imgur.com/KLpZIS6.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/parpika_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_international_the_fishing_hunting_channel_hd",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"International\",The Fishing & Hunting Channel HD",
+      "logo": "https://i.imgur.com/KcTTnUA.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_romania_the_fishing_hunting_channel_hd",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Romania\",The Fishing & Hunting Channel HD",
+      "logo": "https://i.imgur.com/KcTTnUA.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_australia_duna_world",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Australia\",Duna World",
+      "logo": "https://i.imgur.com/uOBQJZS.png",
+      "group": "Australia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/duna_world_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_czech_republic_disney_channel_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Czech Republic\",Disney Channel (Hungary)",
+      "logo": "https://i.imgur.com/aOa73uT.png",
+      "group": "Czech Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_czech_republic_story4_czechia",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Czech Republic\",Story4 Czechia",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/5a/Story4_CZ_2026.svg/revision/latest?cb=20260905012248",
+      "group": "Czech Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/story_4_cze_atk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_dikh_tv",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Dikh TV",
+      "logo": "https://i.imgur.com/aAcORTL.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/dikh/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_disney_channel_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Disney Channel (Hungary)",
+      "logo": "https://i.imgur.com/aOa73uT.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_duna",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Duna",
+      "logo": "https://i.imgur.com/oPbsSlp.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/duna_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_fem3",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",FEM3",
+      "logo": "https://i.imgur.com/AF4Sz8Z.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_film_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Film+ (Hungary)",
+      "logo": "https://i.imgur.com/OWqzJyy.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/film_plus_hun_atk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_film4_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Film4 (Hungary)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/film4_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_history_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",History (Hungary)",
+      "logo": "https://i.imgur.com/OWIK7FJ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/history_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_izaura_tv",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Izaura TV",
+      "logo": "https://i.imgur.com/p9YFnpw.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.7.14/live/izaura/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_m1_hungary_hd",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",M1 (Hungary) HD",
+      "logo": "https://i.imgur.com/r4tgKZK.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_magyar_mozi_tv",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Magyar Mozi TV",
+      "logo": "https://i.imgur.com/cXajs8V.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/mozi/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_mozi",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Mozi+",
+      "logo": "https://i.imgur.com/LtCnPFJ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/mozi_plusz/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_moziverzum",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Moziverzum",
+      "logo": "https://i.imgur.com/NMifecQ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/moziverzum/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_muzsika_tv",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Muzsika TV",
+      "logo": "https://i.imgur.com/kmQ5vYC.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_national_geographic_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",National Geographic (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/ngc_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_national_geographic_wild_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",National Geographic Wild (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/ngw_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_nickelodeon_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Nickelodeon (Hungary)",
+      "logo": "https://i.imgur.com/fXs8f6a.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_prime_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Prime (Hungary)",
+      "logo": "https://i.imgur.com/VvZEP4s.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/prime/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_rtl_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",RTL (Hungary)",
+      "logo": "https://i.imgur.com/ruRshE1.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_rtl_harom",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",RTL Harom",
+      "logo": "https://i.imgur.com/c4Hhhzs.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_rtl_ketto",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",RTL Ketto",
+      "logo": "https://i.imgur.com/IVv0qrI.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_rtl_otthon",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",RTL Otthon",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/RTL_Otthon.svg/1920px-RTL_Otthon.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/rtl_otthon_atk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_slager_tv",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Slager TV",
+      "logo": "https://i.imgur.com/qDNRgSQ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_sorozat",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Sorozat+",
+      "logo": "https://i.imgur.com/KsxWZIw.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_spektrum_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Spektrum (Hungary)",
+      "logo": "https://i.imgur.com/GmFRQ82.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/spektrum_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_spektrum_home_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Spektrum Home (Hungary)",
+      "logo": "https://i.imgur.com/VaVi65F.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/spektrum_home_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_spiler_1",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Spiler 1",
+      "logo": "https://i.imgur.com/pbk8c4x.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/spiler1/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_spiler_2",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Spiler 2",
+      "logo": "https://i.imgur.com/1e0VsVH.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/spiler2/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_super_tv2",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Super TV2",
+      "logo": "https://i.imgur.com/JCu1u2v.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_tv2_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",TV2 (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/TV2_2008.svg/960px-TV2_2008.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_tv2_comedy",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",TV2 Comedy",
+      "logo": "https://i.imgur.com/B02hbcV.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/tv2_comedy/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_tv2_kids",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",TV2 Kids",
+      "logo": "https://i.imgur.com/Zltlezm.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/tv2_kids/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_tv2_sef",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",TV2 Sef",
+      "logo": "https://i.imgur.com/8GFj3XP.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_tv4_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",TV4 (Hungary)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/71/TV4_2026.svg/revision/latest?cb=20260903131018",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_viasat_3",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Viasat 3",
+      "logo": "https://i.imgur.com/ehx7R3A.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/viasat3/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_viasat_6",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Viasat 6",
+      "logo": "https://i.imgur.com/kypSbFX.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/viasat6/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_viasat2",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Viasat2",
+      "logo": "https://i.imgur.com/lEAhKPa.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/viasat2/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_zenebutik",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",Zenebutik",
+      "logo": "https://i.imgur.com/xGUlF78.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/zenebutik/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_international_disney_channel_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"International\",Disney Channel (Hungary)",
+      "logo": "https://i.imgur.com/aOa73uT.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_international_duna_world",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"International\",Duna World",
+      "logo": "https://i.imgur.com/uOBQJZS.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/duna_world_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_international_slager_tv",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"International\",Slager TV",
+      "logo": "https://i.imgur.com/qDNRgSQ.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_moldova_disney_channel_hungary",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Moldova\",Disney Channel (Hungary)",
+      "logo": "https://i.imgur.com/aOa73uT.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_new_zealand_duna_world",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"New Zealand\",Duna World",
+      "logo": "https://i.imgur.com/uOBQJZS.png",
+      "group": "New Zealand",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/duna_world_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_romania_slager_tv",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Romania\",Slager TV",
+      "logo": "https://i.imgur.com/qDNRgSQ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_hungary_story4",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Hungary\",Story4",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c7/Story4_2026.svg/revision/latest?cb=20260903131013",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_loverseny_kozvetites_420p",
+      "name": "Loverseny kozvetites (420p)",
+      "logo": "https://i.imgur.com/IGajR6G.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_m2",
+      "name": "M2",
+      "logo": "https://i.imgur.com/B0nYT0l.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.7.14/live/m2_hun/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_m5",
+      "name": "M5",
+      "logo": "https://i.imgur.com/y21wFd0.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_makoi_varosi_televizio",
+      "name": "Makoi Varosi Televizio",
+      "logo": "https://i.imgur.com/PF3BP4X.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://makomedia.mikrohalo.hu/hls/makotv.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_max4",
+      "name": "MAX4",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://141.94.193.53/MAX4_HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_mezokovesdi_televizio",
+      "name": "Mezokovesdi Televizio",
+      "logo": "https://i.imgur.com/2zCOXmH.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_mora_net_tv",
+      "name": "Mora-Net TV",
+      "logo": "https://i.imgur.com/yT0RmKi.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream.moranettv.hu/live/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_musicplus_tv",
+      "name": "MusicPlus TV",
+      "logo": "https://musicplustv.hu/assets/musicplus-logo-smooth.svg",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/music_plus/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_oroszlanyi_varosi_televizio",
+      "name": "Oroszlanyi Varosi Televizio",
+      "logo": "https://i.imgur.com/P0fxUH5.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_orszaggyules_ogy_plenaris",
+      "name": "Orszaggyules: OGY plenaris",
+      "logo": "https://i.imgur.com/hbblRpZ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_orszaggyules_ogy_tab",
+      "name": "Orszaggyules: OGY TAB",
+      "logo": "https://i.imgur.com/hbblRpZ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_oxygen_music",
+      "name": "Oxygen Music",
+      "logo": "https://oxygenmusic.hu/static/media/logo.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_ozdi_varosi_tv",
+      "name": "Ozdi Varosi TV",
+      "logo": "https://i.imgur.com/t0Aq3UD.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://stream.nmih.hu:7980/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_pax_tv",
+      "name": "Pax TV",
+      "logo": "https://i.imgur.com/tXcy50t.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://213.163.13.122:1559/udp/239.1.10.10:2000",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_pilistv",
+      "name": "PilisTV",
+      "logo": "https://i.imgur.com/5L01wRi.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.streaming4u.hu/PilisTV/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_pvtv",
+      "name": "PVTV",
+      "logo": "https://i.imgur.com/eKXPBFb.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://78.47.126.198:5080/LiveApp/streams/902003217052313577741820.m3u8?token=null",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_rakosmente_tv",
+      "name": "Rakosmente TV",
+      "logo": "https://i.imgur.com/n39a2DT.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://rakosmentetv.hu:8080/hls/rmtv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_regioplusz_tv",
+      "name": "RegioPlusz TV",
+      "logo": "https://i.imgur.com/VXPpukf.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.streaming4u.hu/RegioPluszTV/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_rtl_gold_hungary",
+      "name": "RTL Gold (Hungary)",
+      "logo": "https://i.imgur.com/PwbLDUQ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_sixo_tv",
+      "name": "SIXO TV",
+      "logo": "https://i.ibb.co/GTPs9Xy/9068.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/HDE038.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_soltvadkerti_televizio",
+      "name": "Soltvadkerti Televizio",
+      "logo": "https://i.imgur.com/ihdk45P.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://79.120.178.90:1935/soltvadkerttv/soltvlive/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_szecseny_tv",
+      "name": "Szecseny TV",
+      "logo": "https://i.imgur.com/ilRmZtF.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://iptv.eurocable.co.hu/EC-SZECSENYTVHD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_szolnok_tv",
+      "name": "Szolnok TV",
+      "logo": "https://i.imgur.com/Eiab9MP.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_tatai_tv",
+      "name": "Tatai TV",
+      "logo": "https://i.imgur.com/skXYntc.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_telepaks_396p",
+      "name": "TelePaks (396p)",
+      "logo": "https://i.imgur.com/T8ueztB.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_the_fishing_hunting_channel",
+      "name": "The Fishing & Hunting Channel",
+      "logo": "https://i.imgur.com/KcTTnUA.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_tisza_tv",
+      "name": "Tisza TV",
+      "logo": "https://i.imgur.com/Q2bShnh.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_tlc_hungary",
+      "name": "TLC (Hungary)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/tlc_hungary/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_travel_channel_hungary",
+      "name": "Travel Channel (Hungary)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a3/Travel_Channel_2D_2014.svg/revision/latest?cb=20180112215118",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/travel_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_trimedio_tv",
+      "name": "Trimedio TV",
+      "logo": "https://i.imgur.com/P4hxWVZ.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.streaming4u.hu/TriMedioTV/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_tv_budakalasz",
+      "name": "TV Budakalasz",
+      "logo": "https://i.imgur.com/97xpqt0.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.streaming4u.hu/TVBudakalasz/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_tv_eger",
+      "name": "TV Eger",
+      "logo": "https://i.imgur.com/GUVW073.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://stream.tveger.hu:8010/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_tv_keszthely",
+      "name": "TV Keszthely",
+      "logo": "https://i.imgur.com/2LE8xSW.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_tv_szentendre",
+      "name": "TV Szentendre",
+      "logo": "https://i.imgur.com/kzzYLdj.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.streaming4u.hu/TVSzentendre/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_vasarhelyi_televizio",
+      "name": "Vasarhelyi Televizio",
+      "logo": "https://i.imgur.com/WOEqdmx.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_volgyhid_tv",
+      "name": "Volgyhid TV",
+      "logo": "https://i.imgur.com/9krKKgU.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://5cd03f21c7193.streamlock.net/volgyhidtv/mediakft/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_vtv_fuzesabony",
+      "name": "VTV Fuzesabony",
+      "logo": "https://i.imgur.com/IoHyW7w.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.nmih.hu:7962/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_vtv_mor",
+      "name": "VTV Mor",
+      "logo": "https://i.imgur.com/x8jstsh.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_williams_tv",
+      "name": "Williams TV",
+      "logo": "https://i.imgur.com/vysX07C.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://79.120.178.90:1935/williams/williamstv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_xv_tv",
+      "name": "XV TV",
+      "logo": "https://i.ibb.co/hH2KF6W/4792.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_zalaegerszegi_tv",
+      "name": "Zalaegerszegi TV",
+      "logo": "https://i.imgur.com/MLVPf0i.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "hu_zuglo_tv",
+      "name": "Zuglo TV",
+      "logo": "https://i.imgur.com/wPqCtwR.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

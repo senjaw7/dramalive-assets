@@ -1,0 +1,936 @@
+{
+  "id": "sa",
+  "name": "السعودية",
+  "channels": [
+    {
+      "id": "sa_3_16_channel",
+      "name": "3.16 Channel",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/3.16%20Channel.jpeg",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://316hls.wns.live/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_abdulmajeed_abdullah",
+      "name": "Abdulmajeed Abdullah",
+      "logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_aflam",
+      "name": "Aflam",
+      "logo": "https://i.imgur.com/cTLj7Yt.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_alam_al_yawm",
+      "name": "Al Alam Al Yawm",
+      "logo": "https://i.imgur.com/aAGjAoW.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_arabiya_english",
+      "name": "Al Arabiya English",
+      "logo": "https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_ekhbariya",
+      "name": "Al Ekhbariya",
+      "logo": "https://i.imgur.com/WcRlHQm.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_hadath",
+      "name": "Al Hadath",
+      "logo": "https://i.imgur.com/De4SEWE.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_quran_al_kareem_tv",
+      "name": "Al Quran Al Kareem TV",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_resalah",
+      "name": "Al Resalah",
+      "logo": "https://i.imgur.com/7o4HgrP.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://rotana.net/"
+        }
+      ]
+    },
+    {
+      "id": "sa_al_riyadh_radio",
+      "name": "Al Riyadh Radio",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_saudiya",
+      "name": "Al Saudiya",
+      "logo": "https://i.imgur.com/GRQTndk.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_saudiya_alaan",
+      "name": "Al Saudiya Alaan",
+      "logo": "https://i.imgur.com/sEOjApe.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_al_sunnah_al_nabawiyah_tv",
+      "name": "Al Sunnah Al Nabawiyah TV",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_alkhuzama_radio",
+      "name": "Alkhuzama Radio",
+      "logo": "https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_alwesam_tv",
+      "name": "Alwesam TV",
+      "logo": "https://i.imgur.com/rtqVAxf.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.addresses-sat.com/Alwesam/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_asharq_discovery",
+      "name": "Asharq Discovery",
+      "logo": "https://i.imgur.com/Czxi7yk.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-discovery.asharq.com/asharq.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_asharq_documentary",
+      "name": "Asharq Documentary",
+      "logo": "https://i.imgur.com/v6VsFEt.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-documentary.asharq.com/asharq.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_asharq_news",
+      "name": "Asharq News",
+      "logo": "https://i.imgur.com/bqRC3sl.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-news.asharq.com/asharq.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_asharq_radio",
+      "name": "Asharq Radio",
+      "logo": "https://i.imgur.com/M6K8cD3.jpeg",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-radio.asharq.com/asharq.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_atfal_mawaheb_tv",
+      "name": "Atfal & Mawaheb TV",
+      "logo": "https://i.imgur.com/Y2BqP9m.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_bab_al_hara",
+      "name": "Bab Al Hara",
+      "logo": "https://i.imgur.com/QtlnZbq.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_big_time_plus",
+      "name": "Big Time Plus",
+      "logo": "https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_dr_pal_tv",
+      "name": "Dr Pal TV",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.cisk.tech/drpal/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_fairuz",
+      "name": "Fairuz",
+      "logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_holy_quran_radio",
+      "name": "Holy Quran Radio",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_iqraa_africa_europe",
+      "name": "Iqraa Africa & Europe",
+      "logo": "https://i.imgur.com/nUlZvSe.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_iqraa_arabic",
+      "name": "Iqraa Arabic",
+      "logo": "https://i.imgur.com/HPVsIa4.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_iqraa_quran",
+      "name": "Iqraa Quran",
+      "logo": "https://i.imgur.com/HPVsIa4.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_jeddah_radio",
+      "name": "Jeddah Radio",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_ksa_sports_1",
+      "name": "KSA Sports 1",
+      "logo": "https://i.imgur.com/ONKNOAp.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_ksa_sports_2",
+      "name": "KSA Sports 2",
+      "logo": "https://i.imgur.com/v8ULLqg.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_ksa_sports_3",
+      "name": "KSA Sports 3",
+      "logo": "https://i.imgur.com/BXfCvez.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_ksa_sports_4",
+      "name": "KSA Sports 4",
+      "logo": "https://i.imgur.com/TNZEKP6.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_lbc",
+      "name": "LBC",
+      "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://185.9.2.18/chid_327/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_m",
+      "name": "M+",
+      "logo": "https://i.imgur.com/Ho8N310.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_majid_al_mohandis",
+      "name": "Majid Al Mohandis",
+      "logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_makkah_tv",
+      "name": "Makkah TV",
+      "logo": "https://i.ibb.co/r2k71w5N/download.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_maraya",
+      "name": "Maraya",
+      "logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_mbc_loud",
+      "name": "MBC Loud",
+      "logo": "https://i.imgur.com/mptwwLs.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_mbc_masr_drama",
+      "name": "MBC Masr Drama",
+      "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+      "group": "Egypt",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_mbc_mood",
+      "name": "MBC Mood",
+      "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_mbc_drama",
+      "name": "MBC+ Drama",
+      "logo": "https://i.imgur.com/lxWdjXG.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_mohammed_abdo",
+      "name": "Mohammed Abdo",
+      "logo": "https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_movies_action",
+      "name": "Movies Action",
+      "logo": "https://i.imgur.com/NIVhISa.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_movies_thriller",
+      "name": "Movies Thriller",
+      "logo": "https://i.imgur.com/JWihdcl.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_nidae_alislam_radio",
+      "name": "Nidae AlIslam Radio",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_panorama_fm",
+      "name": "Panorama FM",
+      "logo": "https://i.imgur.com/JkDD3bK.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_rabeh_saqer",
+      "name": "Rabeh Saqer",
+      "logo": "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_rashid_almajed",
+      "name": "Rashid AlMajed",
+      "logo": "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_cinema_ksa",
+      "name": "Rotana Cinema KSA",
+      "logo": "https://i.imgur.com/pGgp38I.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_classic",
+      "name": "Rotana Classic",
+      "logo": "https://i.imgur.com/pMMUvkt.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_clip",
+      "name": "Rotana Clip",
+      "logo": "https://i.imgur.com/nhREk0o.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_comedy",
+      "name": "Rotana Comedy",
+      "logo": "https://i.imgur.com/IlT8U6S.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://rotana.net/"
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_drama",
+      "name": "Rotana Drama",
+      "logo": "https://i.imgur.com/btnhPjZ.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://rotana.net/"
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_fm_ksa",
+      "name": "Rotana FM KSA",
+      "logo": "https://rotanaradios.com/wp-content/uploads/2024/10/Asset-4.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_khalijia",
+      "name": "Rotana Khalijia",
+      "logo": "https://i.imgur.com/6HMluzv.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://rotana.net/"
+        }
+      ]
+    },
+    {
+      "id": "sa_rotana_music",
+      "name": "Rotana Music",
+      "logo": "https://i.imgur.com/2zFQbQi.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_saudi_thaqafiya_tv",
+      "name": "Saudi Thaqafiya TV",
+      "logo": "https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_saudia_radio",
+      "name": "Saudia Radio",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_sbc",
+      "name": "SBC",
+      "logo": "https://i.imgur.com/9JSQglj.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_tarab",
+      "name": "Tarab",
+      "logo": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sa_thikrayat_tv",
+      "name": "Thikrayat TV",
+      "logo": "https://i.imgur.com/AKa1X9d.png",
+      "group": "Saudi Arabia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "ee",
+  "name": "EE",
+  "channels": [
+    {
+      "id": "ee_best_of_dance_tv",
+      "name": "Best of Dance TV",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_ctv_dla_ciebie_tv",
+      "name": "CTV Dla Ciebie TV",
+      "logo": "https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png",
+      "group": "Poland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://90.183.52.46:4000/play/a065/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_dancetv_algorhythm",
+      "name": "DanceTV Algorhythm",
+      "logo": "",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_dancetv_deep_house_district",
+      "name": "DanceTV Deep House District",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_dancetv_edm_mainstage",
+      "name": "DanceTV EDM Mainstage",
+      "logo": "",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mbit1.worldcast.tv/dancetelevisionseven/multibit.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_dancetv_house_floor",
+      "name": "DanceTV House Floor",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_dancetv_minimal_tech",
+      "name": "DanceTV Minimal Tech",
+      "logo": "",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mbit1.worldcast.tv/dancetelevisionsix/multibit.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_dancetv_techno_warehouse",
+      "name": "DanceTV Techno Warehouse",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_etv_estonia",
+      "name": "ETV (Estonia)",
+      "logo": "https://i.imgur.com/5URjPgG.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sb.err.ee/live/etv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_etv_2",
+      "name": "ETV 2",
+      "logo": "https://i.imgur.com/fUjGHDa.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sb.err.ee/live/etv2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_etv",
+      "name": "ETV+",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sb.err.ee/live/etvpluss.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_kidzone_max_sd",
+      "name": "KidZone Max SD",
+      "logo": "https://i.imgur.com/qJSvxE2.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": "https://kidzonemax.lt"
+        }
+      ]
+    },
+    {
+      "id": "ee_life_tv_estonia_432p",
+      "name": "Life TV (Estonia) (432p)",
+      "logo": "https://i.imgur.com/JhrTB82.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://lifetv.bitflip.ee/live/stream1_1/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_otv_estonia",
+      "name": "OTV (Estonia)",
+      "logo": "https://web02.antik.sk/assets/img/channels/5c4e6aadc3255df82fedf3221570cdb5.svg",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.7.14/live/otv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_riigikogu",
+      "name": "Riigikogu",
+      "logo": "https://i.imgur.com/dJRGDt2.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_tbn_baltia",
+      "name": "TBN Baltia",
+      "logo": "https://i.imgur.com/rKBaK56.png",
+      "group": "Estonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_vantage_base",
+      "name": "Vantage Base",
+      "logo": "https://vantagetv.eu/vantage_base.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://hls.lulzy.eu/vbase_1080/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_vantage_classic",
+      "name": "Vantage Classic",
+      "logo": "https://vantagetv.ee/vantage_classic.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_vantage_dance",
+      "name": "Vantage Dance",
+      "logo": "https://vantagetv.ee/vantage_dance.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_vantage_music",
+      "name": "Vantage Music",
+      "logo": "https://vantagetv.ee/vantage_music.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hls.lulzy.eu/vmusic_1080/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_vantage_music_uk",
+      "name": "Vantage Music UK",
+      "logo": "https://vantagetv.ee/vantage_music.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_vantage_rock",
+      "name": "Vantage Rock",
+      "logo": "https://vantagetv.ee/vantage_rock.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://hls.lulzy.eu/vrock_1080/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ee_vantage_xmas",
+      "name": "Vantage Xmas",
+      "logo": "https://vantagetv.eu/vantage_christmas.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls.lulzy.eu/vxmas_1080/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

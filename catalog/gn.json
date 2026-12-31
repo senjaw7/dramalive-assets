@@ -1,0 +1,156 @@
+{
+  "id": "gn",
+  "name": "GN",
+  "channels": [
+    {
+      "id": "gn_afrik_info_tv",
+      "name": "Afrik Info TV",
+      "logo": "https://i.imgur.com/hz2LOD8.jpeg",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_atv_guinea_400p",
+      "name": "ATV (Guinea) (400p)",
+      "logo": "https://i.imgur.com/YkJPCfR.jpeg",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://guineetvdirect.online:3320/live/atvguineelive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_cavi_tv",
+      "name": "Cavi TV",
+      "logo": "https://i.imgur.com/kwXzUwd.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_espace_tv",
+      "name": "Espace TV",
+      "logo": "https://i.imgur.com/R5tbzFI.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_evasion_tv",
+      "name": "Evasion TV",
+      "logo": "https://i.imgur.com/TTWl2Iy.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://kali.vdopanel.com:3788/hybrid/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_gmd_tv",
+      "name": "GMD TV",
+      "logo": "https://i.imgur.com/RpBi6GM.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_guinee_tv1",
+      "name": "Guinee TV1",
+      "logo": "https://i.imgur.com/X1AUjHr.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playtv4k.live/live/gtv1/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_ibm_soul_tv",
+      "name": "IBM Soul TV",
+      "logo": "https://i.imgur.com/k8QBM5W.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_kaback_tv",
+      "name": "Kaback TV",
+      "logo": "https://i.imgur.com/oIe98p4.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://broadlio.com/hls/tv/kaback-tv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gn_kalac_tv",
+      "name": "Kalac TV",
+      "logo": "https://i.imgur.com/FgKJiHZ.png",
+      "group": "Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "md",
+  "name": "MD",
+  "channels": [
+    {
+      "id": "md_agro_tv_moldova",
+      "name": "Agro TV Moldova",
+      "logo": "https://i.imgur.com/yY2RhEB.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.agrotv.md/hls/agrotv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_busuioc_tv",
+      "name": "Busuioc TV",
+      "logo": "https://i.imgur.com/CQtfBPu.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.busuioctv.md/hls/busuioctv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_drochia_tv",
+      "name": "Drochia TV",
+      "logo": "https://i.imgur.com/O6YZ0D5.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://89.41.66.141:8000/tvdrochia",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_exclusiv_tv",
+      "name": "Exclusiv TV",
+      "logo": "https://i.imgur.com/5OhE6N8.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "rtmp://89.28.25.122/live/tnt_md",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_hit_fm",
+      "name": "Hit FM",
+      "logo": "https://i.imgur.com/QwqM5j6.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_moldova_1",
+      "name": "Moldova 1",
+      "logo": "https://i.imgur.com/ZbQY56v.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_moldova_2",
+      "name": "Moldova 2",
+      "logo": "https://i.imgur.com/Hv6Nk8A.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_moldova_tv",
+      "name": "Moldova TV",
+      "logo": "https://i.imgur.com/gPMlDCP.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://moldovatv.ro/live-tv/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_noroc_tv",
+      "name": "Noroc TV",
+      "logo": "https://i.imgur.com/XvYqpqG.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://media.noroc.tv/noroc/bitrate_1080p.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_privesc_eu_tv",
+      "name": "Privesc.Eu TV",
+      "logo": "https://i.imgur.com/ukBacSn.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (2160p)",
+          "url": "https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8",
+          "quality": "2160p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_pro_tv_chisinau",
+      "name": "PRO TV Chisinau",
+      "logo": "https://i.imgur.com/X5PYRxF.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://178.76.68.60:7442/15/mpegts",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_radio_chisinau",
+      "name": "Radio Chisinau",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Radio_Chi%C8%99in%C4%83u.svg",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://radiochisinau.md/hls/RChisinau.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": "https://radiochisinau.md/"
+        }
+      ]
+    },
+    {
+      "id": "md_radio_moldova",
+      "name": "Radio Moldova",
+      "logo": "https://i.imgur.com/wNifDCo.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://radiolive.trm.md/hls_rma/actualitati.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_radio_moldova_muzical",
+      "name": "Radio Moldova Muzical",
+      "logo": "https://i.imgur.com/ZFHWst4.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://radiolive.trm.md:8001/hls_rmm/muzical.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_radio_moldova_tineret",
+      "name": "Radio Moldova Tineret",
+      "logo": "https://i.imgur.com/h2oZuyc.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_realitatea_tv_406p",
+      "name": "Realitatea TV (406p)",
+      "logo": "https://i.imgur.com/Ul4IIfX.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://realitatealive.md/tv/rlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_sor_tv",
+      "name": "Sor TV",
+      "logo": "https://i.imgur.com/BcfZgD8.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://188.237.212.16:8888/live/cameraFeed.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_tezaur_tv_moldova_576i",
+      "name": "Tezaur TV (Moldova) (576i)",
+      "logo": "https://i.imgur.com/eAagwLW.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tezaurtv.md/stream/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_tsv",
+      "name": "TSV",
+      "logo": "https://i.imgur.com/6p4weSK.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tsv.md/stream/hls/tsv-online/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_tvr_moldova",
+      "name": "TVR Moldova",
+      "logo": "https://i.imgur.com/wDe9gL2.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvr-tvrmoldova.cdn.zitec.com/live/tvrmoldova/main.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_tvr_moldova_hd",
+      "name": "TVR Moldova HD",
+      "logo": "https://i.imgur.com/wDe9gL2.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_unu_tv",
+      "name": "UNU TV",
+      "logo": "https://i.imgur.com/og3KpLe.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.unutv.md/hls/unutv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "md_vocea_basarabiei_tv",
+      "name": "Vocea Basarabiei TV",
+      "logo": "https://i.imgur.com/irP8QLs.png",
+      "group": "Moldova",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

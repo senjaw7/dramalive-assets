@@ -1,0 +1,696 @@
+{
+  "id": "mn",
+  "name": "MN",
+  "channels": [
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_cambodia_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Cambodia\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "Cambodia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_guam_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Guam\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "Guam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_international_cnbc_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"International\",CNBC Mongolia",
+      "logo": "https://cnbc.mn/_next/image?url=%2F_next%2Fstatic%2Fmedia%2F07.5c42b114.png&w=828&q=75",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_international_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"International\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_japan_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Japan\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_laos_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Laos\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_asianbox",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",AsianBox",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/910.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/AsianBOX/DASH-FTA/AsianBOX.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_bloomberg_tv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Bloomberg TV Mongolia",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/44.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/BloombergMon/DASH-FTA/BloombergMon.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_c1",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",C1",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/11.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/C1/DASH-FTA/C1.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_central_tv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Central TV (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/7.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Ekh_Oron/DASH-FTA/Ekh_Oron.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_channel_11_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Channel 11 (Mongolia)",
+      "logo": "https://i.imgur.com/GztOajC.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Channel11/DASH-FTA/Channel11.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_cinema_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Cinema (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/914.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_cnbc_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",CNBC Mongolia",
+      "logo": "https://cnbc.mn/_next/image?url=%2F_next%2Fstatic%2Fmedia%2F07.5c42b114.png&w=828&q=75",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_dreamtv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",DreamTV",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/701.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_eagle_news",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Eagle News",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/13.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Eagle/DASH-FTA/Eagle.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_edutainment_tv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Edutainment TV",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/8.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Education/DASH-FTA/Education.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_etv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",ETV (Mongolia)",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/ETV_Mongolia_logo.png/960px-ETV_Mongolia_logo.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_global_tv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Global TV (Mongolia)",
+      "logo": "https://i.imgur.com/Es5FX4z.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/GlobalTV/DASH-FTA/GlobalTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_gtv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",GTV (Mongolia)",
+      "logo": "https://i.imgur.com/z18PSIo.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/GTV/DASH-FTA/GTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_malchin_tv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Malchin TV",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/12.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Malchin/DASH-FTA/Malchin.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_mnb",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",MNB",
+      "logo": "https://i.imgur.com/RdRd0to.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB/DASH-FTA/MNB.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_mnb_mongoliin_medee",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",MNB Mongoliin Medee",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/21.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB2/DASH-FTA/MNB2.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_mongolian_news_channel",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Mongolian News Channel",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/25.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNCTV/DASH-FTA/MNCTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_moviebox",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",MovieBox",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/909.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_ntv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",NTV (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/10.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_ontv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",ONTV",
+      "logo": "https://i.imgur.com/EzODUBO.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/ONTV/DASH-FTA/ONTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_parliament_tv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Parliament TV (Mongolia)",
+      "logo": "https://i.imgur.com/OD7YKuz.jpeg",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Parlament/DASH-FTA/Parlament.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_sbn",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",SBN",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/14.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/SBN/DASH-FTA/SBN.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_soyon_gegeeruulegch_tv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Soyon Gegeeruulegch TV",
+      "logo": "https://i.imgur.com/iBZVvtW.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/DASH-FTA/SoyonGegeeruulegch.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_star_tv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Star TV (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/15.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_suld_tv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Suld TV",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/20.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/SuldTV/DASH-FTA/SuldTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_tenger_tv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",TenGer TV",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/17.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/VTV/DASH-FTA/VTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_tm_tv_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",TM TV (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/19.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/TM/DASH-FTA/TM.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_tv_25",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",TV 25",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/5.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MN25/DASH-FTA/MN25.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_tv5_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",TV5 (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/6.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/TV5HD/DASH-FTA/TV5HD.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_tv8_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",TV8 (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/18.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/TV8HD/DASH-FTA/TV8HD.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_tv9_mongolia",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",TV9 (Mongolia)",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/9.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_ubs",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",UBS",
+      "logo": "https://i.imgur.com/dIRMYYd.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/UBSHD/DASH-FTA/UBSHD.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_mongolia_ulzii_tv",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Mongolia\",Ulzii TV",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/28.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/UlziiTV/DASH-FTA/UlziiTV.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_philippines_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Philippines\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "Philippines",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_south_korea_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"South Korea\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "South Korea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_vietnam_mnb_world",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Vietnam\",MNB World",
+      "logo": "https://www.mongolsat.mn/assets/img/channel/22.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_chrome_146_0_0_0_safari_537_36_group_title_mongolia_mn",
+      "name": "like Gecko) Chrome/146.0.0.0 Safari/537.36\" group-title=\"Mongolia\",MN+",
+      "logo": "https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_like_gecko_version_26_6_2_safari_605_1_15_group_title_mongolia_luxe_tv_mongolia",
+      "name": "like Gecko) Version/26.6.2 Safari/605.1.15\" group-title=\"Mongolia\",Luxe TV Mongolia",
+      "logo": "https://i.postimg.cc/N0hvnVRk/Screenshot-2026-10-19-at-09-32-28.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://xykt-fix.github.io/channel/ottliv-038/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mn_mnb_sport",
+      "name": "MNB Sport",
+      "logo": "https://i.imgur.com/z854PC3.png",
+      "group": "Mongolia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

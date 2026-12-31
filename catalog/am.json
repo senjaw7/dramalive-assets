@@ -1,0 +1,96 @@
+{
+  "id": "am",
+  "name": "AM",
+  "channels": [
+    {
+      "id": "am_armenia_1",
+      "name": "Armenia 1",
+      "logo": "https://i.imgur.com/HIwJ4lc.png",
+      "group": "Armenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ifl01eu-new.bozztv.com/am1abr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "am_armenia_1_america",
+      "name": "Armenia 1 America",
+      "logo": "https://i.imgur.com/HIwJ4lc.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amtvusdvr.tulix.tv/am4abr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "am_armenia_1_sattelite",
+      "name": "Armenia 1 Sattelite",
+      "logo": "https://i.imgur.com/HIwJ4lc.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "am_armenia_2",
+      "name": "Armenia 2",
+      "logo": "https://i.imgur.com/AXmXw9X.png",
+      "group": "Armenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amtv.tulixcdn.com/amtv3/am3abr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "am_first_channel_news",
+      "name": "First Channel News",
+      "logo": "https://i.imgur.com/RlYJUH4.png",
+      "group": "Armenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amtvusdvr.tulix.tv/am3abr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "am_yerkir_media",
+      "name": "Yerkir Media",
+      "logo": "https://i.imgur.com/KqkOz6H.png",
+      "group": "Armenia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://www.yerkirmedia.am/yerkirmedia/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

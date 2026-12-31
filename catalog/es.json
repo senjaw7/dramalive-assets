@@ -1,0 +1,4146 @@
+{
+  "id": "es",
+  "name": "إسبانيا",
+  "channels": [
+    {
+      "id": "es_12tv_alicante",
+      "name": "12tv Alicante",
+      "logo": "https://i.imgur.com/VSTgXsh.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.12tv.es/"
+        }
+      ]
+    },
+    {
+      "id": "es_24_horas_spain",
+      "name": "24 Horas (Spain)",
+      "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
+      "group": "Andorra",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_24_horas_canarias",
+      "name": "24 Horas Canarias",
+      "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.47.212.25:8080/24h_HD/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_24_horas_catalunya",
+      "name": "24 Horas Catalunya",
+      "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_28_kanala_tolosa",
+      "name": "28 Kanala Tolosa",
+      "logo": "https://i.imgur.com/DyvK28q.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming.28kanala.eus/hls/z.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_3cat_cameres_del_temps",
+      "name": "3Cat Cameres del temps",
+      "logo": "https://i.imgur.com/zXy2kbe.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_3cat_exclusiu_1",
+      "name": "3Cat Exclusiu 1",
+      "logo": "https://i.imgur.com/YQvLPT1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-cat.3catdirectes.cat/live-content/oca1-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_3cat_exclusiu_2",
+      "name": "3Cat Exclusiu 2",
+      "logo": "https://i.imgur.com/YQvLPT1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-cat.3catdirectes.cat/live-content/oca2-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_3cat_exclusiu_3",
+      "name": "3Cat Exclusiu 3",
+      "logo": "https://i.imgur.com/YQvLPT1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_3cat_plats_bruts",
+      "name": "3Cat Plats bruts",
+      "logo": "https://i.imgur.com/49ZENis.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_3catinfo",
+      "name": "3CatInfo",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png",
+      "group": "Andorra",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv",
+      "name": "7TV",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://especial7tv.gestec-video.com/hls/regional.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_bahia",
+      "name": "7TV Bahia",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_cordoba",
+      "name": "7TV Cordoba",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_costa_noroeste",
+      "name": "7TV Costa Noroeste",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming004.gestec-video.com/hls/7TVROTA.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_jaen",
+      "name": "7TV Jaen",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_jerez",
+      "name": "7TV Jerez",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_malaga",
+      "name": "7TV Malaga",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_sevilla",
+      "name": "7TV Sevilla",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_7tv_sierra",
+      "name": "7TV Sierra",
+      "logo": "https://i.imgur.com/rnzMR9R.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_8_la_marina_tv",
+      "name": "8 La Marina TV",
+      "logo": "https://i.imgur.com/BTJvvBK.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streaming005.gestec-video.com/hls/canal24.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_8_tv_cadiz",
+      "name": "8 TV Cadiz",
+      "logo": "https://i.imgur.com/WGh5ULv.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://s.emisoras.tv:8081/sierradecadiz/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_9_la_loma_tv",
+      "name": "9 la Loma TV",
+      "logo": "https://i.imgur.com/WQP3el2.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://9laloma.tv/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_a_nove_tv",
+      "name": "A Nove TV",
+      "logo": "https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloud.streamingconnect.tv/hls/anove/anove.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_a_punt",
+      "name": "A Punt",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960px-Logotip_d%27%C3%80_Punt_%282017-%29.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_activa_tv",
+      "name": "Activa TV",
+      "logo": "https://i.imgur.com/VCUZKiw.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamtv.mediasector.es/hls/activatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_actualidad_360",
+      "name": "Actualidad 360",
+      "logo": "https://i.imgur.com/3YeTu0n.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_afortunadas_tv",
+      "name": "Afortunadas TV",
+      "logo": "https://i.imgur.com/geVZYUA.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8108/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ahora_tv_tenerife",
+      "name": "Ahora TV Tenerife",
+      "logo": "https://i.imgur.com/pJjzVb2.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_alacanti_tv",
+      "name": "Alacanti TV",
+      "logo": "https://i.imgur.com/pcWU6e1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_alcarria_tv",
+      "name": "Alcarria TV",
+      "logo": "https://i.imgur.com/pzJAYan.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://217.182.77.27/live/alcarriatv-livestream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_almeria_24h_tv",
+      "name": "Almeria 24h TV",
+      "logo": "https://i.imgur.com/GFjWtrV.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_anime_vision",
+      "name": "Anime Vision",
+      "logo": "https://i.imgur.com/pUpKznl.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_anime_vision_classics",
+      "name": "Anime Vision Classics",
+      "logo": "https://i.imgur.com/mTaiEE1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d82pyvmcw2kdc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-swfivzrzwamaq/live/fast-channel-animevisionclassics-efc8dc6d/fast-channel-animevisionclassics-efc8dc6d.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_antena_3_internacional",
+      "name": "Antena 3 Internacional",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://138.59.177.78:9999/play/a08q/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_arabi_tv_yecla",
+      "name": "Arabi TV Yecla",
+      "logo": "https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_atlantico_television",
+      "name": "Atlantico Television",
+      "logo": "https://i.imgur.com/JB5QkAw.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.atlanticotelevision.com/hls/hi/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_atrescine_1080i",
+      "name": "Atrescine (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://138.59.177.78:9999/play/a0fv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_atreseries_internacional_1080i",
+      "name": "Atreseries Internacional (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.5.117.57:8999/play/a0gk/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_axn_cee_bulgary",
+      "name": "AXN CEE Bulgary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Bulgaria",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://85.11.144.9:4222/AXN",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_axn_cee_romania_hd_1080i",
+      "name": "AXN CEE Romania HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://92.83.151.161:8808/play/a049/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_bailen_tv",
+      "name": "Bailen TV",
+      "logo": "https://i.imgur.com/a64hwzq.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_bcn_gospel_tv_hd",
+      "name": "BCN Gospel TV HD",
+      "logo": "https://bcngospelchannel.com/wp-content/uploads/2025/09/bcn-gospel-channer-favicon.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_beteve",
+      "name": "Beteve",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_betis_tv",
+      "name": "Betis TV",
+      "logo": "https://i.imgur.com/OI7kQzs.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_bom_cine",
+      "name": "Bom Cine",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_bon_dia_tv",
+      "name": "Bon Dia TV",
+      "logo": "https://i.imgur.com/VgRCu2U.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_burrianateve",
+      "name": "BurrianaTeVe",
+      "logo": "https://i.imgur.com/G3nIGHh.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_cadena_elite_granada",
+      "name": "Cadena Elite Granada",
+      "logo": "https://i.imgur.com/3yeGDTP.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_10_emporda",
+      "name": "Canal 10 Emporda",
+      "logo": "https://i.imgur.com/ojQ6wzX.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://ventdelnord.tv:8080/escala/directe.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_2000",
+      "name": "Canal 2000",
+      "logo": "https://i.imgur.com/9RoBASf.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_3_tv_biar",
+      "name": "Canal 3 TV Biar",
+      "logo": "https://i.imgur.com/cnKCZkK.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://avantstreaming.es/hls/canal3.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_33_madrid",
+      "name": "Canal 33 Madrid",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_4_catalunya",
+      "name": "Canal 4 Catalunya",
+      "logo": "https://i.imgur.com/tQh8C3s.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_4_mallorca",
+      "name": "Canal 4 Mallorca",
+      "logo": "https://i.imgur.com/tQh8C3s.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_4_mancha_centro",
+      "name": "Canal 4 Mancha Centro",
+      "logo": "https://i.imgur.com/t3O3O9M.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_4_tenerife",
+      "name": "Canal 4 Tenerife",
+      "logo": "https://i.imgur.com/Egymir4.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_45_andujar",
+      "name": "Canal 45 Andujar",
+      "logo": "https://i.imgur.com/yEfSnGt.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_56_castellon",
+      "name": "Canal 56 Castellon",
+      "logo": "https://i.imgur.com/pwRVbCz.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://videos.canal56.com/directe/stream/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_7_televalencia",
+      "name": "Canal 7 TeleValencia",
+      "logo": "https://i.imgur.com/ILfXDRs.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_coin_tv",
+      "name": "Canal Coin TV",
+      "logo": "https://i.imgur.com/3QPJIpa.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://canalcoin.garjim.es/hls/directo.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_diocesano",
+      "name": "Canal Diocesano",
+      "logo": "https://i.imgur.com/uWhVKL3.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_donana",
+      "name": "Canal Donana",
+      "logo": "https://i.imgur.com/0WrKIxm.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://secure5.todostreaming.es/live/division-alm.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_extremadura",
+      "name": "Canal Extremadura",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_malaga_rtv",
+      "name": "Canal Malaga RTV",
+      "logo": "https://i.imgur.com/QSUOxtM.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canalmalaga-tv-live.flumotion.com/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_parlamento",
+      "name": "Canal Parlamento",
+      "logo": "https://i.imgur.com/BUO0wH6.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_san_roque",
+      "name": "Canal San Roque",
+      "logo": "https://i.imgur.com/SN9kFKh.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_sur_2",
+      "name": "Canal Sur 2",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Canal_Sur_2_-_2017_logo.png/500px-Canal_Sur_2_-_2017_logo.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_sur_andalucia",
+      "name": "Canal Sur Andalucia",
+      "logo": "https://i.imgur.com/lznnA4v.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_sur_noticias",
+      "name": "Canal Sur Noticias",
+      "logo": "https://i.imgur.com/A3JscwS.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canal_taronja_anoia",
+      "name": "Canal Taronja Anoia",
+      "logo": "https://i.imgur.com/RP8VcqZ.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_canalcosta_huelva",
+      "name": "CanalCosta Huelva",
+      "logo": "https://i.imgur.com/ap4FmYb.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_cancionero_tv",
+      "name": "Cancionero TV",
+      "logo": "https://i.imgur.com/tbboALa.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://89.140.229.5/hls1/cancionero.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_cetelmon_tv_404p",
+      "name": "Cetelmon TV (404p)",
+      "logo": "https://i.imgur.com/GGn7itj.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_cine_friki",
+      "name": "Cine Friki",
+      "logo": "https://i.imgur.com/b3Ospym.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_cine_western_spain",
+      "name": "Cine Western (Spain)",
+      "logo": "https://i.imgur.com/2UROzSc.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ciudades_del_ocio_tv",
+      "name": "Ciudades del Ocio TV",
+      "logo": "https://i.imgur.com/CTQgqsM.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8024/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_clan",
+      "name": "Clan",
+      "logo": "https://i.ibb.co/vv3FC2Nv/clan.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_clan_internacional",
+      "name": "Clan Internacional",
+      "logo": "https://i.ibb.co/vv3FC2Nv/clan.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://168.228.44.241:9999/play/a04j/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_condavision",
+      "name": "Condavision",
+      "logo": "https://i.imgur.com/dlrazec.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_congreso_de_los_diputados_1",
+      "name": "Congreso de los Diputados 1",
+      "logo": "https://i.imgur.com/3Qxpe72.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://congresodirecto.akamaized.net/hls/live/2038274/canal1/master.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_congreso_de_los_diputados_2",
+      "name": "Congreso de los Diputados 2",
+      "logo": "https://i.imgur.com/ffN2LE3.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://congresodirecto.akamaized.net/hls/live/2038275/canal2/master.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_congreso_de_los_diputados_3",
+      "name": "Congreso de los Diputados 3",
+      "logo": "https://i.imgur.com/2LAzcH8.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://congresodirecto.akamaized.net/hls/live/2038276/canal3/master.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_congreso_de_los_diputados_4",
+      "name": "Congreso de los Diputados 4",
+      "logo": "https://i.imgur.com/2LAzcH8.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://congresodirecto.akamaized.net/hls/live/2038277/canal4/master.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_congreso_de_los_diputados_5",
+      "name": "Congreso de los Diputados 5",
+      "logo": "https://i.imgur.com/2LAzcH8.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://congresodirecto.akamaized.net/hls/live/2038278/canal5/master.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_costa_noroeste_tv_sanlucar_de_barrameda",
+      "name": "Costa Noroeste TV Sanlucar de Barrameda",
+      "logo": "https://i.imgur.com/iM9AN6Z.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_crimen_historia",
+      "name": "Crimen & Historia",
+      "logo": "https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_dejate_de_historias_tv",
+      "name": "Dejate de Historias TV",
+      "logo": "https://i.imgur.com/Vortgm7.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_diez_tv_las_villas",
+      "name": "Diez TV Las Villas",
+      "logo": "https://i.imgur.com/QTA40lP.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.cloud.innovasur.es/mmj2/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_diez_tv_ubeda",
+      "name": "Diez TV Ubeda",
+      "logo": "https://i.imgur.com/o2a7s4W.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.cloud.innovasur.es/mmj/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_distrito_tv",
+      "name": "Distrito TV",
+      "logo": "https://i.imgur.com/AqGIoIt.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_durangaldeko_telebista",
+      "name": "Durangaldeko Telebista",
+      "logo": "https://i.imgur.com/qdlW6cg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_el_33",
+      "name": "El 33",
+      "logo": "https://i.imgur.com/frKCBTN.png",
+      "group": "Andorra",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_el_33_originals",
+      "name": "El 33 Originals",
+      "logo": "https://i.imgur.com/frKCBTN.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_el_mueble",
+      "name": "El Mueble",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_el_pais_tv",
+      "name": "El Pais TV",
+      "logo": "https://i.imgur.com/JzAzsft.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_el_toro_tv",
+      "name": "El Toro TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_elche_7_tv",
+      "name": "Elche 7 TV",
+      "logo": "https://i.imgur.com/tjI0dLx.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://elche7tv.gestec-video.com/hls/canal2.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_emporda_tv",
+      "name": "Emporda TV",
+      "logo": "https://i.imgur.com/jc0lUbX.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video3.lhdserver.es/empordatv2/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_esport3",
+      "name": "Esport3",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",
+      "group": "Andorra",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_esport3_originals",
+      "name": "Esport3 Originals",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_este_canal_tv",
+      "name": "Este Canal TV",
+      "logo": "https://i.imgur.com/jDT5XFs.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://synclosdragos1.syncsolutions.es:8008/live3/emision/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_estepona_television",
+      "name": "Estepona Television",
+      "logo": "https://i.imgur.com/rMAB720.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8022/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_estutele_madrid",
+      "name": "EsTuTele Madrid",
+      "logo": "https://i.imgur.com/bsAbcmC.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://player.streamingconnect.com/"
+        }
+      ]
+    },
+    {
+      "id": "es_etb_1",
+      "name": "ETB 1",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/ETB1_2022_logo.svg/960px-ETB1_2022_logo.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn1.etbon.eus/etb1/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_etb_2",
+      "name": "ETB 2",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/ETB2_2022_logo.svg/960px-ETB2_2022_logo.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn1.etbon.eus/etb2/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_etb_events_1",
+      "name": "ETB Events 1",
+      "logo": "https://i.imgur.com/bVUEmx9.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn1.etbon.eus/oc1/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_etb1_on",
+      "name": "ETB1 On",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/52/Logo_ETB1_On_2026.svg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn1.etbon.eus/etb1on/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_etb2_on",
+      "name": "ETB2 On",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn1.etbon.eus/etb2on/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ewtn_espana",
+      "name": "EWTN Espana",
+      "logo": "https://i.imgur.com/KvpMbkd.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://1211313014.rsc.cdn77.org/1211313014/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_fuengirola_tv",
+      "name": "Fuengirola TV",
+      "logo": "https://i.ibb.co/D9LGcNf/Patalla-streaming.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming004.gestec-video.com/hls/FTV.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_fuerteventura_tv",
+      "name": "Fuerteventura TV",
+      "logo": "https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_galicia_tv_america",
+      "name": "Galicia TV America",
+      "logo": "https://i.imgur.com/s59AaqG.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://200.59.191.177:8000/play/a0p7/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_galicia_tv_europa",
+      "name": "Galicia TV Europa",
+      "logo": "https://i.imgur.com/dvkzH8n.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://crtvg-europa.flumotion.cloud/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_goiena_eus",
+      "name": "Goiena Eus",
+      "logo": "https://i.imgur.com/eaLIJzK.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://zuzenean.goienamedia.eus/goiena-telebista.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_goierri_irrati_telebista",
+      "name": "Goierri Irrati Telebista",
+      "logo": "https://i.imgur.com/AHOYcAq.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming.gitb.eus/hls/z.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_guada_tv",
+      "name": "Guada TV",
+      "logo": "https://i.imgur.com/YaDNsYN.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_hamaika_telebista",
+      "name": "Hamaika Telebista",
+      "logo": "https://i.imgur.com/HR3G3Ie.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_historia",
+      "name": "Historia",
+      "logo": "https://i.imgur.com/VUy8xIG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_historia_y_vida",
+      "name": "Historia Y Vida",
+      "logo": "https://i.imgur.com/56ZtCA1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_huelva_tv",
+      "name": "Huelva TV",
+      "logo": "https://i.imgur.com/hEnpvKj.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_imas_tv_ciudad_real",
+      "name": "Imas TV Ciudad Real",
+      "logo": "https://i.imgur.com/a9hgTmM.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://secure3.todostreaming.es/live/imastv-livestream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_interalmeria_tv",
+      "name": "Interalmeria TV",
+      "logo": "https://i.imgur.com/ulSkAjZ.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://interalmeria.tv/directo/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_intercomarcal_tv_alicante",
+      "name": "Intercomarcal TV Alicante",
+      "logo": "https://i.imgur.com/KLPSnAT.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streamingtvi.gestec-video.com/hls/tvixa.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_1",
+      "name": "La 1",
+      "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_1_canarias",
+      "name": "La 1 Canarias",
+      "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_1_catalunya",
+      "name": "La 1 Catalunya",
+      "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_2",
+      "name": "La 2",
+      "logo": "https://i.ibb.co/rfsr9PSh/La-2.png",
+      "group": "Andorra",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_2_canarias",
+      "name": "La 2 Canarias",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ztnr.rtve.es/ztnr/5468585.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_2_catalunya",
+      "name": "La 2 Catalunya",
+      "logo": "https://i.ibb.co/Lztt9rgr/La-2-Catalunya.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ztnr.rtve.es/ztnr/3987218.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_8_mediterraneo",
+      "name": "La 8 Mediterraneo",
+      "logo": "https://tbsfibra.es/wp-content/uploads/2022/07/17-8-MEDITERRANEO.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_la_septima",
+      "name": "La Septima",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_lancelot_tv_lanzarote_404p",
+      "name": "Lancelot TV Lanzarote (404p)",
+      "logo": "https://i.imgur.com/RlzVIJP.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_axn_cee",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",AXN CEE",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Hungary",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/axn_hun/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_spain_101tv_antequera",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Spain\",101tv Antequera",
+      "logo": "https://i.imgur.com/GzI3RC4.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://liveingesta318.cdnmedia.tv/101weblive/smil:antequera.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": "https://player.instantvideocloud.net/"
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_spain_101tv_cadiz",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Spain\",101tv Cadiz",
+      "logo": "https://i.imgur.com/GzI3RC4.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://liveingesta318.cdnmedia.tv/101weblive/smil:CADIZ.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": "https://player.instantvideocloud.net/"
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_spain_101tv_malaga",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Spain\",101tv Malaga",
+      "logo": "https://i.imgur.com/GzI3RC4.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://liveingesta318.cdnmedia.tv/101televisionlive/smil:malagaott.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": "https://player.instantvideocloud.net/"
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_spain_101tv_sevilla",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Spain\",101tv Sevilla",
+      "logo": "https://i.imgur.com/GzI3RC4.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": "https://player.instantvideocloud.net/"
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_130_0_0_0_safari_537_36_vlc_3_0_18_libvlc_3_0_18_group_title_romania_axn_cee_romania",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Romania\",AXN CEE Romania",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+          "referrer": "https://cool-tv.net/"
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_149_0_0_0_safari_537_3_group_title_czech_republic_axn_cee_czech_republic",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Czech Republic\",AXN CEE Czech Republic",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Czech Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_axn/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_spain_vision_6_tv",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Spain\",Vision 6 TV",
+      "logo": "https://i.imgur.com/TB1wMQ7.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.proceso.info:8888/vision6-web/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_andorra_dmax_spain",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Andorra\",DMAX (Spain)",
+      "logo": "https://i.imgur.com/En2sLlW.png",
+      "group": "Andorra",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://90.163.85.113:8093/stream/51/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_international_dmax_spain",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"International\",DMAX (Spain)",
+      "logo": "https://i.imgur.com/En2sLlW.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://90.163.85.113:8093/stream/51/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_spain_dmax_spain",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Spain\",DMAX (Spain)",
+      "logo": "https://i.imgur.com/En2sLlW.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://90.163.85.113:8093/stream/51/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_spain_real_madrid_tv",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Spain\",Real Madrid TV",
+      "logo": "https://i.imgur.com/5pMo7dL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://90.163.85.113:8093/stream/26/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_158_0_0_0_mobile_safari_537_36_group_title_spain_el_confidencial_tv",
+      "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Spain\",El Confidencial TV",
+      "logo": "https://i.imgur.com/W2Qqz2F.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_bdn_badalona",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",BDN Badalona",
+      "logo": "https://i.imgur.com/ktasO33.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_canal_taronja_comarques_centrals",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",Canal Taronja Comarques Centrals",
+      "logo": "https://i.imgur.com/RP8VcqZ.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_canal_taronja_osona_i_moianes",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",Canal Taronja Osona i Moianes",
+      "logo": "https://i.imgur.com/RP8VcqZ.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_canal_terrassa",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",Canal Terrassa",
+      "logo": "https://i.imgur.com/5fc5ZyI.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_etv",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",etv",
+      "logo": "https://i.imgur.com/Waf1SOq.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_lleida_televisio",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",Lleida Televisio",
+      "logo": "https://i.imgur.com/xWY2568.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR=",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_mataro_televisio",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",Mataro Televisio",
+      "logo": "https://i.imgur.com/FTGbu8A.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR=",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_penedes_televisio",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",Penedes Televisio",
+      "logo": "https://i.imgur.com/mNuv3OL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR=",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_rtvc_cardedeu",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",RTVC Cardedeu",
+      "logo": "https://i.imgur.com/rrCJyza.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_tele_7_bizkaia",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",Tele 7 Bizkaia",
+      "logo": "https://i.imgur.com/JcuV9ZE.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_telebilbao_384p",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",TeleBilbao (384p)",
+      "logo": "https://i.imgur.com/x2HmBq1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tbilbo.dyndns.org/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_tv_costa_brava",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",TV Costa Brava",
+      "logo": "https://i.imgur.com/i6EnVZa.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_tv_l_hospitalet",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",TV L'Hospitalet",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_tv_sabadell_valles",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",TV Sabadell-Valles",
+      "logo": "https://i.imgur.com/fSTsGbG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_spain_votv_valles_oriental",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Spain\",VOTV Valles Oriental",
+      "logo": "https://i.imgur.com/1g2Z64L.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_liratv",
+      "name": "LiraTV",
+      "logo": "https://i.imgur.com/hBswXYZ.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_logos_tv_spain",
+      "name": "Logos TV (Spain)",
+      "logo": "https://i.imgur.com/Kr3U3Ub.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer1.streamhost.org/salive/logosH/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_logos_tv_kids",
+      "name": "Logos TV Kids",
+      "logo": "https://i.imgur.com/Kr3U3Ub.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_love_the_planet",
+      "name": "Love The Planet",
+      "logo": "https://i.imgur.com/RBcD49X.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_love_the_planet_de",
+      "name": "Love The Planet DE",
+      "logo": "https://i.imgur.com/RBcD49X.png",
+      "group": "Austria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_love_the_planet_es",
+      "name": "Love The Planet ES",
+      "logo": "https://i.imgur.com/RBcD49X.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01821-lovetv-amg01821c9-rlaxx-gb-10458.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_love_the_planet_it",
+      "name": "Love The Planet IT",
+      "logo": "https://i.imgur.com/RBcD49X.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01821-amg01821c11-rlaxx-gb-10459.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_m95_television_marbella",
+      "name": "M95 Television Marbella",
+      "logo": "https://i.imgur.com/RzAkP1V.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://limited2.todostreaming.es/live/m95-livestream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_maestrat_tv",
+      "name": "Maestrat TV",
+      "logo": "https://i.imgur.com/9gOS1ts.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.maestrat.tv/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_mijas_3_40tv",
+      "name": "Mijas 3.40TV",
+      "logo": "https://i.imgur.com/RH1zLLs.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming004.gestec-video.com/hls/MIJAS.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_mirame_tv",
+      "name": "Mirame TV",
+      "logo": "https://i.imgur.com/LK4pLgT.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_mixia_tv",
+      "name": "MIXIA TV",
+      "logo": "https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_molahits_tv",
+      "name": "Molahits TV",
+      "logo": "https://i.imgur.com/FYcLtqT.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ventdelnord.tv:8080/mola/directe.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_music_tv_granada",
+      "name": "Music TV Granada",
+      "logo": "https://i.ibb.co/Swd9NP7n/music-tv-granada.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloudvideo.servers10.com:8081/8032/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_mytime_movie_network_spain",
+      "name": "MyTime Movie Network (Spain)",
+      "logo": "https://i.imgur.com/pw4NZK1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_negocios_tv",
+      "name": "Negocios TV",
+      "logo": "https://m.media-amazon.com/images/I/21HEgSJn2gL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_nortevision",
+      "name": "Nortevision",
+      "logo": "https://i.imgur.com/C5SYw7B.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://amaru.dyndns.org:8870/1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ocionews_tv",
+      "name": "OcioNews TV",
+      "logo": "https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.ocionews.com/ocionews/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_oizmendi_telebista",
+      "name": "Oizmendi Telebista",
+      "logo": "https://i.imgur.com/qEJsVal.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://zuzenean.oizmendi.eus/hls/z.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_olympic_channel",
+      "name": "Olympic Channel",
+      "logo": "https://i.imgur.com/wPQVVtj.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_onda_algeciras",
+      "name": "Onda Algeciras",
+      "logo": "https://i.imgur.com/kUhFkVF.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_onda_cadiz",
+      "name": "Onda Cadiz",
+      "logo": "https://i.imgur.com/sOBMnby.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ondacadiztv.es:30443/octv/24h/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_onda_madrid",
+      "name": "Onda Madrid",
+      "logo": "https://i.imgur.com/Q1YwYsR.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.telemadrid.cross-media.es/6389769037112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY5MDM3MTEyIn0.mSEPQICNIKBAWWzolDpDk6cERGe7k93rkqQunSc6cG4/playlist-hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_onda_valencia_tv",
+      "name": "Onda Valencia TV",
+      "logo": "https://i.imgur.com/6HxLUQd.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8116/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_pequeradio",
+      "name": "Pequeradio",
+      "logo": "https://i.imgur.com/BNqZwxS.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_piera_tv",
+      "name": "Piera TV",
+      "logo": "https://i.imgur.com/R4BzwqR.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_platzi_tv",
+      "name": "Platzi TV",
+      "logo": "https://i.imgur.com/vEzeqHP.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_pop_world_tv",
+      "name": "POP World TV",
+      "logo": "https://i.imgur.com/LQB6G3s.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_popular_tv_cantabria",
+      "name": "Popular TV Cantabria",
+      "logo": "https://i.imgur.com/amgBFmH.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_popular_tv_murcia",
+      "name": "Popular TV Murcia",
+      "logo": "https://i.imgur.com/jFg9dGO.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://player.streamingconnect.com/"
+        }
+      ]
+    },
+    {
+      "id": "es_ptv_cordoba",
+      "name": "PTV Cordoba",
+      "logo": "https://i.imgur.com/X3eIdVf.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer.zapitv.com/PTV_CORDOBA/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ptv_granada",
+      "name": "PTV Granada",
+      "logo": "https://i.imgur.com/eOcAakM.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer.zapitv.com/PTV-granada/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ptv_linares",
+      "name": "PTV Linares",
+      "logo": "https://i.imgur.com/IqChsLQ.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer.zapitv.com/ptv-linarez/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ptv_malaga",
+      "name": "PTV Malaga",
+      "logo": "https://i.imgur.com/4eZYIX1.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer.zapitv.com/PTV-malaga/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ptv_sevilla",
+      "name": "PTV Sevilla",
+      "logo": "https://i.imgur.com/EcinFGu.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer.zapitv.com/PTV_sevilla/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_punt_3",
+      "name": "Punt 3",
+      "logo": "https://i.imgur.com/i9tsnhD.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_radio_3",
+      "name": "Radio 3",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/RNE_Radio_3_2026.svg/500px-RNE_Radio_3_2026.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_radio_bocairent_tv",
+      "name": "Radio Bocairent TV",
+      "logo": "https://i.imgur.com/MzUQtrl.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.81.77.4/BocairentTV/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_radio_carnaval_tv",
+      "name": "Radio Carnaval TV",
+      "logo": "https://i.imgur.com/cdpbkSo.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.servers10.com:8081/8116/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_radio_television_marbella",
+      "name": "Radio Television Marbella",
+      "logo": "https://i.imgur.com/o9Ro8TR.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_real_madrid_tv_english",
+      "name": "Real Madrid TV English",
+      "logo": "https://i.imgur.com/5pMo7dL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/real_madrid_tv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_real_madrid_tv_english_hd",
+      "name": "Real Madrid TV English HD",
+      "logo": "https://i.imgur.com/5pMo7dL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ribera_tv",
+      "name": "Ribera TV",
+      "logo": "https://i.imgur.com/mPvSubP.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://common01.todostreaming.es/live/ribera-livestream.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_rne_para_todos",
+      "name": "RNE para todos",
+      "logo": "https://i.ibb.co/dsgrWTP8/fast-rneaudioparatodos-nac.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_rotv_valencia",
+      "name": "ROTV Valencia",
+      "logo": "https://i.imgur.com/0TDnVQ4.png",
+      "group": "Romania",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_rtv_manilva",
+      "name": "RTV Manilva",
+      "logo": "https://i.imgur.com/zKgrnXx.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.castr.com/627a72d21914543be01c1720/live_e2ae1780dc2a11eca660b7b17b7952a5/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://player.castr.com/live_e2ae1780dc2a11eca660b7b17b7952a5"
+        }
+      ]
+    },
+    {
+      "id": "es_rtv_vida",
+      "name": "RTV Vida",
+      "logo": "https://i.imgur.com/EqUfEAh.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_sal_television_cadiz",
+      "name": "Sal Television Cadiz",
+      "logo": "https://i.imgur.com/7ewYJ4Y.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_sol_musica",
+      "name": "Sol Musica",
+      "logo": "https://i.imgur.com/rbJrmPw.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_spektratv",
+      "name": "SpektraTV",
+      "logo": "https://i.imgur.com/0zCt8e4.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_squirrel",
+      "name": "Squirrel",
+      "logo": "https://i.imgur.com/9y8VcBr.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_squirrel_2",
+      "name": "Squirrel 2",
+      "logo": "https://i.imgur.com/BDv4ubA.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_storie_criminali",
+      "name": "Storie Criminali",
+      "logo": "https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png",
+      "group": "Italy",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_sx3",
+      "name": "SX3",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960px-SX3_logo.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tac12_camp_de_tarragona",
+      "name": "Tac12 Camp de Tarragona",
+      "logo": "https://i.imgur.com/XHOVbSu.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_taroteame",
+      "name": "Taroteame",
+      "logo": "",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tbn_espana",
+      "name": "TBN Espana",
+      "logo": "https://i.imgur.com/oGvsUH9.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tef_eivissa_i_formentera",
+      "name": "TEF Eivissa i Formentera",
+      "logo": "https://i.imgur.com/WVVIDoA.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tef.servertv.online:3268/live/teflive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tele_elx",
+      "name": "Tele Elx",
+      "logo": "https://i.imgur.com/w5NTWpl.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvdirecto.teleelx.es/stream/teleelx.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tele_safor",
+      "name": "Tele Safor",
+      "logo": "https://i.imgur.com/EowJfr0.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.telesafor.com/hls/video.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_teledeporte",
+      "name": "Teledeporte",
+      "logo": "https://i.ibb.co/0jxLdjnY/TDP.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_teleganes",
+      "name": "Teleganes",
+      "logo": "https://i.imgur.com/BXyplMX.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_telemadrid_hd",
+      "name": "Telemadrid HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_telemadrid_int",
+      "name": "Telemadrid INT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/TeleMadrid_INT_Logo.jpg/960px-TeleMadrid_INT_Logo.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_telemino",
+      "name": "Telemino",
+      "logo": "https://i.imgur.com/8hWehAQ.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_telemotril",
+      "name": "Telemotril",
+      "logo": "https://i.imgur.com/4nspLHb.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_teleonuba",
+      "name": "Teleonuba",
+      "logo": "https://i.imgur.com/cHMfmO7.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_teleribera",
+      "name": "TeleRibera",
+      "logo": "https://pbs.twimg.com/profile_images/780539549239902208/g2MfVVuY_400x400.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.lhdserver.es/teleribera/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_televigo",
+      "name": "TeleVigo",
+      "logo": "https://i.imgur.com/4iVmlFa.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "http://www.televigo.com"
+        }
+      ]
+    },
+    {
+      "id": "es_television_aranda_de_duero",
+      "name": "Television Aranda de Duero",
+      "logo": "https://i.imgur.com/FwIIdKG.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_television_canaria",
+      "name": "Television Canaria",
+      "logo": "https://rtvc.es/archivos/2020/03/logo-mobilretina.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_television_consciente",
+      "name": "Television Consciente",
+      "logo": "https://i.imgur.com/6QVHKPw.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn318.fractalmedia.es/318/live/hls/tvc/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_television_de_san_vicente",
+      "name": "Television de San Vicente",
+      "logo": "https://i.imgur.com/oLnrf0d.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tenerife_plus_tv",
+      "name": "Tenerife Plus TV",
+      "logo": "https://www.tenerifeplus.tv/assets/logo/tfplus.svg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://k20.usastreams.com:8081/tenerifeplus/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tito_tv",
+      "name": "Tito TV",
+      "logo": "https://tvomix.com/Logos/Titotv.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.tvomix.com/TITOTV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_todo_novelas",
+      "name": "Todo Novelas",
+      "logo": "https://i.imgur.com/NuYwGok.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_torrevision_alhaurin_de_la_torre",
+      "name": "Torrevision Alhaurin de la Torre",
+      "logo": "https://i.imgur.com/3Kb01OO.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_trailers_uk",
+      "name": "Trailers UK",
+      "logo": "https://i.imgur.com/RwZ1hCN.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_trece_spain",
+      "name": "Trece (Spain)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tuya_la_janda_television",
+      "name": "Tuya La Janda Television",
+      "logo": "https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://nimble.tuyapro.es/app/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tv_almassora",
+      "name": "TV Almassora",
+      "logo": "https://i.imgur.com/syeJXGh.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tv_brics_spanish",
+      "name": "TV BRICS Spanish",
+      "logo": "https://i.imgur.com/vLpm8tN.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tv3_spain",
+      "name": "TV3 (Spain)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TV3.svg/960px-TV3.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tv3cat",
+      "name": "TV3CAT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/960px-TV3CAT.svg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tv4_la_vall",
+      "name": "TV4 La Vall",
+      "logo": "https://i.imgur.com/NqjFVHp.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://valldeuxo.gestec-video.com/hls/lavall.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tva_spain",
+      "name": "TVA (Spain)",
+      "logo": "https://i.imgur.com/aobkgrS.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_internacional_america",
+      "name": "TVE Internacional America",
+      "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_internacional_america_hd",
+      "name": "TVE Internacional America HD",
+      "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_internacional_asia_oceania",
+      "name": "TVE Internacional Asia-Oceania",
+      "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://136.158.97.2:6610/001/2/ch00000090990000001112/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq0ljLQuLaqTKdgvofK6hc4ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001275&contentid=ch00000000000000001275&videoid=ch00000090990000001112&recommendtype=0&userid=1405270067404&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=O5OYCFP87ZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_internacional_asia_oceania_hd",
+      "name": "TVE Internacional Asia-Oceania HD",
+      "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_internacional_europe",
+      "name": "TVE Internacional Europe",
+      "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_internacional_europe_hd",
+      "name": "TVE Internacional Europe HD",
+      "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_star",
+      "name": "TVE Star",
+      "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tve_star_hd",
+      "name": "TVE Star HD",
+      "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvg_cativos",
+      "name": "TVG Cativos",
+      "logo": "https://i.imgur.com/rS9i9RL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvg_infantil",
+      "name": "TVG Infantil",
+      "logo": "https://i.imgur.com/brsE5Ow.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvg_mira_radio_galega",
+      "name": "TVG Mira Radio Galega",
+      "logo": "https://i.imgur.com/dvkzH8n.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvg_mocinos",
+      "name": "TVG Mocinos",
+      "logo": "https://i.imgur.com/rS9i9RL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvg_pequerrechos",
+      "name": "TVG Pequerrechos",
+      "logo": "https://i.imgur.com/rS9i9RL.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvg2",
+      "name": "TVG2",
+      "logo": "https://i.imgur.com/yFy6gxg.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://crtvg-tvg2.flumotion.cloud/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvm_cordoba",
+      "name": "TVM Cordoba",
+      "logo": "https://i.imgur.com/jN5k8Ob.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://teledifusion.tv/cordoba/cordobalive/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvo_jesus",
+      "name": "TVO Jesus",
+      "logo": "https://tvomix.com/Logos/Tvojesus.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.tvomix.com/TVOJESUS/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvomix",
+      "name": "TVOMIX",
+      "logo": "https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloud.tvomix.com/TVOMIX/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvr_la_rioja",
+      "name": "TVR La Rioja",
+      "logo": "https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_tvreus",
+      "name": "TVReus",
+      "logo": "https://i.imgur.com/Ee0C8UH.jpg",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.servers10.com:8081/8166/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_une_vinalopo",
+      "name": "Une Vinalopo",
+      "logo": "https://i.imgur.com/WpGR7RQ.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://streamingtvi.gestec-video.com/hls/unesd.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_univers_tv",
+      "name": "Univers TV",
+      "logo": "https://i.imgur.com/EW2bfix.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_urola_telebista_416p",
+      "name": "Urola Telebista (416p)",
+      "logo": "https://i.imgur.com/V23bltn.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_ventdelnord_tv",
+      "name": "Ventdelnord TV",
+      "logo": "https://i.imgur.com/6sUkVOd.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ventdelnord.tv:8080/hls/directe.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_vinx_tv",
+      "name": "Vinx TV",
+      "logo": "https://i.imgur.com/6EGV2eo.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_voyages_saveurs",
+      "name": "Voyages & Saveurs",
+      "logo": "https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_xaloa_telebista",
+      "name": "Xaloa Telebista",
+      "logo": "https://i.imgur.com/buitZQD.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.mediacast.pro/live/xaloa/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_xptv_us",
+      "name": "XPTV US",
+      "logo": "https://i.imgur.com/1m7kDmc.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_xptv1",
+      "name": "XPTV1",
+      "logo": "https://i.imgur.com/Ty7GkoN.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_xptv2",
+      "name": "XPTV2",
+      "logo": "https://i.imgur.com/74Z8ATB.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

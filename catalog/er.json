@@ -1,0 +1,21 @@
+{
+  "id": "er",
+  "name": "ER",
+  "channels": [
+    {
+      "id": "er_eri_tv_1",
+      "name": "ERi-TV 1",
+      "logo": "https://i.imgur.com/bTR0Huw.png",
+      "group": "Eritrea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

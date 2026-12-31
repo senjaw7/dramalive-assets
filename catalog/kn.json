@@ -1,0 +1,51 @@
+{
+  "id": "kn",
+  "name": "KN",
+  "channels": [
+    {
+      "id": "kn_nevis_television",
+      "name": "Nevis Television",
+      "logo": "https://i.imgur.com/u76GqAi.png",
+      "group": "Saint Kitts and Nevis",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://media.slactech.com:1936/NTvDirect/ngrp:NTvDirect_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kn_television_caribbean",
+      "name": "Television Caribbean",
+      "logo": "https://i.imgur.com/Ogw0COv.png",
+      "group": "Saint Kitts and Nevis",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kingdom-tv.com:3545/stream/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kn_ziz_tv",
+      "name": "ZIZ TV",
+      "logo": "https://i.imgur.com/fB09i6X.png",
+      "group": "Saint Kitts and Nevis",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

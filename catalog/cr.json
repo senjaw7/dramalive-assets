@@ -1,0 +1,1056 @@
+{
+  "id": "cr",
+  "name": "CR",
+  "channels": [
+    {
+      "id": "cr_360_rftv",
+      "name": "360 RFTV",
+      "logo": "https://i.imgur.com/EBtgnxR.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_88_stereo",
+      "name": "88 Stereo",
+      "logo": "https://i.imgur.com/i3YwORV.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_agrotendencia_tv",
+      "name": "Agrotendencia TV",
+      "logo": "https://i.imgur.com/frd60hR.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_antena_seis_tv",
+      "name": "Antena Seis TV",
+      "logo": "https://i.imgur.com/9Nh2mo9.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.azulstream.com:8081/antenaseistv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_bestclasicostv",
+      "name": "BestClasicosTV",
+      "logo": "https://i.imgur.com/a/BRb8AVL.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_1_costa_rica",
+      "name": "Canal 1 (Costa Rica)",
+      "logo": "https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_10_costa_rica",
+      "name": "Canal 10 (Costa Rica)",
+      "logo": "https://i.imgur.com/TO6WQbW.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_11_costa_rica",
+      "name": "Canal 11 (Costa Rica)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/960px-Repretel_11_logo.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.5.117.188:8000/play/a02w/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_2_costa_rica",
+      "name": "Canal 2 (Costa Rica)",
+      "logo": "https://i.imgur.com/Nn8BtH5.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d2hha8xu9trvi8.cloudfront.net/ts:abr.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_3_kmk_tv",
+      "name": "Canal 3 KMK TV",
+      "logo": "https://i.imgur.com/sgRDRBK.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_4_costa_rica",
+      "name": "Canal 4 (Costa Rica)",
+      "logo": "https://i.imgur.com/5arZEgO.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.186.106.207:8000/play/a09t/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_6_costa_rica",
+      "name": "Canal 6 (Costa Rica)",
+      "logo": "https://i.imgur.com/nfKJftW.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.5.118.188:8000/play/a02x/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_canal_8_costa_rica",
+      "name": "Canal 8 (Costa Rica)",
+      "logo": "https://i.imgur.com/nefPi2Y.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_cartago_medios_tv",
+      "name": "Cartago Medios TV",
+      "logo": "https://i.imgur.com/Vcd40AL.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://acceso.mediosdecostarica.com:3511/stream/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_colosal_tv",
+      "name": "Colosal TV",
+      "logo": "https://i.imgur.com/0DZB3eB.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_conexion_positiva_television",
+      "name": "Conexion Positiva Television",
+      "logo": "https://i.ibb.co/HSSyRDs/conexion-positiva.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_costa_rica_channel",
+      "name": "Costa Rica Channel",
+      "logo": "https://i.imgur.com/N4pFVVF.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://video0.rogohosting.com:19360/8006/8006.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_coto_brus_tv",
+      "name": "Coto Brus TV",
+      "logo": "https://i.ibb.co/vJZqrFY/a4ed367c69c23110d458a332af95be0be64566f288ccb5f261689344e6ba5e0d.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8030/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_cristo_vision_canal_31",
+      "name": "Cristo Vision Canal 31",
+      "logo": "https://i.imgur.com/CFXZ8j0.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/cristovision31/iptv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_enlace",
+      "name": "Enlace",
+      "logo": "https://i.imgur.com/YwUVTmS.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.5.117.57:8999/play/a01c/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_enlace_juvenil",
+      "name": "Enlace Juvenil",
+      "logo": "https://i.imgur.com/GfpPQ5D.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livecdnusa.enlace.plus/ejtv/smil:ejtv-hd.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_extra_tv_42",
+      "name": "Extra TV 42",
+      "logo": "https://i.imgur.com/jjTodXj.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.130.161.15:8000/play/a00r/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_extrema_kids_tv",
+      "name": "Extrema Kids TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_extrema_tv_costa_rica",
+      "name": "Extrema TV (Costa Rica)",
+      "logo": "https://i.imgur.com/E9AuhOU.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_futv",
+      "name": "FUTV",
+      "logo": "https://i.imgur.com/f8BkLql.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.33.57.100:8000/play/a179/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_gamtv_cr",
+      "name": "GAMTV.cr",
+      "logo": "https://i.ibb.co/xFCS7wM/GAMTVCR.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_garabito_tv",
+      "name": "Garabito TV",
+      "logo": "https://i.imgur.com/sAYNKJ8.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_gex_tv",
+      "name": "Gex TV",
+      "logo": "https://gextv.com/LOGO-WHITE.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_guatuso_tv",
+      "name": "Guatuso TV",
+      "logo": "https://www.grupodgrajal.com/images/logoguatusochannel.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5cf4a2c2512a2.streamlock.net/8176/8176/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_hope_channel_proyecto_ja",
+      "name": "Hope Channel PROYECTO JA",
+      "logo": "https://i.imgur.com/VDyf36C.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_impact_channel",
+      "name": "Impact Channel",
+      "logo": "https://i.imgur.com/YRRID7W.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5fe2654d6127d.streamlock.net/impactchannel/videoimpactchannel/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_iq_channel",
+      "name": "IQ Channel",
+      "logo": "https://i.imgur.com/hwuaomt.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtmp.info/iqtv/envivo/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_la_potente_radio_tv",
+      "name": "La Potente Radio TV",
+      "logo": "https://i.imgur.com/ti5Fg5D.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://latamvdo.com:3626/hybrid/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_costa_rica_radio_turrialba_tv_sports",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Costa Rica\",Radio Turrialba TV Sports",
+      "logo": "https://i.imgur.com/2ZcUXbE.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-stream.iblups.com/live/a5ae024a1bbc4a05a68debbc9d379db6bb6a6da3.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": "https://iblups.com/"
+        }
+      ]
+    },
+    {
+      "id": "cr_like_gecko_chrome_83_0_4103_97_safari_537_36_crkey_1_44_191160_group_title_costa_rica_trivision_36",
+      "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"Costa Rica\",Trivision 36",
+      "logo": "https://i.imgur.com/aadWnIx.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",
+          "referrer": "https://player.instantvideocloud.net/"
+        }
+      ]
+    },
+    {
+      "id": "cr_limon_tv",
+      "name": "Limon TV",
+      "logo": "https://i.ibb.co/rdpcv7C/1689421727166.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_los_santos_tv_1080i",
+      "name": "Los Santos TV (1080i)",
+      "logo": "https://lossantostv.com/logolstv.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tiquiciatv.com/hls/lstv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://lossantostv.com"
+        }
+      ]
+    },
+    {
+      "id": "cr_luz_naciente_tv",
+      "name": "Luz Naciente TV",
+      "logo": "https://i.imgur.com/GC2lubh.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streeming.protoscr.com:3858/live/streeminglive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_nicoyatv",
+      "name": "NicoyaTV",
+      "logo": "https://i.imgur.com/Lj2jRn3.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_norte_informativo_tv",
+      "name": "Norte Informativo TV",
+      "logo": "https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://videohd.live:19360/8076/8076.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_quince_ucr",
+      "name": "Quince UCR",
+      "logo": "https://i.imgur.com/U7DUlem.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://163.178.170.127:1935/quinceucr/quinceucr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_retrox_tv",
+      "name": "Retrox TV",
+      "logo": "https://i.imgur.com/viJBL6f.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://lbgo.bozztv.com/ssh101/ssh101/retyroxtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_rttv",
+      "name": "RTTV",
+      "logo": "https://i.imgur.com/eTfsCCq.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:19360/8212/8212.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_san_jose_tv",
+      "name": "San Jose TV",
+      "logo": "https://i.ibb.co/mbB8hqL/blanco-crop.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rtmp.info/sanjosetv/envivo/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_san_vito_television",
+      "name": "San Vito Television",
+      "logo": "https://i.imgur.com/Yd7JOxr.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_sarapiqui_tv",
+      "name": "Sarapiqui TV",
+      "logo": "https://i.imgur.com/obTnd32.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tiquiciatv.com:1935/stv/web/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_soy_plancha_tv",
+      "name": "SOY Plancha TV",
+      "logo": "https://i.ibb.co/P4kpMgk/1689344714578.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_super_cable",
+      "name": "Super Cable",
+      "logo": "https://i.imgur.com/KYtJp8F.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://191.102.39.254:5000/live/5up3r5/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_td_mas_2",
+      "name": "TD Mas 2",
+      "logo": "https://i.imgur.com/zIYrbeX.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.130.161.15:8000/play/a00l/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_tdtv",
+      "name": "TDtv",
+      "logo": "https://i.imgur.com/OFSOvpd.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8230/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_tele_uno",
+      "name": "Tele Uno",
+      "logo": "https://i.imgur.com/eRwYxc2.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_telebrunca",
+      "name": "TeleBrunca",
+      "logo": "https://i.imgur.com/m3xu6Ms.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_telemas",
+      "name": "TeleMas",
+      "logo": "https://i.imgur.com/5Rc8mA5.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_telered_television",
+      "name": "Telered Television",
+      "logo": "https://i.imgur.com/cIvfnsa.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://k20.usastreams.com:8081/telered/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": "https://teleredtelevision.com/"
+        }
+      ]
+    },
+    {
+      "id": "cr_telesur_costa_rica",
+      "name": "TeleSUR Costa Rica",
+      "logo": "https://i.imgur.com/KUpgeOf.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s1.tvdatta.com:3582/live/telesurlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_teletica_7",
+      "name": "Teletica 7",
+      "logo": "https://i.imgur.com/ctnvE3c.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.130.161.15:8000/play/a02g/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_ticavision",
+      "name": "TicaVision",
+      "logo": "https://i.imgur.com/mev90pC.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_trece_costa_rica_television",
+      "name": "Trece Costa Rica Television",
+      "logo": "https://i.imgur.com/bgkNkLj.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.130.161.15:8000/play/a00q/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_tv_sur_canal_14",
+      "name": "TV Sur Canal 14",
+      "logo": "https://i.imgur.com/OpHYYZA.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://k20.usastreams.com:8081/tvsur/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_tv_sur_canal_9_620p",
+      "name": "TV Sur Canal 9 (620p)",
+      "logo": "https://i.imgur.com/7HbISMV.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_tvn_14",
+      "name": "TVN 14",
+      "logo": "https://i.imgur.com/1aNEo6U.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_urbano_tv",
+      "name": "Urbano TV",
+      "logo": "https://i.imgur.com/KVVU9PI.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_video_tour_channel",
+      "name": "Video Tour Channel",
+      "logo": "https://i.imgur.com/zEi8eMC.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_vintage_music",
+      "name": "Vintage Music",
+      "logo": "https://i.imgur.com/KImqYnN.jpeg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_vm_latino",
+      "name": "VM Latino",
+      "logo": "https://i.imgur.com/Dvo1b82.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.163.139.42:8000/play/a03d/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_voiceover_radio_tv",
+      "name": "VoiceOver Radio TV",
+      "logo": "https://i.imgur.com/HzGs1Eh.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudvideo.servers10.com:8081/8198/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_xpertv",
+      "name": "XperTV",
+      "logo": "https://i.imgur.com/0Aftiln.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.163.139.42:8000/play/a02x/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_zona_music_tv",
+      "name": "Zona Music TV",
+      "logo": "https://i.imgur.com/TJ5l9iI.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://acceso.radiosportstv.online:3022/stream/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_zurqui_tv",
+      "name": "Zurqui TV",
+      "logo": "https://i.imgur.com/XvktUBB.jpg",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cr_opa",
+      "name": "¡OPA!",
+      "logo": "https://i.imgur.com/300c1ZH.png",
+      "group": "Costa Rica",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

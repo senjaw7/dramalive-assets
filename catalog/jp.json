@@ -1,0 +1,306 @@
+{
+  "id": "jp",
+  "name": "اليابان",
+  "channels": [
+    {
+      "id": "jp_bs_fuji",
+      "name": "BS Fuji",
+      "logo": "https://i.imgur.com/GzdCXAJ.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_cgntv_japan",
+      "name": "CGNTV Japan",
+      "logo": "https://i.imgur.com/5LNZeVq.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "http://japan.cgntv.net/HD_player_jp.html"
+        }
+      ]
+    },
+    {
+      "id": "jp_cnnj",
+      "name": "CNNj",
+      "logo": "https://i.imgur.com/Ft6wEdO.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_disney_channel_japan",
+      "name": "Disney Channel (Japan)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_fuji_tv",
+      "name": "Fuji TV",
+      "logo": "https://i.imgur.com/sEWDmMD.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://mov3.co/"
+        }
+      ]
+    },
+    {
+      "id": "jp_gstv",
+      "name": "GSTV",
+      "logo": "https://i.imgur.com/ECnVG5I.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_mtv_japan",
+      "name": "MTV (Japan)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_nhk_bs",
+      "name": "NHK BS",
+      "logo": "https://i.imgur.com/t0uZcSR.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://136.158.97.2:6610/001/2/ch00000090990000001214/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqvraU%2BA8%2FN%2B6NCam0oBPn1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001445&contentid=ch00000000000000001445&videoid=ch00000090990000001214&recommendtype=0&userid=1516257620825&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=N8EJG3JY51DXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_nhk_general_tv_jojg_dtv_1080i",
+      "name": "NHK General TV JOJG-DTV (1080i)",
+      "logo": "https://i.imgur.com/fAZ2BEZ.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_nhk_world_premium",
+      "name": "NHK World Premium",
+      "logo": "https://i.imgur.com/4ESi2La.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_nhk_world_japan",
+      "name": "NHK World-Japan",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.pishow.tv/ott/live/455/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_nhk_world_japan_hd",
+      "name": "NHK World-Japan HD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://170.83.16.50/NHK_WORLD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_qvc_japan",
+      "name": "QVC (Japan)",
+      "logo": "https://i.imgur.com/6TWUVrh.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_sakuranbo_tv_1080i",
+      "name": "Sakuranbo TV (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_shop_channel",
+      "name": "Shop Channel",
+      "logo": "https://www.shopch.jp/com/images/common/logo_2021.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream3.shopch.jp/HLS/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_tv_asahi",
+      "name": "TV Asahi",
+      "logo": "https://i.imgur.com/YCqB5Kj.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://mov3.co/"
+        }
+      ]
+    },
+    {
+      "id": "jp_tv_tokyo",
+      "name": "TV Tokyo",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/TV_Tokyo_%28Japanese%29_2023.svg/960px-TV_Tokyo_%28Japanese%29_2023.svg.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://mov3.co/"
+        }
+      ]
+    },
+    {
+      "id": "jp_tv_u_yamagata_1080i",
+      "name": "TV-U Yamagata (1080i)",
+      "logo": "https://i.imgur.com/9yZe76d.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_weathernews",
+      "name": "Weathernews",
+      "logo": "https://i.imgur.com/A8uRSTS.png",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "jp_yts_yamagata_tv_1080i",
+      "name": "YTS Yamagata TV (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg",
+      "group": "Japan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

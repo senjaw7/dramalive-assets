@@ -1,0 +1,36 @@
+{
+  "id": "na",
+  "name": "NA",
+  "channels": [
+    {
+      "id": "na_nbc_1",
+      "name": "NBC 1",
+      "logo": "https://i.imgur.com/ykQerMH.png",
+      "group": "Namibia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://hls2.nbcplus.na/hls/high_nbc1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "na_tjil_tv",
+      "name": "Tjil TV",
+      "logo": "https://i.imgur.com/iBbawJ0.png",
+      "group": "Namibia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

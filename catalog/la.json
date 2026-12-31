@@ -1,0 +1,126 @@
+{
+  "id": "la",
+  "name": "LA",
+  "channels": [
+    {
+      "id": "la_brian_tv",
+      "name": "Brian TV",
+      "logo": "https://i.imgur.com/zG1WNgU.jpg",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "la_istv_laos",
+      "name": "ISTV (Laos)",
+      "logo": "https://i.imgur.com/TGAKFcV.jpg",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "la_lao_net_tv",
+      "name": "Lao Net TV",
+      "logo": "https://i.imgur.com/ohbRT05.png",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/laonet.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "la_look_thoong_tv",
+      "name": "Look Thoong TV",
+      "logo": "https://i.imgur.com/eT7iE34.png",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "la_ls_tv",
+      "name": "LS TV",
+      "logo": "https://i.imgur.com/fs3dQ6J.png",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/laostv.sdp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "la_ning_tv",
+      "name": "Ning TV",
+      "logo": "https://i.imgur.com/ANnEPnK.png",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/ningtv.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "la_oh_muang_lao_tv",
+      "name": "Oh Muang Lao TV",
+      "logo": "https://i.imgur.com/SdB3Vyr.jpg",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "la_vati_lao",
+      "name": "Vati Lao",
+      "logo": "https://i.imgur.com/NwxXABV.png",
+      "group": "Laos",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livefta.malimarcdn.com/ftaedge00/vatilaotv.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

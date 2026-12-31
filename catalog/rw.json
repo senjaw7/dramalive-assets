@@ -1,0 +1,111 @@
+{
+  "id": "rw",
+  "name": "RW",
+  "channels": [
+    {
+      "id": "rw_btn_tv_rwanda",
+      "name": "BTN TV (Rwanda)",
+      "logo": "https://i.imgur.com/WmaP8zP.png",
+      "group": "Rwanda",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tv.btnrwanda.com:3973/live/btnv2live.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "rw_isango_tv",
+      "name": "Isango TV",
+      "logo": "https://i.imgur.com/EfsHaMQ.png",
+      "group": "Rwanda",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "rw_isibo_tv",
+      "name": "Isibo TV",
+      "logo": "https://i.imgur.com/bXhEeTC.png",
+      "group": "Rwanda",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "rw_kc2",
+      "name": "KC2",
+      "logo": "https://i.imgur.com/PsYPzNc.png",
+      "group": "Rwanda",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "rw_rwanda_tv",
+      "name": "Rwanda TV",
+      "logo": "https://i.imgur.com/4nbGvxW.png",
+      "group": "Rwanda",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "rw_tv1_rwanda",
+      "name": "TV1 (Rwanda)",
+      "logo": "https://i.imgur.com/nQNOHJx.png",
+      "group": "Rwanda",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live.tv1.rw/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "rw_tv10",
+      "name": "TV10",
+      "logo": "https://i.imgur.com/DeaWC1N.png",
+      "group": "Rwanda",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

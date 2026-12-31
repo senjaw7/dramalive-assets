@@ -1,0 +1,126 @@
+{
+  "id": "tm",
+  "name": "TM",
+  "channels": [
+    {
+      "id": "tm_altyn_asyr_406p",
+      "name": "Altyn Asyr (406p)",
+      "logo": "https://i.imgur.com/D7RBtZ2.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch001.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tm_arkadag_tv_406p",
+      "name": "Arkadag TV (406p)",
+      "logo": "https://i.imgur.com/JdEb4Ug.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch000.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tm_asgabat_406p",
+      "name": "Asgabat (406p)",
+      "logo": "https://i.imgur.com/EzjR1vo.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch006.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tm_miras_406p",
+      "name": "Miras (406p)",
+      "logo": "https://i.imgur.com/pWbJzr9.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch003.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tm_turkmen_owazy_406p",
+      "name": "Turkmen Owazy (406p)",
+      "logo": "https://i.imgur.com/Ap7l2jC.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch005.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tm_turkmenistan_406p",
+      "name": "Turkmenistan (406p)",
+      "logo": "https://i.imgur.com/iBBpBx4.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch007.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tm_turkmenistan_sport_406p",
+      "name": "Turkmenistan Sport (406p)",
+      "logo": "https://i.imgur.com/n6vITLu.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch004.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tm_yaslyk_406p",
+      "name": "Yaslyk (406p)",
+      "logo": "https://i.imgur.com/QVWBNGM.png",
+      "group": "Turkmenistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://alpha.tv.online.tm/hls/ch002.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

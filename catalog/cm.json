@@ -1,0 +1,291 @@
+{
+  "id": "cm",
+  "name": "CM",
+  "channels": [
+    {
+      "id": "cm_acn_tv",
+      "name": "ACN TV",
+      "logo": "https://i.imgur.com/aZyKsyN.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_afrique_media",
+      "name": "Afrique Media",
+      "logo": "https://i.imgur.com/spQgX7X.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://odysee.com"
+        }
+      ]
+    },
+    {
+      "id": "cm_afrique54_tv",
+      "name": "Afrique54 TV",
+      "logo": "https://i.imgur.com/WIaRpiS.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_allo_cine",
+      "name": "Allo Cine",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_balafon_tv",
+      "name": "Balafon TV",
+      "logo": "https://i.imgur.com/EqOzhYw.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_cam_10_tv",
+      "name": "CAM 10 TV",
+      "logo": "https://i.imgur.com/xspb9uY.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.it-innov.com/cam10tv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_crtv_cameroon",
+      "name": "CRTV (Cameroon)",
+      "logo": "https://i.imgur.com/cQWNh3L.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_crtv_news",
+      "name": "CRTV News",
+      "logo": "https://i.imgur.com/5CshVf9.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_crtv_sports_and_entertainment_sd",
+      "name": "CRTV Sports and Entertainment SD",
+      "logo": "https://i.imgur.com/DiIei9F.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": "https://crtv.cm/live/crtv-sport"
+        }
+      ]
+    },
+    {
+      "id": "cm_dream_channel",
+      "name": "Dream Channel",
+      "logo": "https://i.ibb.co/2yCGTLP/download-65.jpg",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_for_you_tv",
+      "name": "For You TV",
+      "logo": "https://i.imgur.com/1oMboXL.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_kemet_tv",
+      "name": "Kemet TV",
+      "logo": "https://i.imgur.com/NZ0YqOb.jpeg",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://kemettv.cm/memfs/4e7fb105-9f92-4e8d-a7cd-09923f17a577.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_laura_dave_media_tv",
+      "name": "Laura Dave Media TV",
+      "logo": "https://i.imgur.com/zzG1S2n.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_my_righteous_tv",
+      "name": "My Righteous TV",
+      "logo": "https://i.imgur.com/wKSLNHB.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live20.bozztv.com/ssh101/ssh101/myrighteous/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_my_tv_channel",
+      "name": "My TV Channel",
+      "logo": "https://i.imgur.com/vh2373L.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_panafrican_media_tv",
+      "name": "Panafrican Media TV",
+      "logo": "https://i.imgur.com/wneSSYM.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_play_tv_cameroon",
+      "name": "Play TV (Cameroon)",
+      "logo": "https://i.imgur.com/1dmBqpf.png",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_plex_tv",
+      "name": "PLEX TV",
+      "logo": "https://i.ibb.co/H4VktvG/Plex-TV-237.jpg",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cm_tr24_television",
+      "name": "TR24 Television",
+      "logo": "https://i.ibb.co/fQrBY1M/tr24-telepack.jpg",
+      "group": "Cameroon",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.it-innov.com/tr24/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "uy",
+  "name": "UY",
+  "channels": [
+    {
+      "id": "uy_canal_4_uruguay",
+      "name": "Canal 4 (Uruguay)",
+      "logo": "https://i.imgur.com/E4gotbu.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_canal_5_uruguay",
+      "name": "Canal 5 (Uruguay)",
+      "logo": "https://i.imgur.com/IpYxSr1.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tinyurl.com/canal5uy",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_canal_alma",
+      "name": "Canal ALMA",
+      "logo": "https://i.imgur.com/rB7iFUF.jpg",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://canalalma.tv"
+        }
+      ]
+    },
+    {
+      "id": "uy_canal_once_plus",
+      "name": "Canal Once Plus",
+      "logo": "https://i.imgur.com/TYiMGUD.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://canal11.uy"
+        }
+      ]
+    },
+    {
+      "id": "uy_desde_el_sur_tv",
+      "name": "Desde El Sur TV",
+      "logo": "https://i.imgur.com/y3vNkEU.jpeg",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv.gmpro.top/surtv/surtv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_dsports_uruguay_premium",
+      "name": "DSports Uruguay Premium",
+      "logo": "https://i.imgur.com/d2ZVpVo.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_la_elegida_television",
+      "name": "La Elegida Television",
+      "logo": "https://i.imgur.com/zdrbjDc.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_like_gecko_chrome_155_0_0_0_safari_537_36_group_title_uruguay_canal_mas",
+      "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36\" group-title=\"Uruguay\",Canal Mas",
+      "logo": "https://i.imgur.com/gs1L1mW.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canalmasuruguay.com/hls/720p/index.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_mision_vida_tv",
+      "name": "Mision Vida TV",
+      "logo": "https://i.imgur.com/8JgBuTm.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5bf8041cb3fed.streamlock.net/zoefm/zoefm/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_tv_universal_uruguay",
+      "name": "TV Universal Uruguay",
+      "logo": "https://i.imgur.com/KD4aZ7W.jpeg",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.universal.org.uy/hls/0/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_ucl",
+      "name": "UCL",
+      "logo": "https://i.imgur.com/BzQphbw.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://livedelta.cdn.antel.net.uy/out/u/url_canalu_2.m3u8?m=1670250741",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uy_vtv_plus",
+      "name": "VTV Plus",
+      "logo": "https://i.imgur.com/nlHDv90.png",
+      "group": "Uruguay",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a1st/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

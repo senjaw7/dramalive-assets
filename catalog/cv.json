@@ -1,0 +1,21 @@
+{
+  "id": "cv",
+  "name": "CV",
+  "channels": [
+    {
+      "id": "cv_tv_cidade",
+      "name": "TV Cidade",
+      "logo": "https://i.imgur.com/gmSu21X.jpg",
+      "group": "Cape Verde",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

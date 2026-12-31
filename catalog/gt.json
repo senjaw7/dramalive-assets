@@ -1,0 +1,981 @@
+{
+  "id": "gt",
+  "name": "GT",
+  "channels": [
+    {
+      "id": "gt_a_guate",
+      "name": "A+ Guate",
+      "logo": "https://i.imgur.com/BtGK7iZ.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.130.161.15:8000/play/a012/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_amigos_tv_chiquimula",
+      "name": "Amigos TV Chiquimula",
+      "logo": "https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.166.93.156:9999/play/a0j2/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_aurora_media_films",
+      "name": "Aurora Media Films",
+      "logo": "https://i.imgur.com/DVC5w6H.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_barbe_tv",
+      "name": "Barbe TV",
+      "logo": "https://i.imgur.com/2Sekew2.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_bd_television",
+      "name": "BD Television",
+      "logo": "https://i.ibb.co/VBJhHkJ/Fda27b8e352949c39c8d88de33a284a4.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/telegtmb/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_100_chinique",
+      "name": "Canal 100 Chinique",
+      "logo": "https://i.imgur.com/ygNKJXx.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_11_guatemala",
+      "name": "Canal 11 (Guatemala)",
+      "logo": "https://i.imgur.com/nmlBLpI.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://168.228.44.241:9999/play/a01m/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_13_guatemala",
+      "name": "Canal 13 (Guatemala)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://190.61.101.11:7050/play/a07f/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_13_chiquimula",
+      "name": "Canal 13 Chiquimula",
+      "logo": "https://scontent.fgua13-1.fna.fbcdn.net/v/t39.30808-6/841533063_2004411224260271_3379917015417336204_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=hMG-8Vr_VJcQ7kNvwGTXw7g&_nc_oc=Adr_H8nFtoVtkkocFCfnj8k3-dcY1haZjkf_31ptYbwkvoXA6QQRo6-P-DKaKT-ZKqHBxKVcVpa0QhBTTl_2bSur&_nc_zt=23&_nc_ht=scontent.fgua13-1.fna&_nc_gid=WsfZOEA4uGDavxF5-Ldntw&_nc_ss=7b3a8&oh=00_AQQ8xEJjbZfwX9Rekt6bH-vgHf2l8OhcgEfeIPQhO4O2dw&oe=6B0D1507",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_13_esquipulas",
+      "name": "Canal 13 Esquipulas",
+      "logo": "https://i.imgur.com/INKZvlN.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_27",
+      "name": "Canal 27",
+      "logo": "https://i.imgur.com/eA4vt8A.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.canal27.tv:3633/live/canal27live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_3_guatemala",
+      "name": "Canal 3 (Guatemala)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Canal3Guatemala%282022Logo%29.webp/1280px-Canal3Guatemala%282022Logo%29.webp.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://181.119.177.253:8000/play/a03o/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_30_tv_bethel",
+      "name": "Canal 30 TV Bethel",
+      "logo": "https://i.imgur.com/PP4U1JL.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_6_panadish",
+      "name": "Canal 6 Panadish",
+      "logo": "https://i.imgur.com/KJWNPiz.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_7",
+      "name": "Canal 7",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/05/Canal_7_Guatemala_2022.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://181.119.177.253:8000/play/a03n/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_9_congreso_de_la_republica_576i",
+      "name": "Canal 9 Congreso de la Republica (576i)",
+      "logo": "https://i.imgur.com/gvS8mNy.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://200.115.96.61:9090/play/a0l2/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_iglesia_luz_y_verdad",
+      "name": "Canal Iglesia Luz y Verdad",
+      "logo": "https://i.ibb.co/x3Vdz6h/Screenshot-20231202-125205.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.oursnetworktv.com/latin/IglesialuzyVerdad/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_peniel",
+      "name": "Canal Peniel",
+      "logo": "https://i.imgur.com/Z7aKJCt.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3840/live/penielfamlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_tv_radio_maya_tgba",
+      "name": "Canal TV Radio Maya TGBA",
+      "logo": "https://i.imgur.com/kORStT1.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://s.emisoras.tv:8081/radiomaya/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_canal_visof",
+      "name": "Canal Visof",
+      "logo": "https://i.imgur.com/XiszuLl.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/Visof/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_carinosa_tv",
+      "name": "Carinosa TV",
+      "logo": "https://i.imgur.com/13Kb6Lp.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3110/live/carinosatvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_como_gecko_chrome_group_title_guatemala_sil_tv",
+      "name": "como Gecko) Chrome\" group-title=\"Guatemala\",SIL TV",
+      "logo": "https://i.imgur.com/tWZXRVu.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome",
+          "referrer": "https://www.facebook.com/Siltv32"
+        }
+      ]
+    },
+    {
+      "id": "gt_conectados_con_dios",
+      "name": "Conectados con Dios",
+      "logo": "https://i.imgur.com/Drn8nql.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_cristo_tv",
+      "name": "Cristo TV",
+      "logo": "https://i.ibb.co/c2czW3M/Screenshot-20231201-180316.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_el_roi_tv",
+      "name": "El-Roi TV",
+      "logo": "https://i.imgur.com/h8S0eA4.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3648/live/elroitvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_espiritu_santo_y_fuego_tv",
+      "name": "Espiritu Santo Y Fuego TV",
+      "logo": "https://i.imgur.com/8mdSWO4.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://inliveserver.com:1936/8392/8392/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_expresion_tv",
+      "name": "Expresion TV",
+      "logo": "https://i.imgur.com/lFek4Pj.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ssh101.bozztv.com/ssh101/expresiongrany/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_fe_viviente",
+      "name": "Fe Viviente",
+      "logo": "https://i.imgur.com/PkW3cKR.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stream.oursnetworktv.com/latin/feVivienteGtm/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_franchs_tv",
+      "name": "Franchs TV",
+      "logo": "https://i.imgur.com/Rr9pKQh.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/franchstv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_gardenias_tv",
+      "name": "Gardenias TV",
+      "logo": "https://i.ibb.co/YfVmfwV/83ff2da28cae14bc47bb07e976bef578.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/gardeniasTv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_gtv_guatemala_768p",
+      "name": "GTV (Guatemala) (768p)",
+      "logo": "https://i.imgur.com/gUiIC8E.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn.streamhispanatv.net:3126/live/genesistvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_guatevision",
+      "name": "Guatevision",
+      "logo": "https://i.imgur.com/mbmHPnO.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.115.120.1:8000/play/ca066/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_iglesia_del_camino",
+      "name": "Iglesia Del Camino",
+      "logo": "https://i.imgur.com/vHfb3Z4.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_jacal_canal_5",
+      "name": "Jacal Canal 5",
+      "logo": "https://i.imgur.com/k1oW0C6.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/jacaltv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_jehova_nissi",
+      "name": "Jehova Nissi",
+      "logo": "https://i.imgur.com/2BkL4wq.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/nissiGtmH/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_jubilo_tv",
+      "name": "Jubilo TV",
+      "logo": "https://i.ibb.co/R4QSfYd/Ba073d3280959c5ba7d25d40052a7349.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://173.249.60.54/hls/jubilotv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_knal_4_quiche",
+      "name": "Knal 4 Quiche",
+      "logo": "https://i.imgur.com/YRSv2Tf.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3482/live/knal4gtlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_mas_tv",
+      "name": "MAS TV",
+      "logo": "https://i.imgur.com/3XuwlkQ.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_maxivision_tv",
+      "name": "Maxivision TV",
+      "logo": "https://i.imgur.com/UC8WrEN.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_mcn_television",
+      "name": "MCN Television",
+      "logo": "https://i.imgur.com/SNUaCCw.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.servers10.com:8081/8338/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_multivision_canal_3",
+      "name": "Multivision Canal 3",
+      "logo": "https://i.imgur.com/6bdj2BV.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.digitalgt.com:3136/live/multivisionlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_multivision_sports",
+      "name": "Multivision Sports",
+      "logo": "https://i.imgur.com/wLjSSo2.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_nim_tv",
+      "name": "Nim TV",
+      "logo": "https://i.imgur.com/mBNOSzl.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_nuestra_imagen_tv",
+      "name": "Nuestra Imagen TV",
+      "logo": "https://i.imgur.com/sknLXZI.jpeg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_peniel_k_y",
+      "name": "Peniel K&Y",
+      "logo": "https://i.imgur.com/YtPRKmS.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://s.emisoras.tv:8081/penielkids/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_peniel_musical",
+      "name": "Peniel Musical",
+      "logo": "https://i.imgur.com/IFQbGEf.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://s.emisoras.tv:8081/penielmusical/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_peniel_tv_biblia_abierta",
+      "name": "Peniel TV Biblia Abierta",
+      "logo": "https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_plenitud_tv",
+      "name": "Plenitud TV",
+      "logo": "https://i.imgur.com/BFJ7EGj.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stream.oursnetworktv.com/latin/PlenitudGtm/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_presencia_television",
+      "name": "Presencia Television",
+      "logo": "https://i.imgur.com/SVho6El.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.oursnetworktv.com/latin/remaPresencia/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_radio_coatan_canal_21",
+      "name": "Radio Coatan Canal 21",
+      "logo": "https://i.imgur.com/569xc5o.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://s2.tvdatta.com:3112/hybrid/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_rhema_tv",
+      "name": "Rhema TV",
+      "logo": "https://i.imgur.com/5o821rT.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.166.93.156:9999/play/a0ff/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_sas_tv",
+      "name": "SAS TV",
+      "logo": "https://i.imgur.com/VShjB3o.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_sol_tv_guatemala",
+      "name": "Sol TV (Guatemala)",
+      "logo": "https://i.ibb.co/YXYv8sf/logo-soltv2.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_telecosta",
+      "name": "Telecosta",
+      "logo": "https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_telemax_guatemala",
+      "name": "Telemax (Guatemala)",
+      "logo": "https://i.imgur.com/HisGao7.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3824/live/telemaxlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_totovision",
+      "name": "Totovision",
+      "logo": "https://totovision.net/wp-content/uploads/2022/05/cropped-LOGO-PAGINA-22.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_tv_florencia",
+      "name": "TV Florencia",
+      "logo": "https://i.imgur.com/jsbwnRb.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_tv_maria",
+      "name": "TV Maria",
+      "logo": "https://i.ibb.co/qY7T9s9/cropped-TV-MARIA-LOGO-C.jpg",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamtv.intervenhosting.net:3155/live/juandelacruz3live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_tv_maya",
+      "name": "TV Maya",
+      "logo": "https://i.imgur.com/BGFa4OO.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_tv_tun",
+      "name": "TV Tun",
+      "logo": "https://i.imgur.com/dGSfHCj.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://cdn.streamhispanatv.net:3832/live/tvtunlive.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_tvs_retro",
+      "name": "TVS Retro",
+      "logo": "https://i.imgur.com/jdnHci0.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_unica_tv",
+      "name": "Unica TV",
+      "logo": "https://i.imgur.com/VE5OrU7.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3642/live/unicatvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_vea_canal",
+      "name": "Vea Canal",
+      "logo": "https://i.imgur.com/oPJlbNf.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://181.78.106.127:5000/play/ca090/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_vision_tv",
+      "name": "Vision TV",
+      "logo": "https://i.imgur.com/S0JrfIl.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gt_world_tv_guatemala",
+      "name": "World TV Guatemala",
+      "logo": "https://i.ibb.co/G4cTmRgz/World-Tv-Guatemala.png",
+      "group": "Guatemala",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

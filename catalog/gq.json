@@ -1,0 +1,51 @@
+{
+  "id": "gq",
+  "name": "GQ",
+  "channels": [
+    {
+      "id": "gq_soltv_equatorial_guinea",
+      "name": "SolTV (Equatorial Guinea)",
+      "logo": "https://i.imgur.com/TJHk6Va.png",
+      "group": "Equatorial Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gq_tvge",
+      "name": "TVGE",
+      "logo": "https://i.imgur.com/iOdHgPd.png",
+      "group": "Equatorial Guinea",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://rtmp.ott.mx1.com/tvge1/tvge1/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gq_tvge_internacional",
+      "name": "TVGE Internacional",
+      "logo": "https://i.imgur.com/nwaiGER.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

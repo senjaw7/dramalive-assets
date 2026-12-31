@@ -1,0 +1,276 @@
+{
+  "id": "cy",
+  "name": "CY",
+  "channels": [
+    {
+      "id": "cy_ada_tv",
+      "name": "Ada TV",
+      "logo": "https://i.imgur.com/YWmkUWU.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_alfa_sport",
+      "name": "Alfa Sport",
+      "logo": "https://i.imgur.com/vhMPYIW.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_ant1_cyprus",
+      "name": "ANT1 Cyprus",
+      "logo": "https://i.imgur.com/2KAObBt.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_brt_1",
+      "name": "BRT 1",
+      "logo": "https://i.imgur.com/gOPAi2c.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_city_channel",
+      "name": "City Channel",
+      "logo": "https://i.imgur.com/oo2fxta.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://dev.aftermind.xyz/edge-hls/unitrust/citychannel/index.m3u8?token=8TXWzhY3h6jrzqEqx",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_ert_cosmos_cyprus",
+      "name": "ERT Cosmos Cyprus",
+      "logo": "https://www.ert.gr/wp-content/uploads/2026/05/ert-cosmos-cyprus.svg",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_middle_east_tv",
+      "name": "Middle East TV",
+      "logo": "https://i.imgur.com/oKU5KeW.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://content.uplynk.com/channel/9d35b73c264946d5945db6cdff26336e.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_omega_channel_576i",
+      "name": "Omega Channel (576i)",
+      "logo": "https://i.ibb.co/QrSzNn6/31087.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_rik_1",
+      "name": "RIK 1",
+      "logo": "https://i.imgur.com/31eq4lS.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://213.7.216.229:8888/udp/239.23.0.1:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_rik_2",
+      "name": "RIK 2",
+      "logo": "https://i.imgur.com/EZUDmtI.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://213.7.216.229:8888/udp/239.23.0.2:1234",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_rik_hd",
+      "name": "RIK HD",
+      "logo": "https://i.imgur.com/xQnHaPy.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://213.7.216.229:8888/udp/239.23.0.5:1234",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_rik_sat",
+      "name": "RIK Sat",
+      "logo": "https://i.imgur.com/BIKwFhD.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_sat_7_arabic",
+      "name": "Sat 7 Arabic",
+      "logo": "https://i.imgur.com/BzDjQeQ.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (240p)",
+          "url": "https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8",
+          "quality": "240p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_sat_7_kids",
+      "name": "Sat 7 Kids",
+      "logo": "https://i.imgur.com/M0ik0i2.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_sat_7_pars",
+      "name": "Sat 7 Pars",
+      "logo": "https://i.imgur.com/VTLQeul.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://sat7phls.wns.live/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_sat_7_turk",
+      "name": "Sat 7 Turk",
+      "logo": "https://i.imgur.com/cKQIK4i.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_sigma_tv",
+      "name": "Sigma TV",
+      "logo": "https://i.imgur.com/DXKx102.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://sl2.sigmatv.com/hls/live.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "cy_vouli_tv",
+      "name": "Vouli TV",
+      "logo": "https://i.ibb.co/tzQ3jCR/cropped-VOULI-TV-LOGO-HIGH-RESOLUTION-BLUE.png",
+      "group": "Cyprus",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dev.aftermind.xyz/edge-hls/unitrust/voulitv/index.m3u8?token=8TXWzhY3h6jrzqEqx",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

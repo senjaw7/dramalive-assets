@@ -1,0 +1,2361 @@
+{
+  "id": "ca",
+  "name": "كندا",
+  "channels": [
+    {
+      "id": "ca_3abn_canada",
+      "name": "3ABN Canada",
+      "logo": "https://i.imgur.com/U99CsEc.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_5aab_tv",
+      "name": "5AAB TV",
+      "logo": "https://i.imgur.com/jrGrfof.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_afghan_nobel_movies",
+      "name": "Afghan Nobel Movies",
+      "logo": "https://i.ibb.co/zfdbVSm/logo-1.png",
+      "group": "Afghanistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_afghan_nobel_tv",
+      "name": "Afghan Nobel TV",
+      "logo": "https://i.ibb.co/0Mb1ZQC/IMG-20230628-133738.jpg",
+      "group": "Afghanistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.relentlessinnovations.net:1936/afghannobeltv/afghannobeltv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_amazing_discoveries_tv",
+      "name": "Amazing Discoveries TV",
+      "logo": "https://i.imgur.com/I0oPFTj.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_apna_punjab_tv_canada",
+      "name": "Apna Punjab TV (Canada)",
+      "logo": "https://i.imgur.com/IM4D8Wz.png",
+      "group": "India",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_az_star_tv",
+      "name": "Az Star TV",
+      "logo": "https://i.imgur.com/di3XX5L.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_azan_tv",
+      "name": "Azan TV",
+      "logo": "https://i.imgur.com/JlqS6I4.jpeg",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_bnn_bloomberg",
+      "name": "BNN Bloomberg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_c_malayalam_tv",
+      "name": "C Malayalam TV",
+      "logo": "https://i.imgur.com/rpg0bQA.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_canada_one",
+      "name": "Canada One",
+      "logo": "",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_news_network",
+      "name": "CBC News Network",
+      "logo": "https://i.imgur.com/SjTdhvJ.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbat_dt",
+      "name": "CBC Television CBAT-DT",
+      "logo": "https://i.imgur.com/xflShTG.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbct_dt",
+      "name": "CBC Television CBCT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CBCT-DT_2017.svg/960px-CBCT-DT_2017.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbet_dt",
+      "name": "CBC Television CBET-DT",
+      "logo": "https://i.imgur.com/NFts1uU.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbht_dt",
+      "name": "CBC Television CBHT-DT",
+      "logo": "https://i.imgur.com/jdlYY4t.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbkt_dt",
+      "name": "CBC Television CBKT-DT",
+      "logo": "https://i.imgur.com/PWGVjsg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cblt_dt",
+      "name": "CBC Television CBLT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbmt_dt",
+      "name": "CBC Television CBMT-DT",
+      "logo": "https://i.imgur.com/OiiM6Mz.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbnt_dt",
+      "name": "CBC Television CBNT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbot_dt",
+      "name": "CBC Television CBOT-DT",
+      "logo": "https://i.imgur.com/v3DJUa8.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://204.15.194.229:5004/auto/v5.1",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbrt_dt",
+      "name": "CBC Television CBRT-DT",
+      "logo": "https://i.imgur.com/ocq1x2B.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbut_dt",
+      "name": "CBC Television CBUT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbwt_dt",
+      "name": "CBC Television CBWT-DT",
+      "logo": "https://i.imgur.com/aWNHg5z.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cbxt_dt",
+      "name": "CBC Television CBXT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cbc_television_cfyk_dt",
+      "name": "CBC Television CFYK-DT",
+      "logo": "https://i.imgur.com/EHGOQhj.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_chco_tv",
+      "name": "CHCO-TV",
+      "logo": "https://i.imgur.com/EpMawIy.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://temp4.isilive.ca/live/CHCOTV/live/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_citynews_calgary",
+      "name": "CityNews Calgary",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_citynews_edmonton",
+      "name": "CityNews Edmonton",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_citynews_toronto",
+      "name": "CityNews Toronto",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_citynews_vancouver",
+      "name": "CityNews Vancouver",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_citytv",
+      "name": "Citytv",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Citytv_logo.svg/960px-Citytv_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://204.15.194.229:5004/auto/v57.1",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ckno_fm_616p",
+      "name": "CKNO-FM (616p)",
+      "logo": "https://i.imgur.com/sF2g7KE.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://videostream.jpbgdigital.com/NOWTV.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_cpac_english",
+      "name": "CPAC English",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2016_CPAC_logo.svg/960px-2016_CPAC_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_deshebideshe_tv",
+      "name": "DesheBideshe TV",
+      "logo": "https://i.imgur.com/Ek1Ohj6.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_deshi_tv",
+      "name": "Deshi TV",
+      "logo": "https://i.imgur.com/PzqzgMm.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_doyel_tv",
+      "name": "Doyel TV",
+      "logo": "https://i.imgur.com/8pR8Q4J.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_dukh_nivaran",
+      "name": "Dukh Nivaran",
+      "logo": "https://i.imgur.com/Zh60l1x.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn12.henico.net:8080/live/dncal/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_eawaz_tv",
+      "name": "Eawaz TV",
+      "logo": "https://i.imgur.com/vB4yzen.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamer12.vdn.dstreamone.net/saazoawaz/saazoawaz/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_eet_tv",
+      "name": "EET TV",
+      "logo": "https://i.imgur.com/rntSEDZ.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://eu.streamjo.com/eetlive/eettv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_erfan_halgheh_tv",
+      "name": "Erfan Halgheh TV",
+      "logo": "https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://hls.erfanhalgheh.live/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_feva_tv",
+      "name": "FEVA TV",
+      "logo": "https://i.imgur.com/QSi0YTS.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_fight_network",
+      "name": "Fight Network",
+      "logo": "https://i.imgur.com/vlKPZHR.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_game",
+      "name": "Game+",
+      "logo": "https://i.imgur.com/Lj69WbR.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_gaunda_punjab_tv",
+      "name": "Gaunda Punjab TV",
+      "logo": "https://i.imgur.com/ArRZRM3.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_gtn_canada_1080i",
+      "name": "GTN Canada (1080i)",
+      "logo": "https://i.imgur.com/7bQPJOd.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_gursikh_sabha_tv",
+      "name": "GurSikh Sabha TV",
+      "logo": "https://i.imgur.com/2EKCtQm.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn12.henico.net:8080/live/gsctv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_gusto_tv",
+      "name": "Gusto TV",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Gusto_TV.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_hamdard_tv",
+      "name": "Hamdard TV",
+      "logo": "https://i.ibb.co/JcD2xck/logo-hamda.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.hamdardtv.com/hamdard/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_hard_knocks",
+      "name": "Hard Knocks",
+      "logo": "https://i.imgur.com/nt9B6jx.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_haunttv",
+      "name": "HauntTV",
+      "logo": "https://images.pluto.tv/channels/63934c218ef524000757b122/colorLogoPNG.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_haunttv_ca",
+      "name": "HauntTV CA",
+      "logo": "https://images.pluto.tv/channels/63934c218ef524000757b122/colorLogoPNG.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-63934c218ef524000757b122.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_homeful_us",
+      "name": "Homeful US",
+      "logo": "https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg00090-blueantcanada-amg00090c4-samsung-au-819.playouts.now.amagi.tv/playlist/amg00090-blueantfast-homefulworldwide-samsungau/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_hyder_tv",
+      "name": "Hyder TV",
+      "logo": "https://i.imgur.com/reHjjRZ.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.live247stream.com/hyder/tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cbaft_dt",
+      "name": "Ici Radio-Canada Tele CBAFT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cbft_dt",
+      "name": "Ici Radio-Canada Tele CBFT-DT",
+      "logo": "https://i.imgur.com/pFCJGj4.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cbkft_dt",
+      "name": "Ici Radio-Canada Tele CBKFT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cblft_dt",
+      "name": "Ici Radio-Canada Tele CBLFT-DT",
+      "logo": "https://i.imgur.com/1f798e8.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cboft_dt",
+      "name": "Ici Radio-Canada Tele CBOFT-DT",
+      "logo": "https://i.imgur.com/373Y8Py.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cbuft_dt",
+      "name": "Ici Radio-Canada Tele CBUFT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cbvt_dt",
+      "name": "Ici Radio-Canada Tele CBVT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cbwft_dt",
+      "name": "Ici Radio-Canada Tele CBWFT-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cbxft_dt",
+      "name": "Ici Radio-Canada Tele CBXFT-DT",
+      "logo": "https://i.imgur.com/xN4Valg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cjbr_dt",
+      "name": "Ici Radio-Canada Tele CJBR-DT",
+      "logo": "https://i.imgur.com/1B3d8Jc.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cksh_dt",
+      "name": "Ici Radio-Canada Tele CKSH-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cktm_dt",
+      "name": "Ici Radio-Canada Tele CKTM-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_radio_canada_tele_cktv_dt",
+      "name": "Ici Radio-Canada Tele CKTV-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ici_rdi",
+      "name": "Ici RDI",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_icnet_1",
+      "name": "ICnet 1",
+      "logo": "https://i.imgur.com/aeS4Sjv.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://icnet1hls.wns.live/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_icnet_2",
+      "name": "ICnet 2",
+      "logo": "https://i.imgur.com/Ke5xn4E.png",
+      "group": "Iran",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://icnet2hls.wns.live/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_icnet_3",
+      "name": "icnet 3",
+      "logo": "",
+      "group": "Iran",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ic3hls.wns.live/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_iipc_tv",
+      "name": "IIPC TV",
+      "logo": "https://i.imgur.com/mIih39Y.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_kidoodle_tv",
+      "name": "Kidoodle.TV",
+      "logo": "https://i.imgur.com/MaFtbM5.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_knowledge_network",
+      "name": "Knowledge Network",
+      "logo": "https://i.imgur.com/VfofmZZ.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_lcn",
+      "name": "LCN",
+      "logo": "https://i.imgur.com/iKDLgOG.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_legislative_assembly_of_british_columbia",
+      "name": "Legislative Assembly of British Columbia",
+      "logo": "https://i.imgur.com/5QGxHhh.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-house-httpo/HouseP.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_legislative_assembly_of_british_columbia_committee_a",
+      "name": "Legislative Assembly of British Columbia Committee A",
+      "logo": "",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-dougfir-httpo/DougFirP.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_legislative_assembly_of_ontario",
+      "name": "Legislative Assembly of Ontario",
+      "logo": "https://i.imgur.com/xKXs6ER.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_legislative_assembly_tv_nunavut",
+      "name": "Legislative Assembly TV Nunavut",
+      "logo": "https://i.imgur.com/wY9WhYS.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://temp2.isilive.ca/live/nunavut/live-eng/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_love_nature",
+      "name": "Love Nature",
+      "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_love_nature_4k",
+      "name": "Love Nature 4K",
+      "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (4K)",
+          "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
+          "quality": "4K",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_love_nature_4k_czechia",
+      "name": "Love Nature 4K Czechia",
+      "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+      "group": "Czech Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (4K)",
+          "url": "http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8",
+          "quality": "4K",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_love_nature_czechia",
+      "name": "Love Nature Czechia",
+      "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+      "group": "Czech Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://88.212.15.50/live/test_lovenature/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_love_nature_hd",
+      "name": "Love Nature HD",
+      "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_love_pets",
+      "name": "Love Pets",
+      "logo": "https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_mhz",
+      "name": "MHZ",
+      "logo": "https://i.imgur.com/a5fw83n.jpg",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_montreal_greek_tv",
+      "name": "Montreal Greek TV",
+      "logo": "https://i.imgur.com/Y5YnUit.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://live.greektv.ca/hls1/greektv.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_movie_music_by_stingray",
+      "name": "Movie Music by Stingray",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_nactv",
+      "name": "NACTV",
+      "logo": "https://i.imgur.com/FzM95rH.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_naturetime_au",
+      "name": "NatureTime AU",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "group": "Australia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_naturetime_br",
+      "name": "NatureTime BR",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_naturetime_es",
+      "name": "NatureTime ES",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_naturetime_france",
+      "name": "NatureTime France",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_naturetime_latam_684p",
+      "name": "NatureTime LATAM (684p)",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_naturetime_uk",
+      "name": "NatureTime UK",
+      "logo": "https://i.imgur.com/72JmyjM.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ntv_canada",
+      "name": "NTV (Canada)",
+      "logo": "https://i.imgur.com/KQtQg5y.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ntv",
+      "name": "NTV+",
+      "logo": "https://i.imgur.com/YEUhPBv.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_pamir_tv",
+      "name": "Pamir TV",
+      "logo": "https://i.imgur.com/sCBbBOj.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_pardesi_tv",
+      "name": "Pardesi TV",
+      "logo": "https://i.imgur.com/CwAdPpZ.jpg",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_planete_canada",
+      "name": "Planete+ Canada",
+      "logo": "https://i.imgur.com/xmwKS1g.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_prime_asia_tv",
+      "name": "Prime Asia TV",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://primeasia.selfip.net/Samsung/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_prime_canada_tv",
+      "name": "Prime Canada TV",
+      "logo": "https://i.imgur.com/Vji81jB.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn27.live247stream.com/primecanada/247/primecanada/stream1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_probashi_tv_news",
+      "name": "Probashi TV News",
+      "logo": "https://i.imgur.com/7oTsfQ4.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://158.69.24.53:8080/probashi_tv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_ptc_punjabi_canada",
+      "name": "PTC Punjabi Canada",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/8/88/PTC_Punjabi.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.ottlive.co.in/ptccanada/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_qello_concerts_by_stingray",
+      "name": "Qello Concerts by Stingray",
+      "logo": "https://i.imgur.com/IRyFTWq.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_quo_vadis_tv",
+      "name": "Quo Vadis TV",
+      "logo": "https://i.imgur.com/pEqDDHl.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tgn.bozztv.com/qvtv/qvtv-web/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_radio_tele_evangile_sans_limite",
+      "name": "Radio Tele Evangile Sans Limite",
+      "logo": "https://i.imgur.com/CL32kFA.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5790d294af2dc.streamlock.net/8124/8124/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_sardari_tv",
+      "name": "Sardari TV",
+      "logo": "",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_savoir_media_cftu_dt",
+      "name": "Savoir media CFTU-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://hls.savoir.media/live/stream.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_sikh_spiritual_centre_rexdale",
+      "name": "Sikh Spiritual Centre Rexdale",
+      "logo": "https://i.imgur.com/YKXoIsr.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn12.henico.net:8443/live/ssct/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_sohail_tv",
+      "name": "Sohail TV",
+      "logo": "https://i.ibb.co/dtzjKfT/Sohail-TV.png",
+      "group": "Afghanistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://iptv.sohailtv.com/sohail/playlist/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_sooriyan_tv",
+      "name": "Sooriyan TV",
+      "logo": "https://i.ibb.co/LSyydKj/Sooriyan-TV-Tamil.jpg",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_alternative",
+      "name": "Stingray Alternative",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_cityscapes",
+      "name": "Stingray Cityscapes",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_classic_rock",
+      "name": "Stingray Classic Rock",
+      "logo": "https://i.imgur.com/FBgu8yB.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_classica",
+      "name": "Stingray Classica",
+      "logo": "https://i.imgur.com/nh1k5RC.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_cozy_cafe",
+      "name": "Stingray Cozy Cafe",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_djazz",
+      "name": "Stingray DJAZZ",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_easy_listening",
+      "name": "Stingray Easy Listening",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_everything_80s",
+      "name": "Stingray Everything '80s",
+      "logo": "https://i.imgur.com/6E3wYrb.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_flashback_70_s",
+      "name": "Stingray Flashback 70's",
+      "logo": "https://i.imgur.com/jf5C9QF.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_hit_list",
+      "name": "Stingray Hit List",
+      "logo": "https://i.imgur.com/lgpIwId.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_holiday_hits",
+      "name": "Stingray Holiday Hits",
+      "logo": "https://i.imgur.com/4xVVKH8.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_holidayscapes",
+      "name": "Stingray Holidayscapes",
+      "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d10cyxntpn0bwm.cloudfront.net/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_hot_country",
+      "name": "Stingray Hot Country",
+      "logo": "https://i.imgur.com/PZhxyIT.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_iconcerts_hd",
+      "name": "Stingray iConcerts HD",
+      "logo": "https://i.imgur.com/GKc7RFz.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_jukebox_oldies",
+      "name": "Stingray Jukebox Oldies",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_karaoke",
+      "name": "Stingray Karaoke",
+      "logo": "https://i.imgur.com/9TLTLS3.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_naturescape",
+      "name": "Stingray Naturescape",
+      "logo": "https://i.imgur.com/882kd90.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_nothin_but_90s",
+      "name": "Stingray Nothin' But 90s",
+      "logo": "https://i.imgur.com/Tq3I0po.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_pop_adult",
+      "name": "Stingray Pop Adult",
+      "logo": "https://i.imgur.com/H2ugC9L.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_remember_the_80s",
+      "name": "Stingray Remember the 80s",
+      "logo": "https://i.imgur.com/duwc8E8.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_romance_latino",
+      "name": "Stingray Romance Latino",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_smooth_jazz",
+      "name": "Stingray Smooth Jazz",
+      "logo": "https://i.imgur.com/h1DsOzH.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_soul_storm",
+      "name": "Stingray Soul Storm",
+      "logo": "https://i.imgur.com/dU1KC3f.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_stargaze",
+      "name": "Stingray Stargaze",
+      "logo": "https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_the_spa",
+      "name": "Stingray The Spa",
+      "logo": "https://i.imgur.com/ywAN923.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_tiktok_radio",
+      "name": "Stingray TikTok Radio",
+      "logo": "https://www.stingray.com/wp-content/uploads/2024/12/tiktok-radio_logo-new2.svg",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_today_s_k_pop",
+      "name": "Stingray Today's K-Pop",
+      "logo": "https://i.imgur.com/mMbntB5.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_stingray_today_s_latin_pop",
+      "name": "Stingray Today's Latin Pop",
+      "logo": "https://i.imgur.com/Os3kRRP.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tag_tv",
+      "name": "TAG TV",
+      "logo": "https://i.imgur.com/4PA2adF.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://cdn11.live247stream.com/tag/tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tamilvision_tv",
+      "name": "TamilVision-TV",
+      "logo": "https://i.imgur.com/DodsLuW.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.cmr24.fm/TVI/HD/chunks.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_the_cowboy_channel_canada",
+      "name": "The Cowboy Channel Canada",
+      "logo": "https://i.imgur.com/xwntWOP.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_the_weather_network",
+      "name": "The Weather Network",
+      "logo": "https://i.imgur.com/V6ZUwUY.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tln_kqsl",
+      "name": "TLN KQSL",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TLN_2015.png/500px-TLN_2015.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_toronto_360_tv",
+      "name": "Toronto 360 TV",
+      "logo": "https://i.imgur.com/YJYdHKO.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tsc",
+      "name": "TSC",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tsn_the_ocho",
+      "name": "TSN The Ocho",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tv_16_toronto",
+      "name": "TV 16 Toronto",
+      "logo": "https://i.imgur.com/c4lLchb.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://rtmp.smartstream.video:1935/capco/tv29/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tv_punjab",
+      "name": "TV Punjab",
+      "logo": "https://en.tvpunjab.com/storage/2022/03/logo-2022.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tv5_quebec_canada",
+      "name": "TV5 Quebec Canada",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://23.133.220.149/TV5/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tv5_unis",
+      "name": "TV5 Unis",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://23.133.220.149/Unis_TV/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tva_canada_cftm_dt",
+      "name": "TVA (Canada) CFTM-DT",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_tvokids",
+      "name": "TVOKids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_uvagut_tv",
+      "name": "Uvagut TV",
+      "logo": "https://i.imgur.com/RR7ATr2.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hls.uvagut.tv/hls/uvagut/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://www.uvagut.tv/"
+        }
+      ]
+    },
+    {
+      "id": "ca_wild_tv",
+      "name": "Wild TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ca_zenlife_by_stingray",
+      "name": "ZenLIFE by Stingray",
+      "logo": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
+      "group": "Canada",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

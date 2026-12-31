@@ -1,0 +1,36 @@
+{
+  "id": "lc",
+  "name": "LC",
+  "channels": [
+    {
+      "id": "lc_caribbean_hot_7_tv",
+      "name": "Caribbean Hot 7 TV",
+      "logo": "https://i.ibb.co/sjTS4xD/logo116x90-2.png",
+      "group": "Saint Lucia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://586a9edea75f1.streamlock.net/caribbeanhot7tv/ch7-1.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "lc_dbs_tv",
+      "name": "DBS TV",
+      "logo": "https://i.ibb.co/JW1n9Fs/Screenshot-20230804-135924.jpg",
+      "group": "Saint Lucia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

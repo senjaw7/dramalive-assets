@@ -1,0 +1,3606 @@
+{
+  "id": "do",
+  "name": "DO",
+  "channels": [
+    {
+      "id": "do_a7_tv",
+      "name": "A7 TV",
+      "logo": "https://a7tvjarabacoa.netlify.app/IMG_1968.PNG",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_acento_tv",
+      "name": "Acento TV",
+      "logo": "https://i.imgur.com/jhiZfHf.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://acentotv01.streamprolive.com/hls/live.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://acentotv01.streamprolive.com/i/cp/hls/player.html"
+        }
+      ]
+    },
+    {
+      "id": "do_adoram_tv",
+      "name": "Adoram TV",
+      "logo": "https://i.imgur.com/uU01KHz.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_aguila_tv",
+      "name": "Aguila TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_ahora_tv",
+      "name": "Ahora TV",
+      "logo": "https://i.imgur.com/dyJyuXc.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.haislin.com/ahoratv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_aion_tv",
+      "name": "AION TV",
+      "logo": "https://i.imgur.com/DBvm7YS.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_alcarrizos_tv",
+      "name": "Alcarrizos TV",
+      "logo": "https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_alegre_tv_rd",
+      "name": "Alegre TV RD",
+      "logo": "https://i.imgur.com/O6USO8r.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamunoapp.com:3149/live/alegretvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_altanto_tv",
+      "name": "Altanto TV",
+      "logo": "https://i.imgur.com/KWvVLhc.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_ame_47",
+      "name": "Ame 47",
+      "logo": "https://i.imgur.com/MUEbjeP.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_antena_21",
+      "name": "Antena 21",
+      "logo": "https://i.imgur.com/QE0XWLh.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn4.wind.do/streams/antena21/antena21_master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_antena_21_hd",
+      "name": "Antena 21 HD",
+      "logo": "https://i.imgur.com/QE0XWLh.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_antena_7",
+      "name": "Antena 7",
+      "logo": "https://i.imgur.com/zKWFgeQ.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_antena_7_hd",
+      "name": "Antena 7 HD",
+      "logo": "https://i.imgur.com/zKWFgeQ.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_atabal_tv",
+      "name": "Atabal TV",
+      "logo": "https://imgur.com/QWR9SOH.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_bajo_techo_tv",
+      "name": "Bajo Techo TV",
+      "logo": "https://i.imgur.com/I2wRq88.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_bani_vision",
+      "name": "Bani Vision",
+      "logo": "https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_bebeto_tv",
+      "name": "Bebeto TV",
+      "logo": "",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_bellavision",
+      "name": "Bellavision",
+      "logo": "https://i.imgur.com/XqQ3kCs.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_boca_chica_tv",
+      "name": "Boca Chica TV",
+      "logo": "https://i.imgur.com/npiRBPC.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/bocachicatv/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_bonao_tv",
+      "name": "Bonao TV",
+      "logo": "https://i.imgur.com/en1vCZB.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_bonches_latinos_tv",
+      "name": "Bonches Latinos TV",
+      "logo": "https://i.imgur.com/Kp8x0NS.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_boreal",
+      "name": "Boreal",
+      "logo": "https://i.imgur.com/KSquHTG.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_camu_tv",
+      "name": "Camu TV",
+      "logo": "https://i.imgur.com/3d8cLm9.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cana_tv_digital",
+      "name": "Cana TV Digital",
+      "logo": "https://i.imgur.com/k8jxt12.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_canal_4_rd",
+      "name": "Canal 4 RD",
+      "logo": "https://i.imgur.com/3AqCAji.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_canal_70",
+      "name": "Canal 70",
+      "logo": "https://imgur.com/LfcHA2d.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_canal_catorce",
+      "name": "Canal Catorce",
+      "logo": "https://i.imgur.com/iKLGBbA.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.haislin.com/14tv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_canal_del_sol",
+      "name": "Canal del Sol",
+      "logo": "https://i.imgur.com/gK0M1jB.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_canal_dtv",
+      "name": "Canal DTV",
+      "logo": "https://i.imgur.com/JO5yuNC.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://s.emisoras.tv:8081/dtv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_canal_multivision",
+      "name": "Canal Multivision",
+      "logo": "https://i.imgur.com/puOrL7B.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_canalda_26_hd",
+      "name": "Canalda 26 HD",
+      "logo": "https://canaldahd.com/wp-content/uploads/2023/03/cropped-canaldahdlogo-1.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cananga_tv",
+      "name": "Cananga TV",
+      "logo": "https://i.imgur.com/isXlMAh.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_caoba_tv_radio",
+      "name": "Caoba TV Radio",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3906-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://host.streamingnation.live:3940/live/caobatvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_carivision",
+      "name": "Carivision",
+      "logo": "https://i.imgur.com/XjGb2UM.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cascara_tv",
+      "name": "Cascara TV",
+      "logo": "https://i.imgur.com/DEUR7mB.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cdn",
+      "name": "CDN",
+      "logo": "https://i.imgur.com/eQyjIgf.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://187.245.231.226:8000/play/a0ss/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cdn_deportes",
+      "name": "CDN Deportes",
+      "logo": "https://i.imgur.com/yU5LqTL.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cdn_hd",
+      "name": "CDN HD",
+      "logo": "https://i.imgur.com/eQyjIgf.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cenovision_hd",
+      "name": "Cenovision HD",
+      "logo": "https://imgur.com/ShPaOvn.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_chinola_tv",
+      "name": "Chinola TV",
+      "logo": "https://i.imgur.com/ybud4dI.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamtv.wnetwork.app/chinolatv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cibaena_tv",
+      "name": "Cibaena TV",
+      "logo": "https://i.imgur.com/iHjdckl.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cielo_tv",
+      "name": "Cielo TV",
+      "logo": "https://i.imgur.com/2PNw6BA.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cinevision_canal_19",
+      "name": "Cinevision Canal 19",
+      "logo": "https://i.imgur.com/mJN2XNm.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_citrico_tv",
+      "name": "Citrico TV",
+      "logo": "https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://edge.essastream.com/citricotv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_claro_television_dominicana",
+      "name": "Claro Television Dominicana",
+      "logo": "https://i.imgur.com/fJD7OxB.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://streamunoapp.com:3960/live/claroteledomlive.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_claro_vision_tv",
+      "name": "Claro Vision TV",
+      "logo": "https://i.imgur.com/MpTgJMJ.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cnt_mas_tv",
+      "name": "CNT Mas TV",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/cntmas/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_coco_tv",
+      "name": "COCO TV",
+      "logo": "https://i.imgur.com/CnAc7jU.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/canalcocotv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_codigo_tv",
+      "name": "Codigo TV",
+      "logo": "https://imgur.com/DbjywI3.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/codigotv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_colimdo_tv",
+      "name": "Colimdo TV",
+      "logo": "https://i.imgur.com/ZeUgLCa.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_colome_tv_614p",
+      "name": "Colome TV (614p)",
+      "logo": "https://colometv.com/assets/images/logo.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ss2.tvrdomi.com:1936/colometv/colometv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_color_vision",
+      "name": "Color Vision",
+      "logo": "https://i.imgur.com/rkgWToA.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_constanzatv",
+      "name": "ConstanzaTV",
+      "logo": "https://i.imgur.com/4uV90gw.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cotubanama_tv",
+      "name": "Cotubanama TV",
+      "logo": "https://i.imgur.com/D6gAezp.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://host.streamingnation.live/p/3588/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cromtv",
+      "name": "CromTV",
+      "logo": "https://i.imgur.com/jk1lkOV.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_ctt_canal_49",
+      "name": "CTT Canal 49",
+      "logo": "https://i.imgur.com/jsi4qVb.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_cv_vision_tv_288p",
+      "name": "CV Vision TV (288p)",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/ccviison-1.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://eu1.servers10.com:8081/8128/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_de_ultimo_minuto_tv",
+      "name": "De Ultimo Minuto TV",
+      "logo": "https://i.imgur.com/6ML2z17.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://soportedvb.click:3620/live/deultimominutomedialive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_delta_tv_canal_50",
+      "name": "Delta TV Canal 50",
+      "logo": "https://imgur.com/Z1K1tyl.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_digital_vision_63",
+      "name": "Digital Vision 63",
+      "logo": "https://i.imgur.com/FQkLIMR.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_ecos_canal_57",
+      "name": "Ecos Canal 57",
+      "logo": "https://imgur.com/ccFwraQ.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.obitv.com.do/canal57.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_ecovision",
+      "name": "Ecovision",
+      "logo": "https://imgur.com/Y4ahiYu.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_el_nuevo_diario_tv",
+      "name": "El Nuevo Diario TV",
+      "logo": "https://i.imgur.com/yjuTl6N.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://nuevodiario01.streamprolive.com/hls/live.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": "https://nuevodiario01.streamprolive.com/i/cp/hls/player.html"
+        }
+      ]
+    },
+    {
+      "id": "do_el_pituco_tv",
+      "name": "El Pituco TV",
+      "logo": "https://elpituco.com/wp-content/uploads/2021/04/ElPituco.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_el_puerto_tv",
+      "name": "El Puerto TV",
+      "logo": "https://i.imgur.com/FnshExB.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_el_seis_6",
+      "name": "El Seis 6",
+      "logo": "https://elseis.do/wp-content/uploads/2025/02/logo-el-seis-horizontal.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.elseis.do/canal6/live_1080.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_elias_pina_tv",
+      "name": "Elias Pina TV",
+      "logo": "https://i.imgur.com/VqxSsZD.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_enntivision",
+      "name": "Enntivision",
+      "logo": "https://i.imgur.com/nePOFZW.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/enntivision/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_entelevision",
+      "name": "entelevision",
+      "logo": "https://i.imgur.com/gVtLpMD.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.haislin.com/entelevision/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_enterate_rd",
+      "name": "Enterate RD",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_entuno_tv",
+      "name": "Entuno TV",
+      "logo": "https://imgur.com/U9OsybQ.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://soportedvb.click:3442/live/entunotvlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_extra_86_tv",
+      "name": "Extra 86 TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_farovision",
+      "name": "Farovision",
+      "logo": "https://i.imgur.com/YtdOXWb.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_frata_tv",
+      "name": "FRATA TV",
+      "logo": "https://i.imgur.com/VxeTREd.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_fuego_tv",
+      "name": "Fuego TV",
+      "logo": "https://i.imgur.com/T9vWjeB.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamunoapp.com:3553/live/cromtvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_galaxiateve",
+      "name": "GalaxiATeVe",
+      "logo": "https://grupomediosdelnorte.com/iptv/galaxia.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_gh_television",
+      "name": "GH Television",
+      "logo": "https://i.imgur.com/xhkiiO3.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/ghtelevision/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_gi_television",
+      "name": "Gi Television",
+      "logo": "https://i.imgur.com/br9TNG8.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_global_tv_dominican_republic",
+      "name": "Global TV (Dominican Republic)",
+      "logo": "https://i.imgur.com/1rQaROm.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_guaymate_tv",
+      "name": "Guaymate TV",
+      "logo": "https://i.imgur.com/PBgQi9a.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_haina_vision",
+      "name": "Haina Vision",
+      "logo": "https://i.imgur.com/eoodUNJ.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_hato_del_yaque_tv",
+      "name": "Hato Del Yaque TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4075-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamunoapp.com:3739/live/hatodelyaquetvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_hermanas_mirabal_tv",
+      "name": "Hermanas Mirabal TV",
+      "logo": "https://i.imgur.com/cbKgcGh.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/hmtv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_hilando_fino_tv",
+      "name": "Hilando Fino TV",
+      "logo": "https://i.imgur.com/E7ta6g8.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_hits_360_tv",
+      "name": "Hits 360 TV",
+      "logo": "https://i.imgur.com/Cx5V233.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_htv_live",
+      "name": "HTV Live",
+      "logo": "https://i.imgur.com/0WBsAin.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream1.28tv.online/HTVLiveCanal52/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_imagen_universal_tv",
+      "name": "Imagen Universal TV",
+      "logo": "https://i.imgur.com/DP6HmDV.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://imagenuniversaltv.net:3771/live/iutvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_informe_tv",
+      "name": "Informe TV",
+      "logo": "https://imgur.com/TmJaXrO.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/informetv/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_jarabacoa_tv",
+      "name": "JARABACOA TV",
+      "logo": "https://imgur.com/m9WCrlw.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_jimani_tv",
+      "name": "Jimani TV",
+      "logo": "https://imgur.com/EPYHUSc.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_jpd_tv",
+      "name": "JPD TV",
+      "logo": "https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_junior_technologia_tv",
+      "name": "Junior Technologia TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3812-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_la_descarga_tv",
+      "name": "La Descarga TV",
+      "logo": "https://imgur.com/kq1CrDE.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_la_hora_tv",
+      "name": "La Hora TV",
+      "logo": "https://lahoratv.org/imagen/lahora.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.enhdtv.com/8206/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_la_reina_tv",
+      "name": "La Reina TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3386-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_la_ruta_tv",
+      "name": "La Ruta TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2896-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamunoapp.com:3983/live/larutatvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_la_voz_de_jesus_hd",
+      "name": "La Voz de Jesus HD",
+      "logo": "https://gia.tv/streams/pstream/208429.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_la_voz_de_maria",
+      "name": "La Voz de Maria",
+      "logo": "https://i.imgur.com/Zv8CxZX.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_laguna_tv",
+      "name": "Laguna TV",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.hostlagarto.com/lagutv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_larivision_tv",
+      "name": "Larivision TV",
+      "logo": "https://www.larivision.com/web/wp-content/uploads/2025/07/logow.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.larivision.net/livelan/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_latina_tv_internacional",
+      "name": "Latina TV Internacional",
+      "logo": "https://i.imgur.com/UAfyeYT.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_lena_tv_614p",
+      "name": "Lena TV (614p)",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3232-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_like_gecko_chrome_113_0_0_0_safari_537_36_group_title_dominican_republic_global_social_tv",
+      "name": "like Gecko) Chrome/113.0.0.0 Safari/537.36\" group-title=\"Dominican Republic\",Global Social TV",
+      "logo": "https://imgur.com/sGN1NbR.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.castr.com/6809124f3f3e7e594c63cf15/live_8e5d0b50206a11f08690576446b3c082/index.fmp4.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36",
+          "referrer": "https://player.castr.com/"
+        }
+      ]
+    },
+    {
+      "id": "do_like_gecko_chrome_158_0_0_0_safari_537_36_edg_158_0_0_0_os_10_0_26300_group_title_dominican_republic_digital_15",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300\" group-title=\"Dominican Republic\",Digital 15",
+      "logo": "https://i.imgur.com/v3mkmZa.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300",
+          "referrer": "https://console.bluexserver.com/"
+        }
+      ]
+    },
+    {
+      "id": "do_like_gecko_chrome_158_0_0_0_safari_537_36_edg_158_0_0_0_os_10_0_26300_group_title_dominican_republic_telecentro_dominican_republic",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300\" group-title=\"Dominican Republic\",Telecentro (Dominican Republic)",
+      "logo": "https://i.imgur.com/F17zNXh.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telecentrocast-1080p/playlist_dvr.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300",
+          "referrer": "https://console.bluexserver.com/"
+        }
+      ]
+    },
+    {
+      "id": "do_like_gecko_chrome_158_0_0_0_safari_537_36_edg_158_0_0_0_os_10_0_26300_group_title_dominican_republic_telemicro",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300\" group-title=\"Dominican Republic\",Telemicro",
+      "logo": "https://i.imgur.com/WhgySAk.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300",
+          "referrer": "https://console.bluexserver.com/"
+        }
+      ]
+    },
+    {
+      "id": "do_like_gecko_chrome_81_0_4044_138_safari_537_36_group_title_dominican_republic_cutupu_tv",
+      "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36\" group-title=\"Dominican Republic\",Cutupu TV",
+      "logo": "https://i.imgur.com/vUWxvYw.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.hiesoft.net/memfs/8607424b-0de3-487c-852a-61bcf8136701.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36",
+          "referrer": "https://gplayer.hiesoft.net/"
+        }
+      ]
+    },
+    {
+      "id": "do_like_gecko_chrome_92_0_4515_131_safari_537_36_group_title_dominican_republic_televiaducto_canal_14",
+      "name": "like Gecko) Chrome/92.0.4515.131 Safari/537.36\" group-title=\"Dominican Republic\",Televiaducto Canal 14",
+      "logo": "https://i.imgur.com/M9A6hqR.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.castr.com/5ec16b5935bd933ad25fdd37/live_a193cbb0a9f711f199075bad3dcd9dda/index.fmp4.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36",
+          "referrer": "https://player.castr.com/"
+        }
+      ]
+    },
+    {
+      "id": "do_linieros_tv",
+      "name": "Linieros TV",
+      "logo": "https://i.imgur.com/bLutjkf.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://soportedvb.click:3017/live/linierostvlive.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_luna_tv_canal_53",
+      "name": "Luna TV Canal 53",
+      "logo": "https://i.imgur.com/EvX5aqI.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.lunatv.do/hls/prueba.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_luz_divina_tv",
+      "name": "Luz Divina TV",
+      "logo": "https://imgur.com/BHZw3PK.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video.udwn.net:19360/luzdivinatv/luzdivinatv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_maimon_tv_canal_3",
+      "name": "Maimon TV Canal 3",
+      "logo": "https://i.imgur.com/twldaaC.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_makao_tv_1080i",
+      "name": "Makao TV (1080i)",
+      "logo": "https://i.imgur.com/asD5y7i.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.obslivestream.com/makaomux/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_makina_tv",
+      "name": "Makina TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2951-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_manaclar_television",
+      "name": "Manaclar Television",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_maniel_tv",
+      "name": "Maniel TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4060-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/manieltv/manieltv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_marka_tv",
+      "name": "Marka TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3355-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_mega_cine_tv",
+      "name": "Mega Cine TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_megavision_tv",
+      "name": "MegaVision TV",
+      "logo": "https://i.imgur.com/u5ECnZd.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://server3.prostudionetwork.com:1943/megavision/MV/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_mi_turno_tv",
+      "name": "MI Turno TV",
+      "logo": "https://imgur.com/uODDaEY.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video.udwn.net:19360/miturnotv/miturnotv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_miavision_tv",
+      "name": "Miavision TV",
+      "logo": "https://imgur.com/Bbcrjvs.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/miavisiontv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_microvision_10",
+      "name": "Microvision 10",
+      "logo": "https://i.imgur.com/wMl1fNZ.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_mision_eltv",
+      "name": "Mision ELTV",
+      "logo": "https://i.imgur.com/hwC1stN.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rd.tvabierta.net/live/misioneltv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_montecristi_digital_8",
+      "name": "Montecristi Digital 8",
+      "logo": "https://imgur.com/ExoOHQI.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://soportedvb.click:3400/live/montecristitvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_montones_tv",
+      "name": "Montones TV",
+      "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_morrotv",
+      "name": "MorroTV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3759-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/morrotv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_musavision",
+      "name": "Musavision",
+      "logo": "https://i.imgur.com/wMse6cT.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_naranja_tv",
+      "name": "Naranja TV",
+      "logo": "https://i.imgur.com/g7iFN3s.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_navarrete_television",
+      "name": "Navarrete Television",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/navarrete.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.hostlagarto.com/ntvnavarrete/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_nexxo_tv",
+      "name": "Nexxo TV",
+      "logo": "https://i.imgur.com/2OpCxa6.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5790d294af2dc.streamlock.net/Nexxo/Nexxo/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_nitida_tv",
+      "name": "Nitida TV",
+      "logo": "https://i.imgur.com/z9JkxcM.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_noticias_16",
+      "name": "Noticias 16",
+      "logo": "",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/noticias16/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_notisur_tv",
+      "name": "Notisur TV",
+      "logo": "https://rdomint.com/images/station/300.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/notisur/notisur/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_oepm_tv",
+      "name": "OEPM TV",
+      "logo": "https://i.imgur.com/QghtwMB.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_onda_tv_dominican_republic",
+      "name": "Onda TV (Dominican Republic)",
+      "logo": "https://i.imgur.com/RUIyD9a.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cnn.hostlagarto.com/ondatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_orbit_tv",
+      "name": "ORBIT TV",
+      "logo": "https://i.imgur.com/lizQs3n.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/orbittv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_oxitv",
+      "name": "OxiTV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3801-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_palmar_tv",
+      "name": "Palmar TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3328-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamunoapp.com:3255/live/palmartvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_peravia_vision",
+      "name": "Peravia Vision",
+      "logo": "https://i.imgur.com/k1Wj5ka.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_portal_digital_tv",
+      "name": "Portal Digital TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3664-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/portaldigital/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_pronems_tv",
+      "name": "Pronems TV",
+      "logo": "https://i.imgur.com/a9ORO1G.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_punta_cana_tv",
+      "name": "Punta Cana TV",
+      "logo": "https://i.imgur.com/KF7fLTx.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_punto_tv",
+      "name": "Punto TV",
+      "logo": "https://imgur.com/vfvN6ox.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/puntotv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_punto_tv_digital_40",
+      "name": "Punto TV Digital 40",
+      "logo": "https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_r_television",
+      "name": "R Television",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_r_e_tv",
+      "name": "R&E TV",
+      "logo": "https://i.imgur.com/HpKQYp3.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_rdn",
+      "name": "RDN",
+      "logo": "https://i.imgur.com/x02CGSW.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_ready_tv_canal_6",
+      "name": "Ready TV Canal 6",
+      "logo": "https://i.imgur.com/ZONPQhR.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_reportero_tv",
+      "name": "Reportero TV",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/Reportero-100x75-1.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamrd.cloud:5443/LiveApp/streams/J3E3REmLNBzirS9A10575071547538.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_retro_vision_tv",
+      "name": "Retro vision TV",
+      "logo": "https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_rnn",
+      "name": "RNN",
+      "logo": "https://i.imgur.com/12Z9qPw.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.obitv.com.do/canal27.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_rnn_dos",
+      "name": "RNN DOS",
+      "logo": "https://i.imgur.com/12Z9qPw.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.obitv.com.do/canal67.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_rocavision_tv",
+      "name": "Rocavision TV",
+      "logo": "https://imgur.com/FkHqqsi.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_romana_tv_canal_42",
+      "name": "Romana TV Canal 42",
+      "logo": "https://i.imgur.com/EXnsmhx.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_ruta_66_tv",
+      "name": "Ruta 66 TV",
+      "logo": "https://i.imgur.com/oY4Xfvq.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.livestreaminggroup.info/ruta66tvlive/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_san_isidro_tv",
+      "name": "San Isidro TV",
+      "logo": "https://i.imgur.com/pwmJrsm.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_santa_cruz_tv",
+      "name": "Santa Cruz TV",
+      "logo": "https://santacruztv8.com/assets/images/logo.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://host.streamingnation.live/p/3345/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_santiago_tv",
+      "name": "Santiago TV",
+      "logo": "https://i.imgur.com/10SUxGZ.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/telemilenio/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_senal_digital_tv",
+      "name": "Senal Digital TV",
+      "logo": "https://imgur.com/KGqUu1X.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://soportedvb.click:3494/live/senaldigitaltvlive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_senales_tv",
+      "name": "Senales TV",
+      "logo": "https://i.imgur.com/7Zr79F2.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.dionelysterrero.com/senalestv/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_siembra_tv_dominican_republic",
+      "name": "Siembra TV (Dominican Republic)",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamunoapp.com:3809/live/siembratvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_simavision_canal_18",
+      "name": "Simavision Canal 18",
+      "logo": "https://i.imgur.com/io9o30K.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream1.28tv.online/Simavision/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_sitv",
+      "name": "SiTV",
+      "logo": "https://i.imgur.com/f8bDccF.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_super_canal_dominican_republic",
+      "name": "Super Canal (Dominican Republic)",
+      "logo": "https://i.imgur.com/AZBamNi.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_super_digital_tv",
+      "name": "Super Digital TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.streamrd.cloud/live/ch_kb5qe1zr.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_super_tv_55",
+      "name": "Super TV 55",
+      "logo": "https://3.bp.blogspot.com/-WO2ZKryfWoU/Wr1pO5clk_I/AAAAAAAAdJk/QYRg8_bp4OgmIWI55Y4m6i5o8RiWfCHWwCLcBGAs/s200/SuperTV55.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/supertv55/supertv55/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_super7fm",
+      "name": "Super7FM",
+      "logo": "https://i.imgur.com/TJEqwZo.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream.haislin.com/super7fm/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_sur_tv",
+      "name": "Sur TV",
+      "logo": "https://i.imgur.com/oAyvK0N.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_taino_live_tv",
+      "name": "Taino Live TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4090-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tainolivetv.com/hls/taino2026.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tarima_tv",
+      "name": "Tarima TV",
+      "logo": "https://vercanalesdominicanos.com/wp-content/uploads/2026/03/tarima.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tdn_medios",
+      "name": "TDN Medios",
+      "logo": "https://i.imgur.com/C8dSJM7.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tele_azul",
+      "name": "Tele Azul",
+      "logo": "https://i.imgur.com/MR127FE.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tele_dajabon_tv",
+      "name": "Tele Dajabon TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3822-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tele_dominicana_tv",
+      "name": "Tele Dominicana TV",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/teledominicana.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vdopanel.jlahozconsulting.com/p/3417/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tele_ola_44_576i",
+      "name": "Tele Ola 44 (576i)",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/tele-ola.jpeg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://teleola.ddns.net/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tele_poder_tv",
+      "name": "Tele Poder TV",
+      "logo": "https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.telepoder.online:3229/dash/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tele_proyecto_tv",
+      "name": "Tele Proyecto TV",
+      "logo": "https://imgur.com/LmBxN5x.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telebendicion",
+      "name": "TeleBendicion",
+      "logo": "https://i.imgur.com/nh4sNVI.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telecanal_12",
+      "name": "Telecanal 12",
+      "logo": "https://i.imgur.com/90cTK8S.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telecanal_28",
+      "name": "Telecanal 28",
+      "logo": "https://i.imgur.com/hEJ6lZ9.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telecibaohd",
+      "name": "TeleCibaoHD",
+      "logo": "https://i.imgur.com/IpInp05.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telecomercio_tv",
+      "name": "Telecomercio TV",
+      "logo": "https://imgur.com/FtV5TCs.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.grupomediosdelnorte.com:19360/telecomerciotv/telecomerciotv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telecontacto",
+      "name": "Telecontacto",
+      "logo": "https://i.imgur.com/TMvV9dF.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telefuturo_dominican_republic",
+      "name": "Telefuturo (Dominican Republic)",
+      "logo": "https://i.imgur.com/QpnctoU.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_teleimpacto",
+      "name": "Teleimpacto",
+      "logo": "https://i.imgur.com/dBEysOV.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vpss2003.streamprolive.com/hls/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telemax_dominican_republic",
+      "name": "Telemax (Dominican Republic)",
+      "logo": "https://i.imgur.com/QvKmjvV.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telemedios_canal_8",
+      "name": "Telemedios Canal 8",
+      "logo": "https://i.imgur.com/xhEAw7z.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telemetro_tv",
+      "name": "Telemetro TV",
+      "logo": "https://imgur.com/Ck2NL0t.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telemicro_hd",
+      "name": "Telemicro HD",
+      "logo": "https://i.imgur.com/WhgySAk.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telemicro_internacional",
+      "name": "Telemicro Internacional",
+      "logo": "https://i.imgur.com/507tvMY.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.228.234.60:8880/play/a05f/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telenews_tv",
+      "name": "Telenews TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream1.28tv.online/TeleNewsCanal40/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telenord_10",
+      "name": "Telenord 10",
+      "logo": "https://i.imgur.com/1Ei0kB8.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/telenord10/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telenord_12",
+      "name": "Telenord 12",
+      "logo": "https://i.imgur.com/o7EzEsV.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telenord_8",
+      "name": "Telenord 8",
+      "logo": "https://i.imgur.com/1Ei0kB8.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telenovisa43",
+      "name": "Telenovisa43",
+      "logo": "https://i.imgur.com/iHvf3bR.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_teleradionorte",
+      "name": "TeleRadioNorte",
+      "logo": "https://i.imgur.com/s43eFy0.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://angelistic.live:3785/live/tvoficiallive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telesantodomingo",
+      "name": "Telesantodomingo",
+      "logo": "https://i.imgur.com/rI8c5UM.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vdopanel.jlahozconsulting.com:3769/live/santodomingolive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telesiglo",
+      "name": "TELESIGLO",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2195-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telesistema_11",
+      "name": "Telesistema 11",
+      "logo": "https://i.imgur.com/ZzeZKCu.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_teletur",
+      "name": "Teletur",
+      "logo": "https://i.imgur.com/Ig4gR93.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_teleunion",
+      "name": "Teleunion",
+      "logo": "https://i.imgur.com/vTfxkjW.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://teleuniontvrd.com/portal/"
+        }
+      ]
+    },
+    {
+      "id": "do_teleuniverso",
+      "name": "Teleuniverso",
+      "logo": "https://i.imgur.com/gQev8ST.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_telever",
+      "name": "Telever",
+      "logo": "https://imgur.com/ejKctXc.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://soportedvb.click:3413/live/televerlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_televida_dominican_republic",
+      "name": "Televida (Dominican Republic)",
+      "logo": "https://i.imgur.com/S8Zdn41.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.hostlagarto.com/televida/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_television_del_este",
+      "name": "Television del Este",
+      "logo": "https://i.imgur.com/mmjbcGr.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tenarenses_tv",
+      "name": "Tenarenses TV",
+      "logo": "https://i.imgur.com/cPIgs0v.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://edge.essastream.com/tenarensestvrd/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tiguerito_tv",
+      "name": "Tiguerito TV",
+      "logo": "https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tni_canal51",
+      "name": "TNI Canal51",
+      "logo": "https://i.imgur.com/jizId9Z.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tom_and_jerry",
+      "name": "Tom And Jerry",
+      "logo": "https://gia.tv/streams/pptv/208314.jpg?1750373428",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_topical_moon_rd",
+      "name": "Topical Moon RD",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3900-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tora_canal_69",
+      "name": "Tora Canal 69",
+      "logo": "https://latoratv69.com.do/wp-content/themes/bootscore/assets/img/logo-tora-tv.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamtv.wnetwork.app/latoratv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tour_spot_tv_1280p",
+      "name": "Tour Spot TV (1280p)",
+      "logo": "https://imgur.com/khj869k.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_turismo_hd",
+      "name": "Turismo HD",
+      "logo": "https://gia.tv/streams/pptv/208343.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_turismo_rdtv",
+      "name": "Turismo RDTV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_10_san_juan",
+      "name": "TV 10 San Juan",
+      "logo": "https://i.imgur.com/e2BXUdH.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_canal_sur",
+      "name": "TV Canal Sur",
+      "logo": "",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_cotui_canal_31",
+      "name": "TV Cotui Canal 31",
+      "logo": "https://i.imgur.com/sMF7JDm.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_exitos",
+      "name": "TV Exitos",
+      "logo": "https://i.imgur.com/ahz7X7u.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_higuey_digital",
+      "name": "TV Higuey Digital",
+      "logo": "https://i.imgur.com/ptQyOMi.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_luz",
+      "name": "TV Luz",
+      "logo": "https://i.imgur.com/FZUQ2WP.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_montana_canal_10",
+      "name": "TV Montana Canal 10",
+      "logo": "https://i.imgur.com/DHyRWc0.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/tvmontana10tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_plata",
+      "name": "TV Plata",
+      "logo": "https://i.imgur.com/r3urUnn.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tvn_dominican_republic",
+      "name": "TVN (Dominican Republic)",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tvn24_dominican_republic",
+      "name": "TVN24 (Dominican Republic)",
+      "logo": "https://i.imgur.com/bu6bQMa.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/vozzmedia/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tvo",
+      "name": "TVO",
+      "logo": "https://i.imgur.com/MhloaFB.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tvs_dominican_republic",
+      "name": "TVS (Dominican Republic)",
+      "logo": "https://i.imgur.com/a2YX1oj.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "https://imagenuniversaltv.net:3741/live/tvslive.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_uva_tv",
+      "name": "UVA TV",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3918-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://www.uvatvhd.com/hls.php?file=live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_valle_nuevo_tv",
+      "name": "Valle Nuevo TV",
+      "logo": "https://i.imgur.com/RvIkFxp.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_vallevision",
+      "name": "Vallevision",
+      "logo": "https://i.imgur.com/lNpgFAU.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_vega_teve",
+      "name": "Vega Teve",
+      "logo": "https://i.imgur.com/jiyMOZx.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud5.livescast.com:19360/canalvegateve/canalvegateve.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_vegavision_canal_18",
+      "name": "Vegavision Canal 18",
+      "logo": "https://i.imgur.com/352jxnd.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_villa_altagracia_tv",
+      "name": "Villa Altagracia TV",
+      "logo": "https://i.imgur.com/uQAeKKa.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_vision_3000",
+      "name": "Vision 3000",
+      "logo": "https://i.imgur.com/mogsnzp.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/vision3000/vision3000/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_vision_ndv",
+      "name": "Vision NDV",
+      "logo": "https://i.imgur.com/4gj5NMa.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://soportedvb.click:3891/live/visionndvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_vtv_canal_32",
+      "name": "VTV Canal 32",
+      "logo": "https://i.imgur.com/qjm4B0J.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_xtra_tv",
+      "name": "Xtra Tv",
+      "logo": "https://xtratvrd.com/logo512.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://edge.essastream.com/xtratv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_xtremo_channel",
+      "name": "Xtremo Channel",
+      "logo": "https://i.imgur.com/bvPh0Uq.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_yunavision",
+      "name": "Yunavision",
+      "logo": "https://i.imgur.com/YjceEv5.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_zonavision_tv",
+      "name": "Zonavision TV",
+      "logo": "https://imgur.com/B3PrrMH.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

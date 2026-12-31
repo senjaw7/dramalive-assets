@@ -1,0 +1,1116 @@
+{
+  "id": "gr",
+  "name": "GR",
+  "channels": [
+    {
+      "id": "gr_4e",
+      "name": "4E",
+      "logo": "https://i.imgur.com/Na0UCV7.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_acheloos_tv",
+      "name": "Acheloos TV",
+      "logo": "https://i.imgur.com/5SVMxcu.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://acheloostv.streamings.gr/live/stream/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_action_24",
+      "name": "Action 24",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_aeolos_tv",
+      "name": "Aeolos TV",
+      "logo": "https://i.imgur.com/4G9VvUg.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.istoikona.com/aeolostv/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_aigaio_tv",
+      "name": "Aigaio TV",
+      "logo": "https://i.imgur.com/7LfuDJi.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_alert_tv",
+      "name": "Alert TV",
+      "logo": "https://i.imgur.com/xqa87lG.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_alfa_dramas",
+      "name": "Alfa Dramas",
+      "logo": "https://i.imgur.com/wnVEvRM.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://av.hellasnet.tv/rst/alf/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_alpha_tv",
+      "name": "Alpha TV",
+      "logo": "https://i.imgur.com/6twzd38.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_ant1",
+      "name": "ANT1",
+      "logo": "https://i.imgur.com/ItxKvVS.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8",
+          "quality": "1080p",
+          "userAgent": "Chrome",
+          "referrer": "http://watch.antennaplus.gr"
+        }
+      ]
+    },
+    {
+      "id": "gr_astra_tv",
+      "name": "Astra TV",
+      "logo": "https://i.imgur.com/oYRPfZm.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://server.gointernet.gr/live/livestream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_baraza_tv",
+      "name": "Baraza TV",
+      "logo": "https://i.imgur.com/TZ1unwF.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_baraza_tv_deep_house",
+      "name": "Baraza TV Deep House",
+      "logo": "https://i.imgur.com/TZ1unwF.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_baraza_tv_relaxing",
+      "name": "Baraza TV Relaxing",
+      "logo": "https://i.imgur.com/TZ1unwF.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_best_tv",
+      "name": "Best TV",
+      "logo": "https://i.imgur.com/AeeeDUc.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_blue_sky_tv",
+      "name": "Blue Sky TV",
+      "logo": "https://i.imgur.com/C9CormG.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_center_tv",
+      "name": "Center TV",
+      "logo": "https://i.imgur.com/52JW71Q.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://eu1.streams.gr:8081/centertv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_channel_8_greece",
+      "name": "Channel 8 (Greece)",
+      "logo": "https://www.channel8.gr/img/channel8.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_choice",
+      "name": "Choice",
+      "logo": "https://i.imgur.com/m7gb941.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_corfu_channel",
+      "name": "Corfu Channel",
+      "logo": "https://i.imgur.com/EFL1Tjg.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_delta_tv",
+      "name": "DELTA TV",
+      "logo": "https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_ecclesia_tv",
+      "name": "Ecclesia TV",
+      "logo": "https://i.imgur.com/QQSSMZx.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_egnatia_tv",
+      "name": "Egnatia TV",
+      "logo": "https://i.imgur.com/zuyYIca.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_ellinikos_fm",
+      "name": "Ellinikos FM",
+      "logo": "https://i.ibb.co/y0ydCNB/unnamed-4.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtmp.win:3603/live/ellinikosfmlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_ena_channel",
+      "name": "ENA Channel",
+      "logo": "https://i.imgur.com/3g3yjAq.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_epiloges_tv",
+      "name": "Epiloges TV",
+      "logo": "https://i.imgur.com/3S4P7ob.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_epirus_tv1",
+      "name": "Epirus TV1",
+      "logo": "https://i.imgur.com/nYVqhu8.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtmp.win:3929/live/epiruslive.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+          "referrer": "https://rtmp.fyi/"
+        }
+      ]
+    },
+    {
+      "id": "gr_epsilon_tv",
+      "name": "Epsilon TV",
+      "logo": "https://i.imgur.com/ZiiPNf6.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://neon.streams.gr:8081/epsilontv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_ert_cosmos",
+      "name": "ERT Cosmos",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_ert_kids",
+      "name": "ERT Kids",
+      "logo": "https://i.imgur.com/XkSR66q.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_ert_news_hd",
+      "name": "ERT News HD",
+      "logo": "https://i.imgur.com/HXbsPfB.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_euro_tv_greece",
+      "name": "Euro TV (Greece)",
+      "logo": "https://www.eurotv.gr/assets/logo-dark-96.webp",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_extra_pronews",
+      "name": "Extra ProNews",
+      "logo": "https://i.imgur.com/VKW9xw6.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://62.1.176.18:8888/extra/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_faros_tv2",
+      "name": "Faros TV2",
+      "logo": "https://i.imgur.com/7xtz1Jo.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_gnomi_tv",
+      "name": "Gnomi TV",
+      "logo": "https://i.ibb.co/ZNCXr79/gnomi-logo.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.streams.ovh:8081/gnomitv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_groovy_tv",
+      "name": "Groovy TV",
+      "logo": "https://i.imgur.com/ZYNQuf1.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_hellenic_parliament_tv",
+      "name": "Hellenic Parliament TV",
+      "logo": "https://i.imgur.com/o2cvqv3.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_high_tv",
+      "name": "High TV",
+      "logo": "https://i.imgur.com/8gHuwt7.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_hlektra_tv",
+      "name": "Hlektra TV",
+      "logo": "https://i.imgur.com/sbgWQEo.jpg",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+          "referrer": "https://www.hlektra.gr/"
+        }
+      ]
+    },
+    {
+      "id": "gr_ionian_tv",
+      "name": "Ionian TV",
+      "logo": "https://i.imgur.com/JILN3kS.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_kontra_channel",
+      "name": "Kontra Channel",
+      "logo": "https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_kos_tv",
+      "name": "Kos TV",
+      "logo": "https://i.imgur.com/bdJnQ1W.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu1.streams.gr:8081/kostv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_kriti_tv",
+      "name": "Kriti TV",
+      "logo": "https://i.imgur.com/X7jKwYl.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_lepanto_tv",
+      "name": "Lepanto TV",
+      "logo": "https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_mega_news",
+      "name": "Mega News",
+      "logo": "https://i.imgur.com/Z3k7iA0.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_mesogeios_tv",
+      "name": "Mesogeios TV",
+      "logo": "https://i.imgur.com/KX5olay.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtmp.win:3793/live/mesogeiostvlive.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+          "referrer": "https://p1.dos.pm/"
+        }
+      ]
+    },
+    {
+      "id": "gr_messatida_tv",
+      "name": "Messatida TV",
+      "logo": "https://i.imgur.com/WEYrIrC.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rtmp.streams.ovh:8081/mtv/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_naftemporiki_tv",
+      "name": "Naftemporiki TV",
+      "logo": "https://i.imgur.com/9OFdMud.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_nea_tv",
+      "name": "Nea TV",
+      "logo": "https://i.imgur.com/nvNW8G7.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.neatv.gr:8888/hls/neatv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_notioi_tv",
+      "name": "Notioi TV",
+      "logo": "https://i.imgur.com/Nq00n8h.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://srv.streamserver.gr:3451/stream/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_nrg_91",
+      "name": "NRG 91",
+      "logo": "https://i.imgur.com/1Zl1OJ5.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tv.nrg91.gr:1935/onweb/live/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_one_channel",
+      "name": "One Channel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://onechannel.siliconweb.com/one/stream/chunks.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_open_tv_hd",
+      "name": "Open TV HD",
+      "logo": "https://opentv-static.siliconweb.com/images/Mac-512pt.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_panik_tv",
+      "name": "Panik TV",
+      "logo": "https://i.imgur.com/13C3CPr.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_pella_tv",
+      "name": "Pella TV",
+      "logo": "https://i.imgur.com/JnDXKZo.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_play_tv_greece",
+      "name": "Play TV (Greece)",
+      "logo": "https://i.imgur.com/JWFOYuD.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_pronews_tv",
+      "name": "Pronews TV",
+      "logo": "https://i.ibb.co/zGQpM3Y/download-7.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://pro.free.hr:3887/live/pronewslive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_real_music_tv",
+      "name": "Real Music TV",
+      "logo": "https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://webtv.topwebhost.gr:3302/stream/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_reload_play",
+      "name": "Reload Play",
+      "logo": "https://i.imgur.com/TZUsA2W.jpg",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_samiaki_tv",
+      "name": "Samiaki TV",
+      "logo": "https://i.imgur.com/9Pf1we6.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_skai_tv",
+      "name": "Skai TV",
+      "logo": "https://i.imgur.com/mrKRFnf.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_star_channel_greece",
+      "name": "Star Channel (Greece)",
+      "logo": "https://i.imgur.com/6NUpxhr.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://livestar.siliconweb.com/starvod/star4/star4.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_star_channel_international",
+      "name": "Star Channel International",
+      "logo": "https://i.imgur.com/6NUpxhr.png",
+      "group": "Australia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_star_kentrikis_elladas",
+      "name": "Star Kentrikis Elladas",
+      "logo": "https://i.imgur.com/ZBt6beo.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_syros_tv1",
+      "name": "Syros TV1",
+      "logo": "https://i.imgur.com/arQe5qS.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_telekriti",
+      "name": "Telekriti",
+      "logo": "https://telekriti.com/wp-content/uploads/2023/08/NEW-LOGO-7c-300x50.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://neon.streams.gr:8081/telekriti/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_thraki_net_tv",
+      "name": "Thraki Net TV",
+      "logo": "https://i.imgur.com/3ITSnqT.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+          "referrer": "https://www.thrakinet.tv/"
+        }
+      ]
+    },
+    {
+      "id": "gr_top_channel",
+      "name": "Top Channel",
+      "logo": "https://i.imgur.com/SfV2gJg.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_trt_greece",
+      "name": "TRT (Greece)",
+      "logo": "https://i.imgur.com/g0jPOcC.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://av.hellasnet.tv/rst/trt/main_stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_tv_100_greece",
+      "name": "TV 100 (Greece)",
+      "logo": "https://i.imgur.com/OBH2DfE.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://gwebstream.net/hls/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_tv_creta",
+      "name": "TV Creta",
+      "logo": "https://i.imgur.com/CpIeJyt.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (540p)",
+          "url": "http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8",
+          "quality": "540p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_tv_rodopi",
+      "name": "TV Rodopi",
+      "logo": "https://i.imgur.com/1u9a6G7.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_vergina_tv",
+      "name": "Vergina TV",
+      "logo": "https://i.imgur.com/abQmFoH.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://verginanews.gr:8443/hls_live/stream1.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_xplore_714p",
+      "name": "Xplore (714p)",
+      "logo": "https://i.imgur.com/8oy62fX.png",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gr_zougla_tv",
+      "name": "Zougla TV",
+      "logo": "https://i.imgur.com/AmW9d6H.jpg",
+      "group": "Greece",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

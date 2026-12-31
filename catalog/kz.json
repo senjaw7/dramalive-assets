@@ -1,0 +1,276 @@
+{
+  "id": "kz",
+  "name": "KZ",
+  "channels": [
+    {
+      "id": "kz_31_kanal",
+      "name": "31 Kanal",
+      "logo": "https://31.kz/noimage.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://31.kz/"
+        }
+      ]
+    },
+    {
+      "id": "kz_abai_tv",
+      "name": "Abai TV",
+      "logo": "https://i.imgur.com/Nw2R7Dq.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_balapan_hd",
+      "name": "Balapan HD",
+      "logo": "https://vote.rtrk.kz/img/balapan-logo.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_balapan_international",
+      "name": "Balapan International",
+      "logo": "https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_jibek_joly_hd",
+      "name": "Jibek Joly HD",
+      "logo": "https://i.imgur.com/SqyXtgK.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_ktk_hd",
+      "name": "KTK HD",
+      "logo": "https://i.imgur.com/BurrNTo.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://89.218.30.37/ktklive/live.hq/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_kazakhstan_qazaqstan",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Kazakhstan\",Qazaqstan",
+      "logo": "https://i.imgur.com/oI8g396.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vs137.vcdn.biz/6aa0d03eb8d337c5a12c8275477af53a_megogo/live/hls/b/700_2490_4000/u_sid/0/o/229009131/rsid/15fbd560-a86a-45ca-8058-baf9f5f61c8e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/45.80.208.174*asn/u_srvc/84416/u_did/web_MjE7M10AtBKsWN3CHzhzNBgiG7LkULPx/type.live/chunklist-sid8840242905769027046-b4000000.m3u8",
+          "quality": "1080p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "referrer": "https://megogo.net/"
+        }
+      ]
+    },
+    {
+      "id": "kz_mtrk",
+      "name": "MTRK",
+      "logo": "https://i.imgur.com/XMyRwDk.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_muzzone",
+      "name": "MuzzOne",
+      "logo": "https://i.imgur.com/nHVABXh.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://muzzone.tv/"
+        }
+      ]
+    },
+    {
+      "id": "kz_novoe_televidenie",
+      "name": "Novoe televidenie",
+      "logo": "https://i.imgur.com/mmKWrWs.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_qazaqstan_hd",
+      "name": "Qazaqstan HD",
+      "logo": "https://i.imgur.com/oI8g396.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_qazsport",
+      "name": "QazSport",
+      "logo": "https://i.imgur.com/UDJ0P5Q.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_qonaev_media",
+      "name": "Qonaev Media",
+      "logo": "https://i.imgur.com/JLlqgdp.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://s.qonaevtv.kz/live/qonaev/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_rika_tv",
+      "name": "Rika TV",
+      "logo": "https://i.imgur.com/KJHWZ3B.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_silk_way",
+      "name": "Silk Way",
+      "logo": "https://i.imgur.com/SJNDksF.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_silk_way_cinema",
+      "name": "Silk Way Cinema",
+      "logo": "https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_tdk_42",
+      "name": "TDK 42",
+      "logo": "https://i.imgur.com/iVhdcS7.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "kz_ulytau",
+      "name": "Ulytau",
+      "logo": "https://i.imgur.com/jTL6TvC.png",
+      "group": "Kazakhstan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ulytau.tv/hls/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

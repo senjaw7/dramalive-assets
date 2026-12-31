@@ -1,0 +1,36 @@
+{
+  "id": "vg",
+  "name": "VG",
+  "channels": [
+    {
+      "id": "vg_cbn_gospel",
+      "name": "CBN Gospel",
+      "logo": "https://i.imgur.com/SHBAblV.png",
+      "group": "British Virgin Islands",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59d39900ebfb8.streamlock.net/ccbn/ccbn/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "vg_cbn_tv",
+      "name": "CBN TV",
+      "logo": "https://i.imgur.com/SHBAblV.png",
+      "group": "British Virgin Islands",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "az",
+  "name": "AZ",
+  "channels": [
+    {
+      "id": "az_anewz_tv",
+      "name": "AnewZ TV",
+      "logo": "https://i.imgur.com/Lwgdbuu.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://svln.li/anewz.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_arb_24",
+      "name": "ARB 24",
+      "logo": "https://i.imgur.com/mtvIFyq.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://az.tvstream.az/hls/stream5/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+          "referrer": "https://tvstream.az/"
+        }
+      ]
+    },
+    {
+      "id": "az_ayaz_tv",
+      "name": "Ayaz TV",
+      "logo": "https://www.ayaztv.com/storage/assets/site_logo.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_az_tv",
+      "name": "Az TV",
+      "logo": "https://i.imgur.com/snBMMeH.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://operativmm.az/tvs/az/stream9/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_baku_tv",
+      "name": "Baku.TV",
+      "logo": "https://i.imgur.com/r4FzxSg.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_cbc",
+      "name": "CBC",
+      "logo": "https://i.imgur.com/wVT0dwO.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://185.118.50.218/cbc/video.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_cbc_sport",
+      "name": "CBC Sport",
+      "logo": "https://i.imgur.com/3mEdjuq.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_dunya_tv",
+      "name": "Dunya TV",
+      "logo": "",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://185.118.50.218/dunyatv/video.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_el_tv",
+      "name": "EL TV",
+      "logo": "https://i.imgur.com/tTlokZ2.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.eltv.az/live/eltv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_ictimai_tv",
+      "name": "Ictimai TV",
+      "logo": "https://i.imgur.com/HzY4VMo.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.itv.az/itv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_kanal_s",
+      "name": "Kanal S",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_kapaz_tv",
+      "name": "Kapaz TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://85.132.78.122:8050/hls/stream/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_kn_music_tv",
+      "name": "KN Music TV",
+      "logo": "https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_medeniyyet_tv",
+      "name": "Medeniyyet TV",
+      "logo": "https://i.imgur.com/PlvaDIa.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://185.32.44.154/medeniyyet/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_real_tv",
+      "name": "Real TV",
+      "logo": "https://i.imgur.com/e2KFL0R.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://185.118.50.218/realtv/video.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_ses_tv",
+      "name": "Ses TV",
+      "logo": "https://static-media.streema.com/media/cache/3e/fb/3efb133741549123233a38b37113c293.jpg",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_show_plus_tv",
+      "name": "Show Plus TV",
+      "logo": "https://i.imgur.com/Je2DGSG.jpg",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rtmp.showplus.tv/hls/myshow.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_space_tv",
+      "name": "Space TV",
+      "logo": "https://i.imgur.com/ufvVQJH.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://operativmm.az/tvs/space/stream8/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_vilayet_tv",
+      "name": "Vilayet TV",
+      "logo": "https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://nl.livekadeh.com/hls2/vilayet.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "az_xezer_tv",
+      "name": "Xezer TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/0/05/Xazar_TV_Logo.png",
+      "group": "Azerbaijan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://xezer.tvstream.az/hls/stream/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

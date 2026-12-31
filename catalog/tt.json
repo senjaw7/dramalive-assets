@@ -1,0 +1,126 @@
+{
+  "id": "tt",
+  "name": "TT",
+  "channels": [
+    {
+      "id": "tt_atlantic_tv",
+      "name": "Atlantic TV",
+      "logo": "https://trinicricket.com/logo",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://trinicricket.com/hls/0/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tt_bizz_tv",
+      "name": "Bizz TV",
+      "logo": "https://i.imgur.com/UxHaJNR.png",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.bizzmedia.biz/bizz_tv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tt_riddim_hope_tv",
+      "name": "Riddim & Hope TV",
+      "logo": "https://i.imgur.com/c27k0Bd.png",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://6zklxwavdw9b-hls-live.5centscdn.com/RIDDIMNHOPE/0954119dc19d9003dd5f4bb37b3f559e.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tt_sankhya_tv",
+      "name": "Sankhya TV",
+      "logo": "https://i.ibb.co/Dgv6PvM/STV-NEW-LOGO-WITH-WHITE-SHADOW.png",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c59fd5680a05.streamlock.net/live/_definst_/ngrp:SANKHYATV.stream_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tt_scorch_tv",
+      "name": "Scorch TV",
+      "logo": "https://i.imgur.com/CNszwj1.png",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tt_smash_radio_tt",
+      "name": "Smash Radio TT",
+      "logo": "https://webtv.smashradiott.com/__l5e/assets-v1/a6ab6eca-c330-4710-8e62-8dc07b29e91c/smash-logo.png",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://nginx.smashradiott.com/hls/program/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tt_the_islamic_network",
+      "name": "The Islamic Network",
+      "logo": "https://i.imgur.com/EtQolw6.png",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tt_trinity_tv",
+      "name": "Trinity TV",
+      "logo": "https://i.imgur.com/69igLlk.png",
+      "group": "Trinidad and Tobago",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://5d00db0e0fcd5.streamlock.net/7410/7410/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

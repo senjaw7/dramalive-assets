@@ -1,0 +1,441 @@
+{
+  "id": "mk",
+  "name": "MK",
+  "channels": [
+    {
+      "id": "mk_alsat",
+      "name": "Alsat",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Logo_of_Alsat_TV_%282020-%29.svg/960px-Logo_of_Alsat_TV_%282020-%29.svg.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Alsat_M)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_arena_sport_premium_m1",
+      "name": "Arena Sport Premium M1",
+      "logo": "https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m1.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqQgIFxl-Ch6B37eGpkVDb28",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_arena_sport_premium_m2",
+      "name": "Arena Sport Premium M2",
+      "logo": "https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m2.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqR25sVNOuyj97sUY8aJBFf4",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_arena_sport_premium_m3",
+      "name": "Arena Sport Premium M3",
+      "logo": "https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m3.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqSVr5S9_a_TNo_sg7gE1yvH",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_cool_tv_north_macedonia",
+      "name": "Cool TV (North Macedonia)",
+      "logo": "https://i.imgur.com/2tFrjUz.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_folk_tv",
+      "name": "Folk TV",
+      "logo": "https://i.imgur.com/4b9aZ9P.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_jazz_tv",
+      "name": "Jazz TV",
+      "logo": "https://i.imgur.com/CbQlSFX.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_kanal_5",
+      "name": "Kanal 5",
+      "logo": "https://i.imgur.com/Qw7N3S2.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://s2.teve.mk/tvstanici/2/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_kanal_8",
+      "name": "Kanal 8",
+      "logo": "https://i.imgur.com/Jpbqb3N.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv.kanal8.mk/live/kanal8.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_love_tv",
+      "name": "Love TV",
+      "logo": "https://i.imgur.com/B8iaejQ.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_m_net_hd",
+      "name": "M-Net HD",
+      "logo": "https://i.imgur.com/HDYqWuR.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://ares.mnet.mk/hls/mnet.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_m_net_info",
+      "name": "M-Net Info",
+      "logo": "https://i.ibb.co/0fnY2cj/IMG-20230419-161527.jpg",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.mnet.mk/hls/mnet-info.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_m_net_kids",
+      "name": "M-Net Kids",
+      "logo": "https://i.imgur.com/SbKkpuH.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://ares.mnet.mk/hls/mnet-kids.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_m_net_sport",
+      "name": "M-Net Sport",
+      "logo": "https://i.imgur.com/7k8ar1Z.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://ares.mnet.mk/hls/mnet-sport.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_mrt_2",
+      "name": "MRT 2",
+      "logo": "https://i.imgur.com/YvOrUnN.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MRT_2)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_mrt_sobraniski_kanal",
+      "name": "MRT Sobraniski kanal",
+      "logo": "https://i.imgur.com/fyNQ8Nf.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Sobraniski_Kanal)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_mtm",
+      "name": "MTM",
+      "logo": "https://i.ibb.co/HCRZVVz/images-4.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MTM)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_nasa_tv",
+      "name": "Nasa TV",
+      "logo": "https://i.imgur.com/9rB4VZy.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.nasatv.com.mk/hls/nasatv_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_rock_tv_north_macedonia",
+      "name": "Rock TV (North Macedonia)",
+      "logo": "https://i.imgur.com/Y9miDQo.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_sitel",
+      "name": "Sitel",
+      "logo": "https://i.imgur.com/pdobwKt.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://51.178.133.43:8081/tvstanici/s1/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_sky_folk_tv",
+      "name": "Sky Folk TV",
+      "logo": "https://i.imgur.com/ya5xpUL.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://eu.live.skyfolk.mk/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_star_plus_televizija",
+      "name": "Star Plus Televizija",
+      "logo": "https://i.imgur.com/01yz22a.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.muzickatv.mk/live/StarMusic2.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_sutel_tv",
+      "name": "Sutel TV",
+      "logo": "https://i.imgur.com/hk3lhuF.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Shutel)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_topestrada_tv",
+      "name": "TopEstrada TV",
+      "logo": "https://i.imgur.com/0Dh1FJZ.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://live.topestrada.com/live/topestrada/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_tv_era",
+      "name": "TV ERA",
+      "logo": "https://i.imgur.com/ds0uf7A.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(ERA)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_tv_nova_12",
+      "name": "TV NOVA 12",
+      "logo": "https://i.imgur.com/Qo3Hj3t.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://151.236.247.171:8080/nova/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_tv_shenja",
+      "name": "TV Shenja",
+      "logo": "https://i.imgur.com/JsdUpB8.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(TV_Shenja)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_tv_zdravkin_400p",
+      "name": "TV Zdravkin (400p)",
+      "logo": "https://i.imgur.com/w4rRUNQ.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "mk_tv21",
+      "name": "TV21",
+      "logo": "https://i.imgur.com/IC1f4h3.png",
+      "group": "North Macedonia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(TV21)/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

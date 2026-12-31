@@ -1,0 +1,426 @@
+{
+  "id": "sg",
+  "name": "SG",
+  "channels": [
+    {
+      "id": "sg_animax_asia_india",
+      "name": "Animax Asia India",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png",
+      "group": "India",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_aniplus_asia",
+      "name": "Aniplus Asia",
+      "logo": "https://i.imgur.com/Im3MePy.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_axn_asia",
+      "name": "AXN Asia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.msnetworks.net/axn/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_axn_asia_vietnam",
+      "name": "AXN Asia Vietnam",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.14:8058",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_cartoon_network_asia_vietnam",
+      "name": "Cartoon Network Asia Vietnam",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_channel_8_singapore",
+      "name": "Channel 8 (Singapore)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Mediacorp_Channel_8_2023.svg/960px-Mediacorp_Channel_8_2023.svg.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.qd.je/163189/ch8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_channel_u",
+      "name": "Channel U",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mediacorp_Channel_U_2023.svg/960px-Mediacorp_Channel_U_2023.svg.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.qd.je/163189/chu",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_cinemax_asia",
+      "name": "Cinemax Asia",
+      "logo": "https://i.imgur.com/c8crJfA.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tinyurl.com/44efw2rx",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_cinemax_asia_hd",
+      "name": "Cinemax Asia HD",
+      "logo": "https://i.imgur.com/c8crJfA.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_cinemax_asia_vietnam",
+      "name": "Cinemax Asia Vietnam",
+      "logo": "https://i.imgur.com/c8crJfA.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.20:8094",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_cna_singapore",
+      "name": "CNA (Singapore)",
+      "logo": "https://i.imgur.com/awIDugE.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_cna_international",
+      "name": "CNA International",
+      "logo": "https://i.imgur.com/xWglicB.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_cna_originals",
+      "name": "CNA Originals",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_crime_investigation_asia",
+      "name": "Crime + Investigation Asia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_discovery_channel_southeast_asia",
+      "name": "Discovery Channel Southeast Asia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.47:8262",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_hbo_asia",
+      "name": "HBO Asia",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
+      "group": "Vietnam",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://antm.dynu.net:14285/rtp/232.84.1.19:8088",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_hbo_asia_hd",
+      "name": "HBO Asia HD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_hbo_asia_sd",
+      "name": "HBO Asia SD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://tinyurl.com/HBOAsiaSD",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_kcm",
+      "name": "KCM",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_kcm_india",
+      "name": "KCM India",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+      "group": "India",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_international_cartoon_network_asia_hd",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"International\",Cartoon Network Asia HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_like_gecko_chrome_144_0_0_0_safari_537_36_group_title_singapore_cartoonito_asia_hd",
+      "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Singapore\",Cartoonito Asia HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
+          "quality": "HD",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_mewatch_live_1",
+      "name": "meWATCH LIVE 1",
+      "logo": "https://i.imgur.com/ppxUDxB.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_nickelodeon_asia_indonesia",
+      "name": "Nickelodeon Asia Indonesia",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "group": "Indonesia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_suria",
+      "name": "Suria",
+      "logo": "https://i.imgur.com/9xWAwzy.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://d11h6a6nhl9kj9.cloudfront.net/hls/clr4ctv_suria/master.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_techstorm",
+      "name": "TechStorm",
+      "logo": "https://i.imgur.com/fAprFBJ.png",
+      "group": "Singapore",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_zee_tv_asia_pacific",
+      "name": "Zee TV Asia Pacific",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Zee_TV_Logo_2025.svg/960px-Zee_TV_Logo_2025.svg.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "sg_zoomoo",
+      "name": "ZooMoo",
+      "logo": "https://i.imgur.com/ciTJrnl.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

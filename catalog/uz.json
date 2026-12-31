@@ -1,0 +1,126 @@
+{
+  "id": "uz",
+  "name": "UZ",
+  "channels": [
+    {
+      "id": "uz_biz_cinema",
+      "name": "BIZ Cinema",
+      "logo": "https://biztv.uz/static/media/biz-cinema.286b83dc.png",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uz_biz_music",
+      "name": "BIZ Music",
+      "logo": "https://i.ibb.co/DfsCJwk/Uz-biz-music-5462.jpg",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uz_biz_tv",
+      "name": "BIZ TV",
+      "logo": "https://biztv.uz/static/media/logo.5f993187.png",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uz_cheksiz_tv",
+      "name": "Cheksiz TV",
+      "logo": "https://i.imgur.com/f7hHmmR.jpeg",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uz_kinoteatr",
+      "name": "Kinoteatr",
+      "logo": "https://i.imgur.com/emH1BgC.png",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uz_milliy",
+      "name": "Milliy",
+      "logo": "https://i.imgur.com/v4FBm26.png",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://milliy.tv/hls/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uz_mimi_tv",
+      "name": "MiMi TV",
+      "logo": "https://i.imgur.com/NmQglPa.png",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fl.biztv.media/MiMiTV_720/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "uz_navo",
+      "name": "Navo",
+      "logo": "https://i.imgur.com/7dZ64y9.png",
+      "group": "Uzbekistan",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://185.121.1.163:8083/Navo/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

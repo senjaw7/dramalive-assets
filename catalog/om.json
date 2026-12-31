@@ -1,0 +1,81 @@
+{
+  "id": "om",
+  "name": "عُمان",
+  "channels": [
+    {
+      "id": "om_alistiqama_tv",
+      "name": "Alistiqama TV",
+      "logo": "https://i.imgur.com/2FPtYZr.png",
+      "group": "Oman",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "om_oman_sports_tv",
+      "name": "Oman Sports TV",
+      "logo": "https://i.imgur.com/1omi7p8.png",
+      "group": "Oman",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "om_oman_tv",
+      "name": "Oman TV",
+      "logo": "https://i.imgur.com/rBftT9x.png",
+      "group": "Oman",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "om_oman_tv_cultural",
+      "name": "Oman TV Cultural",
+      "logo": "https://i.imgur.com/b38wNPK.png",
+      "group": "Oman",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "om_oman_tv_mubashir",
+      "name": "Oman TV Mubashir",
+      "logo": "https://i.imgur.com/UkQTR5b.png",
+      "group": "Oman",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

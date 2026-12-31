@@ -1,0 +1,171 @@
+{
+  "id": "tg",
+  "name": "TG",
+  "channels": [
+    {
+      "id": "tg_ac_tv",
+      "name": "AC TV",
+      "logo": "https://i.imgur.com/SYugK7Y.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/actvstream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_chandel_tv",
+      "name": "Chandel TV",
+      "logo": "https://i.imgur.com/jQO7dVE.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_dynamic_gospel_tv",
+      "name": "Dynamic Gospel TV",
+      "logo": "https://i.imgur.com/e36BNNK.jpg",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/tvdynamicstream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_nw_economie",
+      "name": "NW Economie",
+      "logo": "https://i.imgur.com/OmlFQa8.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls.newworldtv.com/nw-economie/video/live.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_nw_info",
+      "name": "NW Info",
+      "logo": "https://i.imgur.com/UDEY91v.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls.newworldtv.com/nw-info/video/live.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_nw_info_2",
+      "name": "NW Info 2",
+      "logo": "https://i.imgur.com/0W4GqFD.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls.newworldtv.com/nw-info-2/video/live.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_nw_magazine",
+      "name": "NW Magazine",
+      "logo": "https://i.imgur.com/RZNJZYN.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://hls.newworldtv.com/nw-magazine/video/live.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_rt_jva",
+      "name": "RT JVA",
+      "logo": "https://i.imgur.com/Ja3HVLB.jpg",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_sos_docteur_tv",
+      "name": "SOS Docteur TV",
+      "logo": "https://i.imgur.com/wQpooHw.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://wmoy82n4y2a7-hls-live.5centscdn.com/sostv/live.stream/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_television_espoir_47",
+      "name": "Television Espoir 47",
+      "logo": "https://i.imgur.com/utBh0xL.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tg_tvt_togo",
+      "name": "TVT (Togo)",
+      "logo": "https://i.imgur.com/WtXonN9.png",
+      "group": "Togo",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://69.64.57.208/tvt/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

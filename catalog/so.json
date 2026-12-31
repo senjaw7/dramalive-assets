@@ -1,0 +1,126 @@
+{
+  "id": "so",
+  "name": "SO",
+  "channels": [
+    {
+      "id": "so_arlaadi_tv",
+      "name": "Arlaadi TV",
+      "logo": "https://i.imgur.com/2tlFMXF.png",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://ap02.iqplay.tv:8082/iqb8002/alr114iapp/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "so_hirshabelle_tv",
+      "name": "Hirshabelle TV",
+      "logo": "https://i.imgur.com/Kk0A2o7.png",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://ap02.iqplay.tv:8081/iqb8002/h1rshbe1iptv/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "so_jubbaland_tv",
+      "name": "Jubbaland TV",
+      "logo": "https://i.imgur.com/SEgEYjV.png",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "so_puntland_tv",
+      "name": "Puntland TV",
+      "logo": "https://i.imgur.com/C8EvQUo.png",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.mediavisionuae.com:1935/live/putlandtv2.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "so_saab_tv",
+      "name": "Saab TV",
+      "logo": "https://i.imgur.com/JEC1J89.png",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://ap02.iqplay.tv:8082/iqb8002/s03btv/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "so_sbc_tv",
+      "name": "SBC TV",
+      "logo": "https://i.imgur.com/VLhgTIA.png",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.mediavisionuae.com:1935/live/sbctv.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "so_sntv_daljir",
+      "name": "SNTV Daljir",
+      "logo": "https://i.imgur.com/zmVKI26.jpg",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://ap02.iqplay.tv:8082/iqb8002/s2tve/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "so_somali_national_tv",
+      "name": "Somali National TV",
+      "logo": "https://i.imgur.com/2y8gv7V.png",
+      "group": "Somalia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://ap02.iqplay.tv:8082/iqb8002/s4ne/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

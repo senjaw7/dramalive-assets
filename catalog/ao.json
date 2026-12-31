@@ -1,0 +1,51 @@
+{
+  "id": "ao",
+  "name": "AO",
+  "channels": [
+    {
+      "id": "ao_kk_tv",
+      "name": "KK TV",
+      "logo": "https://i.imgur.com/jWOB0oU.png",
+      "group": "Angola",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ao_muzangala_tv",
+      "name": "Muzangala TV",
+      "logo": "https://i.imgur.com/fBeaJoS.png",
+      "group": "Angola",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ao_tv_zimbo",
+      "name": "TV Zimbo",
+      "logo": "https://i.imgur.com/SFD8CBh.png",
+      "group": "Angola",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

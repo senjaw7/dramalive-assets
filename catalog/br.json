@@ -1,0 +1,3576 @@
+{
+  "id": "br",
+  "name": "البرازيل",
+  "channels": [
+    {
+      "id": "br_maisum",
+      "name": "+MaisUm",
+      "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_1001_noites",
+      "name": "1001 Noites",
+      "logo": "https://i.imgur.com/dWA9y2J.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_adesso_tv",
+      "name": "Adesso TV",
+      "logo": "https://i.imgur.com/KgetM8j.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_agrobrasil_tv",
+      "name": "AgroBrasil TV",
+      "logo": "https://i.imgur.com/aNkP7Zd.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_agrocanal",
+      "name": "AgroCanal",
+      "logo": "https://i.imgur.com/5XyopHf.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/agro_canal/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_agromais",
+      "name": "AgroMais",
+      "logo": "https://i.imgur.com/sFcOZeo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/agromais/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_alpha_channel",
+      "name": "Alpha Channel",
+      "logo": "https://i.imgur.com/c1QqslA.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_amazon_sat",
+      "name": "Amazon Sat",
+      "logo": "https://i.imgur.com/7rjCS5i.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_araruna_tv_614p",
+      "name": "Araruna TV (614p)",
+      "logo": "https://i.imgur.com/jl39ula.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_aratu_on",
+      "name": "Aratu On",
+      "logo": "https://i.imgur.com/Ht4jCab.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_arte_1",
+      "name": "Arte 1",
+      "logo": "https://i.imgur.com/Ivnk7A6.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/ARTE1/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_awtv",
+      "name": "AWTV",
+      "logo": "https://i.imgur.com/2tdMyef.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://awtv.com.br"
+        }
+      ]
+    },
+    {
+      "id": "br_axn_brazil",
+      "name": "AXN (Brazil)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/AXN/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_band",
+      "name": "Band",
+      "logo": "https://i.imgur.com/1r5T6Pw.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.84.165.204/BAND_HD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_band_sports",
+      "name": "Band Sports",
+      "logo": "https://i.imgur.com/EuPvzJe.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_bandnews",
+      "name": "BandNews",
+      "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/BAND_NEWS/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_bem_mais_tv",
+      "name": "Bem Mais TV",
+      "logo": "https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://bemmaistv.com.br/"
+        }
+      ]
+    },
+    {
+      "id": "br_blitstv",
+      "name": "Blitstv",
+      "logo": "https://i.imgur.com/FO4QTRf.jpeg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_bm_c_news",
+      "name": "BM&C News",
+      "logo": "https://i.imgur.com/pOUY2Uz.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_boas_novas",
+      "name": "Boas Novas",
+      "logo": "https://i.imgur.com/ZqhizdP.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_cabo_frio_tv",
+      "name": "Cabo Frio TV",
+      "logo": "https://i.imgur.com/mPi6Wp3.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_25_jundiai_404p",
+      "name": "Canal 25 Jundiai (404p)",
+      "logo": "https://i.imgur.com/7igGMwH.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_38",
+      "name": "Canal 38",
+      "logo": "https://i.imgur.com/co7TCWC.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_do_boi",
+      "name": "Canal do Boi",
+      "logo": "https://i.imgur.com/pVM5MhS.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_do_criador",
+      "name": "Canal do Criador",
+      "logo": "https://i.imgur.com/k29So6X.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_educacao",
+      "name": "Canal Educacao",
+      "logo": "https://i.imgur.com/OOB7nrS.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/CANAL_EDUCACAO/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_fdr",
+      "name": "Canal FDR",
+      "logo": "https://i.imgur.com/7SE4CkE.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_futura",
+      "name": "Canal Futura",
+      "logo": "https://i.imgur.com/LgynEBC.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/FUTURA/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_gov",
+      "name": "Canal Gov",
+      "logo": "https://i.imgur.com/rHPY0Yv.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/TV_BRASIL_2/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_libras",
+      "name": "Canal Libras",
+      "logo": "https://i.imgur.com/LnWWKzP.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_metropolitano_de_noticias",
+      "name": "Canal Metropolitano de Noticias",
+      "logo": "https://i.imgur.com/G0x4xqa.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_ricos",
+      "name": "Canal Ricos",
+      "logo": "https://i.imgur.com/hs2YVJ3.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_rural",
+      "name": "Canal Rural",
+      "logo": "https://i.imgur.com/w9R9IIX.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/canal_rural/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_saude",
+      "name": "Canal Saude",
+      "logo": "https://i.imgur.com/ht4tUOc.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_sete",
+      "name": "Canal Sete",
+      "logo": "https://i.imgur.com/0cq0BPp.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_canal_uol",
+      "name": "Canal UOL",
+      "logo": "https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_catve_fm",
+      "name": "Catve FM",
+      "logo": "https://i.imgur.com/w89yw36.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_catve_master_tv",
+      "name": "Catve Master TV",
+      "logo": "https://i.imgur.com/4m7Iazm.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_catve2",
+      "name": "Catve2",
+      "logo": "https://i.imgur.com/qiVfsfB.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_chroma_tv",
+      "name": "Chroma TV",
+      "logo": "https://i.imgur.com/SnaIMgj.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_cindie_tv",
+      "name": "CINDIE TV",
+      "logo": "https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_cinturao_verde",
+      "name": "Cinturao Verde",
+      "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://play.redecinturaoverde.com.br/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_classique_tv",
+      "name": "Classique TV",
+      "logo": "https://i.imgur.com/rHxcraT.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_cnn_brasil",
+      "name": "CNN Brasil",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_com_brasil",
+      "name": "COM Brasil",
+      "logo": "https://i.imgur.com/GrjGwKM.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_combate",
+      "name": "Combate",
+      "logo": "https://i.imgur.com/ZPYK5jr.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=960",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_comedy_central_brasil",
+      "name": "Comedy Central Brasil",
+      "logo": "https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_conecta_mais_tv",
+      "name": "Conecta Mais TV",
+      "logo": "https://i.imgur.com/qHwTWlz.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_conectv_brasil",
+      "name": "ConecTV Brasil",
+      "logo": "https://i.imgur.com/XN6jjMR.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_conexao_tv",
+      "name": "Conexao TV",
+      "logo": "https://i.imgur.com/CJ9SPsZ.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_cultura_fast",
+      "name": "Cultura Fast",
+      "logo": "https://i.ibb.co/HDv0ZPZ1/quadrada-3-pequeno-1723832301.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_cultura_para",
+      "name": "Cultura Para",
+      "logo": "https://i.imgur.com/5jPEI5c.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_demais_tv",
+      "name": "Demais TV",
+      "logo": "https://i.imgur.com/Md3xibE.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_despertar_tv",
+      "name": "Despertar TV",
+      "logo": "https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_elemental_channel",
+      "name": "Elemental Channel",
+      "logo": "https://i.imgur.com/8upyApg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_elytv",
+      "name": "ElyTV",
+      "logo": "https://i.imgur.com/1eHNe91.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_espn_brazil",
+      "name": "ESPN (Brazil)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_espn_3",
+      "name": "ESPN 3",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://190.83.2.182:8090/ESPN3/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_espn_4",
+      "name": "ESPN 4",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_eutv",
+      "name": "EUTV",
+      "logo": "https://i.imgur.com/8PxpamC.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_fala_litoral",
+      "name": "Fala Litoral",
+      "logo": "https://i.imgur.com/NF6PL8O.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_fish_tv",
+      "name": "Fish TV",
+      "logo": "https://www.fishtv.com/public/site/images/logos/fishtv.svg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/FISH_TV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_fonte_tv",
+      "name": "Fonte TV",
+      "logo": "https://i.imgur.com/7q2BmNc.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_fora_tedio_tv",
+      "name": "Fora Tedio TV",
+      "logo": "https://i.imgur.com/R9ul4T1.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://www.foratedio.com"
+        }
+      ]
+    },
+    {
+      "id": "br_geekdot",
+      "name": "Geekdot",
+      "logo": "https://i.imgur.com/jML1u4O.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_ghost_tv_712p",
+      "name": "Ghost TV (712p)",
+      "logo": "https://i.imgur.com/ZVO8GVI.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_globonews",
+      "name": "GloboNews",
+      "logo": "https://i.imgur.com/3yZyaCm.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://79.127.238.228:14093",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_globoplay_novelas",
+      "name": "Globoplay Novelas",
+      "logo": "https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://79.127.238.228:14455",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_gloob",
+      "name": "Gloob",
+      "logo": "https://i.imgur.com/N1BUULh.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://45.235.0.78/Gloob/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_gnt",
+      "name": "GNT",
+      "logo": "https://i.imgur.com/XymcvMy.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://170.82.202.31/GNT/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_gospel_cartoon",
+      "name": "Gospel Cartoon",
+      "logo": "https://i.imgur.com/yxjPno5.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_gospel_movie_tv",
+      "name": "Gospel Movie TV",
+      "logo": "https://i.imgur.com/cQN3nWt.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_history_brazil",
+      "name": "History (Brazil)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.114/HISTORY/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_impd_tv_worldwide",
+      "name": "IMPD TV Worldwide",
+      "logo": "https://i.imgur.com/9dW3AUQ.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://igrejamundial.nuvemplay.live/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "https://igrejamundial.nuvemplay.live"
+        }
+      ]
+    },
+    {
+      "id": "br_istv_brazil",
+      "name": "ISTV (Brazil)",
+      "logo": "https://i.imgur.com/RUKVrOH.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_j3news_tv",
+      "name": "J3NEWS TV",
+      "logo": "https://i.imgur.com/lezIQyL.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_jovem_pan_news",
+      "name": "Jovem Pan News",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/jp_news/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_kpoptv_play",
+      "name": "KpopTV Play",
+      "logo": "https://i.imgur.com/Tf0vweF.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live.kpoptv.top/cdn/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_l_ke",
+      "name": "L!ke",
+      "logo": "https://i.imgur.com/chHsCzB.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_lamore_rock_show_webtv",
+      "name": "Lamore Rock Show WebTV",
+      "logo": "https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_like_gecko_chrome_129_0_0_0_safari_537_36_group_title_brazil_tv_bahia_1080i",
+      "name": "like Gecko) Chrome/129.0.0.0 Safari/537.36\" group-title=\"Brazil\",TV Bahia (1080i)",
+      "logo": "https://i.imgur.com/sJOrvHg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_brazil_nickelodeon_brazil",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Brazil\",Nickelodeon (Brazil)",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_like_gecko_chrome_154_0_0_0_safari_537_36_group_title_brazil_tv_guarapari",
+      "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Brazil\",TV Guarapari",
+      "logo": "https://i.imgur.com/eDNzwK0.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+          "referrer": "https://tvguarapari.com/"
+        }
+      ]
+    },
+    {
+      "id": "br_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_brazil_telecine_cult",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Brazil\",Telecine Cult",
+      "logo": "https://i.imgur.com/6GuHXnr.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.185.15.154:9080/stream/64/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_brazil_telecine_fun",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Brazil\",Telecine Fun",
+      "logo": "https://i.imgur.com/MO2Ynki.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.185.15.154:9080/stream/63/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_brazil_telecine_premium",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Brazil\",Telecine Premium",
+      "logo": "https://i.imgur.com/uVFgIr8.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.185.15.154:9080/stream/28/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_like_gecko_chrome_156_0_0_0_safari_537_36_group_title_brazil_telecine_touch",
+      "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Brazil\",Telecine Touch",
+      "logo": "https://i.imgur.com/Nky0hRo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.185.15.154:9080/stream/29/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_loading",
+      "name": "Loading",
+      "logo": "https://i.imgur.com/R0aflu1.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_mbc_brasil_tv",
+      "name": "MBC Brasil TV",
+      "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_mkk_web_tv",
+      "name": "MKK Web TV",
+      "logo": "https://i.imgur.com/A8Yhtid.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_mytime_movie_network_brazil",
+      "name": "MyTime Movie Network (Brazil)",
+      "logo": "https://i.imgur.com/aiGQtzI.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_nery_tv",
+      "name": "NERY TV",
+      "logo": "https://nerytv.pages.dev/logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_nickonline_bob_esponja",
+      "name": "NickOnline Bob Esponja",
+      "logo": "https://x1colegal.com/nickonlinebobesponja.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://bob.x1co.com.br/hls/stream.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_nickonline_hd",
+      "name": "NickOnline HD",
+      "logo": "https://x1colegal.com/logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://x1co.com.br/hls/stream.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_nova_era_tv",
+      "name": "Nova Era TV",
+      "logo": "https://i.imgur.com/IK3F9Uq.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_novo_tempo",
+      "name": "Novo Tempo",
+      "logo": "",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/novo_tempo/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_ntv_brazil",
+      "name": "NTV (Brazil)",
+      "logo": "https://i.imgur.com/n79nkVC.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_nuevo_tiempo",
+      "name": "Nuevo Tiempo",
+      "logo": "",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_o_dia_tv_450p",
+      "name": "O Dia TV (450p)",
+      "logo": "https://i.imgur.com/1LUbAVP.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_petlovers_tv",
+      "name": "Petlovers TV",
+      "logo": "https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_play_tv_brazil",
+      "name": "Play TV (Brazil)",
+      "logo": "https://i.imgur.com/Ikrj3lk.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/PLAY_TV/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_plena_tv",
+      "name": "Plena TV",
+      "logo": "https://i.imgur.com/lH4RT7b.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_plenitude_tv",
+      "name": "Plenitude TV",
+      "logo": "",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_primer_tv",
+      "name": "Primer TV",
+      "logo": "https://i.imgur.com/PMptSP3.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rbatv",
+      "name": "RBATV",
+      "logo": "https://i.imgur.com/ZWFxlU1.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rctv_brasil",
+      "name": "RCTV Brasil",
+      "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_record",
+      "name": "Record",
+      "logo": "https://i.imgur.com/sz9gTTr.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.84.165.204/Record_HD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_record_news",
+      "name": "Record News",
+      "logo": "https://i.imgur.com/HZDRG0K.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/RECORD_NEWS/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_recordtv_interior_sp",
+      "name": "RecordTV Interior SP",
+      "logo": "https://i.imgur.com/VcHy0fu.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_recordtv_sao_paulo",
+      "name": "RecordTV Sao Paulo",
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_brasil",
+      "name": "Rede Brasil",
+      "logo": "https://i.imgur.com/TXJKwzZ.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_cnt_rio_de_janeiro",
+      "name": "Rede CNT Rio de Janeiro",
+      "logo": "https://i.imgur.com/jcasAmw.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.84.165.204/CNT_HD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_cnt_salvador_576i",
+      "name": "Rede CNT Salvador (576i)",
+      "logo": "https://i.imgur.com/jcasAmw.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://168.205.87.198:8555/live/1368/123456/150.m3u8",
+          "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64;rv:60.0)Gecko/20100101 Firefox/67.0",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_familia",
+      "name": "Rede Familia",
+      "logo": "https://i.imgur.com/7KVFCrQ.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/rede_familia/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_globo",
+      "name": "Rede Globo",
+      "logo": "https://i.imgur.com/O02TF2r.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_gospel",
+      "name": "Rede Gospel",
+      "logo": "https://i.imgur.com/mttSwgO.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_impacto_gospel_tv",
+      "name": "Rede Impacto Gospel TV",
+      "logo": "https://redeimpactogospel.com/assets/logo-512.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_meio_norte",
+      "name": "Rede Meio Norte",
+      "logo": "https://i.imgur.com/KVdTi0M.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_minas",
+      "name": "Rede Minas",
+      "logo": "https://i.imgur.com/MtQWAHv.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_ngt",
+      "name": "Rede NGT",
+      "logo": "https://i.imgur.com/ZFN1R4B.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_rc",
+      "name": "Rede RC",
+      "logo": "https://i.imgur.com/y9dqo3f.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_sbc",
+      "name": "REDE SBC",
+      "logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_seculo_21",
+      "name": "Rede Seculo 21",
+      "logo": "",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/seculo21/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_sptv",
+      "name": "Rede SPTV",
+      "logo": "https://i.imgur.com/kh3LGAP.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_tv_mais",
+      "name": "Rede TV! Mais",
+      "logo": "https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_tv_sd",
+      "name": "Rede TV! SD",
+      "logo": "https://i.imgur.com/ZJgD38F.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "http://170.83.16.50/REDE_TV/index.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rede_vida",
+      "name": "Rede Vida",
+      "logo": "https://i.imgur.com/mP1qfp2.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://46.151.196.223:14244",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_redetv_parana",
+      "name": "RedeTV! Parana",
+      "logo": "https://i.imgur.com/D8R0Af4.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_rit_tv",
+      "name": "RIT TV",
+      "logo": "https://i.imgur.com/Unjs1wi.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_santa_cecilia_tv",
+      "name": "Santa Cecilia TV",
+      "logo": "https://i.imgur.com/KxYsq1d.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sbt_cuiaba_818p",
+      "name": "SBT Cuiaba (818p)",
+      "logo": "https://i.imgur.com/EZJWQ3i.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sbt_interior",
+      "name": "SBT Interior",
+      "logo": "https://i.imgur.com/IkZfa4j.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sbt_kids",
+      "name": "SBT Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/1/19/SBTKids2026.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sbt_nacional",
+      "name": "SBT Nacional",
+      "logo": "https://i.imgur.com/tc1ALuu.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sbt_news",
+      "name": "SBT News",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sbt_nova_mutum_818p",
+      "name": "SBT Nova Mutum (818p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sbt_rondonopolis",
+      "name": "SBT Rondonopolis",
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d5/Logotipo_do_SBT_Rondon%C3%B3polis.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sertao_tv",
+      "name": "Sertao TV",
+      "logo": "https://i.imgur.com/b5xOCsC.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sesc_tv",
+      "name": "SESC TV",
+      "logo": "https://i.imgur.com/Mu8O6CV.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_show_do_milhao",
+      "name": "Show do Milhao",
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sic_tv",
+      "name": "SIC TV",
+      "logo": "https://i.imgur.com/mHxQyB2.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sony_channel_brazil",
+      "name": "Sony Channel (Brazil)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sony_movies_brazil",
+      "name": "Sony Movies (Brazil)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sou_tv",
+      "name": "SOU TV",
+      "logo": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sportv_2",
+      "name": "SporTV 2",
+      "logo": "https://i.imgur.com/pBiUnb2.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://195.178.110.110/sportv2/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_sportv_3",
+      "name": "SporTV 3",
+      "logo": "https://i.imgur.com/mWOR8pi.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://195.178.110.110/sportv3/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_stz_tv",
+      "name": "STZ TV",
+      "logo": "https://i.imgur.com/SeF2I7q.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tcm_10_hd",
+      "name": "TCM 10 HD",
+      "logo": "https://i.imgur.com/aMuMVvB.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_telecine_action",
+      "name": "Telecine Action",
+      "logo": "https://i.imgur.com/BHYWG0h.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://46.151.196.223:14326",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_terra_viva",
+      "name": "Terra Viva",
+      "logo": "https://i.imgur.com/wnYsE3O.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/TERRAVIVA/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tiktok_radio_brasil",
+      "name": "TikTok Radio Brasil",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_times_brasil",
+      "name": "Times Brasil",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tooncast_brasil",
+      "name": "Tooncast Brasil",
+      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_3_curitiba",
+      "name": "TV 3 Curitiba",
+      "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_a_critica",
+      "name": "TV A Critica",
+      "logo": "https://i.imgur.com/j51rBro.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_aldeia",
+      "name": "TV Aldeia",
+      "logo": "https://i.imgur.com/rsfnv4Z.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_alianca_catarinense",
+      "name": "TV Alianca Catarinense",
+      "logo": "https://i.imgur.com/eqmOhtP.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_alternativa_410p",
+      "name": "TV Alternativa (410p)",
+      "logo": "https://i.imgur.com/wM9xXhc.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_aparecida",
+      "name": "TV Aparecida",
+      "logo": "https://i.imgur.com/kxrja0X.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_arapuan",
+      "name": "TV Arapuan",
+      "logo": "https://i.imgur.com/3395A2h.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_assembleia_ceara",
+      "name": "TV Assembleia Ceara",
+      "logo": "https://i.imgur.com/UPa1tjs.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_assembleia_piaui",
+      "name": "TV Assembleia Piaui",
+      "logo": "https://i.imgur.com/eMguSjM.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_birigui_640p",
+      "name": "TV Birigui (640p)",
+      "logo": "https://i.imgur.com/z7VlNLR.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_brasil",
+      "name": "TV Brasil",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/TV_BRASIL/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_brasil_oeste",
+      "name": "TV Brasil Oeste",
+      "logo": "https://i.imgur.com/noqGfuy.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_brics_portuguese",
+      "name": "TV BRICS Portuguese",
+      "logo": "https://i.imgur.com/vLpm8tN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_brusque",
+      "name": "TV Brusque",
+      "logo": "https://i.imgur.com/J2EAZPS.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_camara_brazil",
+      "name": "TV Camara (Brazil)",
+      "logo": "https://i.imgur.com/Sdou1Ab.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_camara_salvador_288p",
+      "name": "TV Camara Salvador (288p)",
+      "logo": "https://i.imgur.com/VEXEzSx.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_cancao_nova",
+      "name": "TV Cancao Nova",
+      "logo": "https://i.imgur.com/OaM9hkH.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_caravelas",
+      "name": "TV Caravelas",
+      "logo": "https://i.imgur.com/naVyW1Z.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_cidade_verde_cuiaba",
+      "name": "TV Cidade Verde Cuiaba",
+      "logo": "https://i.imgur.com/e67h04h.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://www.tvcidadeverde.com.br"
+        }
+      ]
+    },
+    {
+      "id": "br_tv_clube",
+      "name": "TV Clube",
+      "logo": "https://i.imgur.com/CpXjcyE.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_comunitaria",
+      "name": "TV Comunitaria",
+      "logo": "https://i.imgur.com/uxefHY3.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_cultura",
+      "name": "TV Cultura",
+      "logo": "https://i.ibb.co/nm0jXMM/cultura-3x.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/TV_CULTURA/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_curuca",
+      "name": "TV Curuca",
+      "logo": "https://i.imgur.com/JdCKNZ4.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_das_artes",
+      "name": "TV das Artes",
+      "logo": "https://i.imgur.com/fSWaiKt.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_destak",
+      "name": "TV Destak",
+      "logo": "https://i.imgur.com/YoCVrav.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_diario_macapa",
+      "name": "TV Diario Macapa",
+      "logo": "https://i.imgur.com/yAW2Z5j.jpg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_difusao",
+      "name": "TV Difusao",
+      "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_digital_birigui_640p",
+      "name": "TV Digital Birigui (640p)",
+      "logo": "https://i.imgur.com/B5ZTMzY.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_empire",
+      "name": "TV Empire",
+      "logo": "https://i.imgur.com/tT1NVfV.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_encontro_das_aguas",
+      "name": "TV Encontro das Aguas",
+      "logo": "",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_evangelizar",
+      "name": "TV Evangelizar",
+      "logo": "https://i.imgur.com/IrYR7Kp.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_gazeta",
+      "name": "TV Gazeta",
+      "logo": "https://i.imgur.com/0sksWse.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/gazeta/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_gideoes",
+      "name": "TV Gideoes",
+      "logo": "https://i.imgur.com/dDomKND.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming01.zas.media/gideoes/programacao/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_globo_brasilia",
+      "name": "TV Globo Brasilia",
+      "logo": "",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://79.127.238.228:14173",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_globo_sao_paulo",
+      "name": "TV Globo Sao Paulo",
+      "logo": "https://i.imgur.com/OoSUg78.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.84.165.204/Globo_HD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_grande_natal_hdtv_brasil",
+      "name": "TV GRANDE NATAL HDTV BRASIL",
+      "logo": "https://i.imgur.com/MTuErdw.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_guara",
+      "name": "TV Guara",
+      "logo": "https://i.imgur.com/8PErNBT.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_interlagos",
+      "name": "TV Interlagos",
+      "logo": "https://i.imgur.com/iuQVDpq.jpg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_justica",
+      "name": "TV Justica",
+      "logo": "https://i.imgur.com/rOQKiMO.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_life_america",
+      "name": "TV Life America",
+      "logo": "https://i.imgur.com/HZI0ilU.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_maanaim",
+      "name": "TV Maanaim",
+      "logo": "https://i.imgur.com/PZhdHvf.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_mackenzie",
+      "name": "TV Mackenzie",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_mais_marica",
+      "name": "TV Mais Marica",
+      "logo": "https://i.imgur.com/lgCRX7q.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_marajoara",
+      "name": "TV Marajoara",
+      "logo": "https://i.imgur.com/9d9vBN7.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_mega_brejo_hd_1080i",
+      "name": "TV Mega Brejo HD (1080i)",
+      "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_metropole",
+      "name": "TV Metropole",
+      "logo": "https://i.imgur.com/bJyjLpg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_natal",
+      "name": "TV Natal",
+      "logo": "https://i.imgur.com/wqQmQml.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.228.163.146:8000/play/a01y/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_padre_cicero",
+      "name": "TV Padre Cicero",
+      "logo": "https://i.imgur.com/Y7b29VG.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_pai_eterno",
+      "name": "TV Pai Eterno",
+      "logo": "https://i.imgur.com/iuoXchN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.219.52.187/pai_eterno/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_parana_turismo",
+      "name": "TV Parana Turismo",
+      "logo": "https://i.imgur.com/I6pKoBd.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://200.189.113.201/hls/tve.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_passo_fundo",
+      "name": "TV Passo Fundo",
+      "logo": "https://i.imgur.com/QFE6TiV.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_petropolis",
+      "name": "TV Petropolis",
+      "logo": "https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_profissao",
+      "name": "TV Profissao",
+      "logo": "https://i.imgur.com/c33suOT.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_ra_tim_bum",
+      "name": "TV Ra Tim Bum",
+      "logo": "https://i.imgur.com/JIQwz0w.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_sao_raimundo_268p",
+      "name": "TV Sao Raimundo (268p)",
+      "logo": "https://i.imgur.com/f34CQIG.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_senado_brazil",
+      "name": "TV Senado (Brazil)",
+      "logo": "https://i.imgur.com/duy6waL.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/TV_SENADO/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_series",
+      "name": "TV Series",
+      "logo": "https://i.imgur.com/Ff5mj0o.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_show_fortaleza",
+      "name": "TV Show Fortaleza",
+      "logo": "https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png",
+      "group": "Chile",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_terceiro_anjo",
+      "name": "TV Terceiro Anjo",
+      "logo": "https://i.imgur.com/PExKWNv.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_ufop",
+      "name": "TV UFOP",
+      "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_universal",
+      "name": "TV Universal",
+      "logo": "https://i.imgur.com/TIsk5zN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_vicosa",
+      "name": "TV Vicosa",
+      "logo": "https://i.imgur.com/TZF55f9.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_vila_real",
+      "name": "TV Vila Real",
+      "logo": "https://i.imgur.com/Z1uWe7g.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_zoom",
+      "name": "TV Zoom",
+      "logo": "https://i.imgur.com/jCGrjf5.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tv_pet",
+      "name": "TV+Pet",
+      "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvcom_maceio",
+      "name": "TVCOM Maceio",
+      "logo": "https://i.imgur.com/IE7IZzi.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tve_bahia",
+      "name": "TVE Bahia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tve_rs",
+      "name": "TVE RS",
+      "logo": "https://i.imgur.com/MQ6lJpS.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvideonews",
+      "name": "TVideoNews",
+      "logo": "https://i.imgur.com/vstHOYx.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvitape",
+      "name": "TVitape",
+      "logo": "https://i.imgur.com/XeqcwKe.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvlatinasat",
+      "name": "TVLatinaSat",
+      "logo": "https://latinasat.com.br/logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvmatic_comedy",
+      "name": "TVMatic Comedy",
+      "logo": "https://i.imgur.com/l5PBcKN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.tvmatic.net/comedy.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvmatic_crafts",
+      "name": "TVMatic Crafts",
+      "logo": "https://i.imgur.com/l5PBcKN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.tvmatic.net/crafts.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvmatic_facebook",
+      "name": "TVMatic Facebook",
+      "logo": "https://i.imgur.com/l5PBcKN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.tvmatic.net/facebook.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvmatic_fight",
+      "name": "TVMatic Fight",
+      "logo": "https://i.imgur.com/l5PBcKN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.tvmatic.net/fight.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvmatic_funny",
+      "name": "TVMatic Funny",
+      "logo": "https://i.imgur.com/l5PBcKN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.tvmatic.net/funny.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvmatic_tiktok",
+      "name": "TVMatic TikTok",
+      "logo": "https://i.imgur.com/l5PBcKN.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://cdn.tvmatic.net/tiktok.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_tvnbn",
+      "name": "TVNBN",
+      "logo": "https://i.imgur.com/zoHBxn1.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_uma_tv",
+      "name": "UMA TV",
+      "logo": "https://i.imgur.com/m0RVb79.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_unisul_tv",
+      "name": "Unisul TV",
+      "logo": "https://i.imgur.com/N0TvAFz.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_unitv_porto_alegre",
+      "name": "UniTV Porto Alegre",
+      "logo": "https://i.imgur.com/GmA5uuk.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://unitvaovivo.ufrgs.br:8080/live.ogg",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_veja_tv",
+      "name": "VEJA+ TV",
+      "logo": "https://i.imgur.com/n0pxHo4.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_vrt_channel",
+      "name": "VRT Channel",
+      "logo": "https://i.imgur.com/crszh3d.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_woohoo",
+      "name": "WooHoo",
+      "logo": "https://i.imgur.com/me622pa.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://170.83.16.50/WOOHOO/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "br_xsports_576i",
+      "name": "Xsports (576i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png",
+      "group": "Brazil",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://186.219.52.187/zoomoo/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

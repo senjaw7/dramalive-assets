@@ -1,0 +1,1296 @@
+{
+  "id": "ve",
+  "name": "VE",
+  "channels": [
+    {
+      "id": "ve_123tv",
+      "name": "123TV",
+      "logo": "https://i.imgur.com/xXGeZms.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://200.59.191.177:8000/play/a0lb/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_abejalestv",
+      "name": "AbejalesTV",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_aguacate_tv",
+      "name": "Aguacate TV",
+      "logo": "https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.aguacatetv.com:3949/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_alcance_tv_venezuela",
+      "name": "Alcance TV (Venezuela)",
+      "logo": "https://i.imgur.com/veeuqS1.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://rv100.globalhost1.com:3516/live/tjjqdqurlive.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_antv_venezuela",
+      "name": "ANTV (Venezuela)",
+      "logo": "https://i.imgur.com/Qm88HT0.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://181.78.8.199:8000/play/a0fo/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_anzoategui_tv",
+      "name": "Anzoategui TV",
+      "logo": "https://i.imgur.com/SLqrEOz.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_as3_sport_tv",
+      "name": "AS3 Sport TV",
+      "logo": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_audaz_tv_432p",
+      "name": "Audaz TV (432p)",
+      "logo": "https://i.imgur.com/QtCgtZq.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_barinas_tv",
+      "name": "Barinas TV",
+      "logo": "https://i.ibb.co/D7bLHGB/1575-Barinas-TV.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp13.myplaytv.com/barinastv/barinastv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_bta_tv",
+      "name": "BTA TV",
+      "logo": "https://i.imgur.com/vygOosC.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_canal_21_tachira",
+      "name": "Canal 21 Tachira",
+      "logo": "https://i.imgur.com/7Tb7CF4.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_canal_c_del_zulia",
+      "name": "Canal C del Zulia",
+      "logo": "https://i.imgur.com/ew44KOZ.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_canal_diplomatico",
+      "name": "Canal Diplomatico",
+      "logo": "https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_canal_i",
+      "name": "Canal I",
+      "logo": "https://i.imgur.com/vKfOavW.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.canal-i.com/canal-i/live/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_catatumbo_tv_406p",
+      "name": "Catatumbo TV (406p)",
+      "logo": "https://i.imgur.com/LBI2la0.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_colombeia",
+      "name": "Colombeia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://200.59.191.177:8000/play/a0la/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_conexion_tv",
+      "name": "Conexion TV",
+      "logo": "https://intervenhosting.net/roku/conexiontv/conexiontv1.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream.conexion.com.ve:3468/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_esports_max_tv",
+      "name": "eSports Max TV",
+      "logo": "https://i.imgur.com/OprRgQN.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_exc_tv",
+      "name": "EXC TV",
+      "logo": "https://i.imgur.com/Znd1Ml9.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_globaltv",
+      "name": "GlobalTV",
+      "logo": "https://imgur.com/hzM9D9L.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_globovision",
+      "name": "Globovision",
+      "logo": "https://i.imgur.com/v6nRdxQ.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_grande_tv",
+      "name": "Grande TV",
+      "logo": "https://i.imgur.com/jxCirrP.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_guaro_tv",
+      "name": "Guaro TV",
+      "logo": "https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.guarotv.net:3592/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_inter_tv_venezuela",
+      "name": "Inter TV (Venezuela)",
+      "logo": "https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_isla_tv",
+      "name": "Isla TV",
+      "logo": "https://i.imgur.com/l11Ixhi.jpeg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_italianissimo",
+      "name": "Italianissimo",
+      "logo": "https://i.imgur.com/JCpbUZB.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_ivc",
+      "name": "IVC",
+      "logo": "https://i.imgur.com/HyXYR2o.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://200.59.191.177:8000/play/a00j/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_ivc_panregional",
+      "name": "IVC Panregional",
+      "logo": "https://i.imgur.com/HyXYR2o.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_kandelatv",
+      "name": "KandelaTV",
+      "logo": "https://i.imgur.com/cCFxyIp.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_la_tele_tuya",
+      "name": "La Tele Tuya",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tele_Tuya_Logo_%282026%29.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://181.78.8.199:8000/play/a0fs/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_lapuracrema_television",
+      "name": "LaPuraCrema Television",
+      "logo": "https://i.imgur.com/EJf1eRt.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_lara_en_redes",
+      "name": "Lara en Redes",
+      "logo": "https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streamtv.laraenredes.com:3020/hybrid/play.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_latina_tv",
+      "name": "Latina TV",
+      "logo": "https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_lgd_television",
+      "name": "LGD Television",
+      "logo": "https://i.imgur.com/a9E0DTY.jpeg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_mas_network_television",
+      "name": "Mas Network Television",
+      "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_mas_talk",
+      "name": "Mas Talk",
+      "logo": "https://i.imgur.com/unE2LGz.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_max_anime",
+      "name": "MAX Anime",
+      "logo": "https://i.imgur.com/Oj3hEBh.jpg",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_maxima_tv",
+      "name": "Maxima TV",
+      "logo": "https://i.imgur.com/HMZRVL5.jpeg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://maximatv.net/hls/stream.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_meridiano_tv",
+      "name": "Meridiano TV",
+      "logo": "https://i.imgur.com/I6gsUqD.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://181.78.8.199:8000/play/a0fr/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_nortena_tv",
+      "name": "Nortena Tv",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_oasis_television",
+      "name": "Oasis Television",
+      "logo": "https://i.imgur.com/TEr1U90.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_onza_tv",
+      "name": "Onza TV",
+      "logo": "https://i.imgur.com/usrP6T2.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_optiradio_fm_sd_480i",
+      "name": "Optiradio FM SD (480i)",
+      "logo": "https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://cdn.kift.live/live/optiradiotv/index.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_oxigeno_tv",
+      "name": "Oxigeno TV",
+      "logo": "https://i.imgur.com/n3PweBQ.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (360p)",
+          "url": "https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8",
+          "quality": "360p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_plous_tv",
+      "name": "Plous TV",
+      "logo": "https://i.imgur.com/OSet4en.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_portuguesa_television",
+      "name": "Portuguesa Television",
+      "logo": "https://i.imgur.com/jHUSfGz.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_promartv",
+      "name": "PromarTV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://vcp.myplaytv.com/promar/promar/playlist.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_reforma_tv",
+      "name": "Reforma TV",
+      "logo": "https://i.imgur.com/iZMDddR.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_showven_tv",
+      "name": "ShowVen TV",
+      "logo": "https://i.imgur.com/AJIN8Dc.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://200.59.191.177:8000/play/a0lf/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_siembra_tv_venezuela",
+      "name": "Siembra TV (Venezuela)",
+      "logo": "https://i.imgur.com/zRX91Xr.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_somos_tv",
+      "name": "Somos TV",
+      "logo": "https://i.imgur.com/jOroeJZ.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_sportsmax_news",
+      "name": "SportsMax News",
+      "logo": "https://i.imgur.com/IjN1Nhm.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_sun_channel",
+      "name": "Sun Channel",
+      "logo": "https://i.imgur.com/B26qL3e.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.130.161.15:8000/play/a01c/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tam_tv",
+      "name": "TAM TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_telearagua",
+      "name": "TeleAragua",
+      "logo": "https://i.imgur.com/jPzcb2S.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://45.173.198.59:8080/hls/nginx3.m3u8?tla=",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_telebocono",
+      "name": "Telebocono",
+      "logo": "https://i.imgur.com/YDE4Jsi.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_telecentro_venezuela",
+      "name": "Telecentro (Venezuela)",
+      "logo": "https://i.imgur.com/QtRNfaj.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_teleguarico_1280p",
+      "name": "Teleguarico (1280p)",
+      "logo": "https://i.imgur.com/omZQfq0.jpeg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "https://teleguarico.com/"
+        }
+      ]
+    },
+    {
+      "id": "ve_telesur",
+      "name": "Telesur",
+      "logo": "https://i.imgur.com/P50VjRX.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://181.78.211.244:8005/play/a0cc/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_telesur_english",
+      "name": "Telesur English",
+      "logo": "https://i.imgur.com/P50VjRX.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_telesur_english_hd",
+      "name": "Telesur English HD",
+      "logo": "https://i.imgur.com/P50VjRX.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_telesur_hd",
+      "name": "Telesur HD",
+      "logo": "https://i.imgur.com/P50VjRX.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_televen",
+      "name": "Televen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://38.134.250.110:8000/play/a02i/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_televisora_de_oriente_406p",
+      "name": "Televisora de Oriente (406p)",
+      "logo": "https://i.imgur.com/wFC6Xxq.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tno_radio",
+      "name": "TNO Radio",
+      "logo": "https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stmv1.srvstm.com/tnovideo1/tnovideo1/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_torococo_tv",
+      "name": "Torococo TV",
+      "logo": "https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://us.streaminghd.cl/torococotelevision/video.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_trt_venezuela_410p",
+      "name": "TRT (Venezuela) (410p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tu_tv",
+      "name": "Tu TV",
+      "logo": "https://i.imgur.com/OBEmXQF.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tv_andes",
+      "name": "TV Andes",
+      "logo": "https://i.ibb.co/c1YHQ8K/tvandes.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tv_familia",
+      "name": "TV Familia",
+      "logo": "https://i.imgur.com/A3bU5e7.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cloudusa.streamingconnect.com/tvfamiliatvbox/tvfamiliaweb.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tv_fanb",
+      "name": "TV FANB",
+      "logo": "https://i.imgur.com/yaEyv29.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://200.59.191.177:8000/play/a0le/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tv_oasis_monay_1080i",
+      "name": "TV Oasis Monay (1080i)",
+      "logo": "https://i.imgur.com/hwd7osJ.jpeg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.teve.pro/live/tvoasis/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tves",
+      "name": "TVes",
+      "logo": "https://i.imgur.com/QX5DVUB.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://45.226.205.96:48000/play/a0dn/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tvm_para_ti",
+      "name": "TVM para ti",
+      "logo": "https://intervenhosting.net/imagenes/tvmparati.jpg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_tvs_venezuela",
+      "name": "TVS (Venezuela)",
+      "logo": "https://i.imgur.com/J8ztiAN.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_un24",
+      "name": "UN24",
+      "logo": "https://i.imgur.com/nGJlulj.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": "https://un24.tv/"
+        }
+      ]
+    },
+    {
+      "id": "ve_unitv",
+      "name": "UniTV",
+      "logo": "https://i.imgur.com/KLGeznX.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_vale_tv",
+      "name": "Vale TV",
+      "logo": "https://i.imgur.com/NMI2Wed.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_ve_plus",
+      "name": "Ve Plus",
+      "logo": "https://i.imgur.com/uc3zqcP.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://186.148.196.100:8000/play/a01d",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_ve_plus_panregional",
+      "name": "Ve Plus Panregional",
+      "logo": "https://i.imgur.com/uc3zqcP.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://190.61.114.186:8000/play/a03i/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_venevision",
+      "name": "Venevision",
+      "logo": "https://i.imgur.com/gm1m8hW.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://181.78.8.199:8000/play/a0if/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_venevision_internacional",
+      "name": "Venevision Internacional",
+      "logo": "https://i.imgur.com/vtGED07.jpg",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_venezolana_de_television",
+      "name": "Venezolana de Television",
+      "logo": "https://i.imgur.com/FeRTDqz.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://200.59.191.177:8000/play/a0l5/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_vepaco_tv",
+      "name": "Vepaco TV",
+      "logo": "https://i.imgur.com/0bqJksL.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_vive",
+      "name": "Vive",
+      "logo": "https://i.imgur.com/VEYhkDq.png",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://200.59.191.177:8000/play/a0l6/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ve_wata_vision",
+      "name": "Wata Vision",
+      "logo": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg",
+      "group": "Venezuela",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}

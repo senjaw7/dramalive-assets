@@ -1,0 +1,741 @@
+{
+  "id": "ae",
+  "name": "الإمارات",
+  "channels": [
+    {
+      "id": "ae_ajman_tv",
+      "name": "Ajman TV",
+      "logo": "https://i.imgur.com/hVNIwgE.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_arabiya_business",
+      "name": "Al Arabiya Business",
+      "logo": "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_arabiya_programs_1280p",
+      "name": "Al Arabiya Programs (1280p)",
+      "logo": "https://i.imgur.com/Hoc3cfO.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_mashhad",
+      "name": "Al Mashhad",
+      "logo": "https://i.imgur.com/6G6fxs5.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_qamar_tv",
+      "name": "Al Qamar TV",
+      "logo": "https://i.imgur.com/zkBT0C8.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_shallal_tv",
+      "name": "Al Shallal TV",
+      "logo": "https://i.imgur.com/otAHLRo.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_sharqiya_min_kabla",
+      "name": "Al Sharqiya Min Kabla",
+      "logo": "https://i.imgur.com/m4qheI4.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_wousta_tv",
+      "name": "Al Wousta TV",
+      "logo": "https://i.imgur.com/zgMqQPQ.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_al_yaum_tv",
+      "name": "Al Yaum TV",
+      "logo": "https://i.imgur.com/rBixF3P.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_alarabiya",
+      "name": "Alarabiya",
+      "logo": "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_cartoon_network_arabic",
+      "name": "Cartoon Network Arabic",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_cnbc_arabiya",
+      "name": "CNBC Arabiya",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_dubai_tv_international",
+      "name": "Dubai TV International",
+      "logo": "https://i.imgur.com/UMmbyHv.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.9.2.18/chid_139/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_1",
+      "name": "MBC 1",
+      "logo": "https://i.imgur.com/CiA3plN.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_2",
+      "name": "MBC 2",
+      "logo": "https://i.imgur.com/n9mSHuP.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.9.2.18/chid_375/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_3",
+      "name": "MBC 3",
+      "logo": "https://i.imgur.com/PVt8OPN.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.9.2.18/chid_376/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_4",
+      "name": "MBC 4",
+      "logo": "https://i.imgur.com/BcXASJp.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_5",
+      "name": "MBC 5",
+      "logo": "https://i.imgur.com/fRWaDyF.png",
+      "group": "Morocco",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_action",
+      "name": "MBC Action",
+      "logo": "https://i.imgur.com/OWZAghw.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://185.9.2.18/chid_378/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_bollywood",
+      "name": "MBC Bollywood",
+      "logo": "https://i.imgur.com/TTAGFHG.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_drama_united_arab_emirates",
+      "name": "MBC Drama (United Arab Emirates)",
+      "logo": "https://i.imgur.com/g5PWnqp.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_fm",
+      "name": "MBC FM",
+      "logo": "https://i.imgur.com/lF8UxvR.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_mbc_persia",
+      "name": "MBC Persia",
+      "logo": "https://i.imgur.com/4FXiyjn.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_nick_jr_arabia",
+      "name": "Nick Jr. Arabia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_nickelodeon_arabia_1080i",
+      "name": "Nickelodeon Arabia (1080i)",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_nicktoons_arabia_1080i",
+      "name": "Nicktoons Arabia (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_nour_tv",
+      "name": "Nour TV",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_ntv_uae_hd",
+      "name": "NTV UAE HD",
+      "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_peace_tv_bangla",
+      "name": "Peace TV Bangla",
+      "logo": "https://i.imgur.com/1ztVXUi.png",
+      "group": "Bangladesh",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_peace_tv_chinese",
+      "name": "Peace TV Chinese",
+      "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_peace_tv_english",
+      "name": "Peace TV English",
+      "logo": "https://i.imgur.com/rjgCM2B.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_peace_tv_urdu",
+      "name": "Peace TV Urdu",
+      "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg",
+      "group": "India",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_pmc",
+      "name": "PMC",
+      "logo": "https://i.imgur.com/AbrHI7K.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://pmchls.wns.live/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_pmc_royale",
+      "name": "PMC Royale",
+      "logo": "",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://pmcrohls.wns.live/hls/stream.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_pulse95_radio",
+      "name": "Pulse95 Radio",
+      "logo": "https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sharjah_2",
+      "name": "Sharjah 2",
+      "logo": "https://i.imgur.com/Wd3Xvd1.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sharjah_radio",
+      "name": "Sharjah Radio",
+      "logo": "https://i.imgur.com/q7GGALe.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sharjah_radio_quran",
+      "name": "Sharjah Radio Quran",
+      "logo": "https://i.imgur.com/MxZlOvc.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sharjah_sports",
+      "name": "Sharjah Sports",
+      "logo": "https://i.imgur.com/CsEElsJ.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sharjah_tv",
+      "name": "Sharjah TV",
+      "logo": "https://i.imgur.com/Oz2bPOt.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sky_news_arabia",
+      "name": "Sky News Arabia",
+      "logo": "https://i.imgur.com/SvjU4h6.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sky_news_arabia_sd",
+      "name": "Sky News Arabia SD",
+      "logo": "https://i.imgur.com/SvjU4h6.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sky_news_arabia_vertical",
+      "name": "Sky News Arabia Vertical",
+      "logo": "https://i.imgur.com/FjtzQQs.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_sky_news_arabia_vertical_sd_1280p",
+      "name": "Sky News Arabia Vertical SD (1280p)",
+      "logo": "https://i.imgur.com/FjtzQQs.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (SD)",
+          "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8",
+          "quality": "SD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_spacetoon_arabic",
+      "name": "Spacetoon Arabic",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": "https://spacetoon.com"
+        }
+      ]
+    },
+    {
+      "id": "ae_star_world_middle_east",
+      "name": "Star World Middle East",
+      "logo": "https://i.imgur.com/TD8d1eQ.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_watar_radio",
+      "name": "Watar Radio",
+      "logo": "https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png",
+      "group": "United Arab Emirates",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_zee_aflam",
+      "name": "Zee Aflam",
+      "logo": "https://i.imgur.com/ZxknutA.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ae_zee_alwan",
+      "name": "Zee Alwan",
+      "logo": "https://i.imgur.com/OLuCox7.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    }
+  ]
+}
