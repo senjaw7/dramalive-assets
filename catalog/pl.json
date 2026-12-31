@@ -1154,9 +1154,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "dead",
-          "failCount": 1
+          "failCount": 1,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1172,9 +1172,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "dead",
-          "failCount": 1
+          "failCount": 1,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1190,9 +1190,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "dead",
-          "failCount": 1
+          "failCount": 1,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1913,8 +1913,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },

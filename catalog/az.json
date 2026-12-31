@@ -104,8 +104,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },

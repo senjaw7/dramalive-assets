@@ -14,9 +14,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -32,9 +32,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -50,9 +50,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "dead",
-          "failCount": 1
+          "failCount": 1,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -68,9 +68,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -86,9 +86,9 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -104,9 +104,9 @@
           "quality": "480p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -122,9 +122,9 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -140,9 +140,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -158,9 +158,9 @@
           "quality": "576p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -176,9 +176,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -194,9 +194,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -212,9 +212,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -230,9 +230,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "dead",
-          "failCount": 1
+          "failCount": 1,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -248,9 +248,9 @@
           "quality": "576p",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36",
           "referrer": "https://entv.dz/",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -266,8 +266,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -283,8 +284,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "https://rotana.net/",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -300,9 +302,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     }

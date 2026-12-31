@@ -344,9 +344,9 @@
           "quality": "HD",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1742,8 +1742,9 @@
           "quality": "Auto",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1759,8 +1760,9 @@
           "quality": "Auto",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1776,8 +1778,9 @@
           "quality": "Auto",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1793,8 +1796,9 @@
           "quality": "Auto",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1810,8 +1814,9 @@
           "quality": "Auto",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -1827,8 +1832,9 @@
           "quality": "Auto",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referrer": "",
-          "lastChecked": "2026-12-31",
-          "status": "blocked"
+          "status": "blocked",
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -2204,9 +2210,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -4464,9 +4470,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -5502,9 +5508,9 @@
           "quality": "540p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -6120,9 +6126,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },

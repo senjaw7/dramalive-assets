@@ -2699,9 +2699,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -2717,9 +2717,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
@@ -2735,9 +2735,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "lastChecked": "2026-12-31",
           "status": "ok",
-          "failCount": 0
+          "failCount": 0,
+          "lastChecked": "2026-12-31"
         }
       ]
     },
