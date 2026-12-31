@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إدارة DramaLive</title>
+<body style="font-family:sans-serif;max-width:600px;margin:20px auto;padding:16px">
+<h2>إدارة DramaLive</h2>
+<label>GitHub Token</label>
+<input id="token" type="password" style="width:100%;padding:12px" placeholder="الصق التوكن هنا، ما تشاركوش مع حتى واحد">
+<br><br>
+<button onclick="loadConfig()">قراءة الإعدادات</button>
+<br><br>
+<label>رابط خلفية الهاتف</label>
+<input id="bg" style="width:100%;padding:12px">
+<br><br>
+<label>رابط خلفية TV</label>
+<input id="bgtv" style="width:100%;padding:12px">
+<br><br>
+<label>الإعلان</label>
+<input id="ann" style="width:100%;padding:12px">
+<br><br>
+<button onclick="saveConfig()" style="padding:14px 24px">حفظ في GitHub</button>
+<p id="msg"></p>
+<script>
+const api="https://api.github.com/repos/senjaw7/dramalive-assets/contents/config.json";
+let sha="";
+const headers=()=>({Authorization:"Bearer "+token.value,Accept:"application/vnd.github+json"});
+async function loadConfig(){
+  const r=await fetch(api,{headers:headers()});
+  const d=await r.json(); sha=d.sha;
+  const c=JSON.parse(decodeURIComponent(escape(atob(d.content))));
+  bg.value=c.background_url||""; bgtv.value=c.background_tv_url||""; ann.value=c.announcement||"";
+  msg.textContent=r.ok?"تمت القراءة ✅":"خطأ: "+d.message;
+}
+async function saveConfig(){
+  if(!sha) await loadConfig();
+  const content=btoa(unescape(encodeURIComponent(JSON.stringify({
+    background_url:bg.value,background_tv_url:bgtv.value,announcement:ann.value
+  },null,2))));
+  const r=await fetch(api,{method:"PUT",headers:headers(),
+    body:JSON.stringify({message:"Update config",content,sha})});
+  const d=await r.json();
+  msg.textContent=r.ok?"تحفظات ✅":"خطأ: "+d.message;
+  if(r.ok) sha=d.content.sha;
+}
+</script>
+</body>
+</html>
