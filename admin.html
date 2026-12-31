@@ -85,7 +85,6 @@
     }
 
     select option { color: #042F3A; background: #fff; }
-
     input.rtl-input { direction: rtl; text-align: right; }
     input::placeholder { color: rgba(255, 255, 255, 0.45); }
     input:focus, select:focus {
@@ -164,11 +163,7 @@
       font-size: 12px;
     }
 
-    .btn-small {
-      padding: 6px 10px;
-      font-size: 12px;
-      border-radius: 8px;
-    }
+    .btn-small { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
 
     .btn-link {
       background: transparent;
@@ -218,13 +213,7 @@
     .switch input:checked + .slider { background: var(--cyan); }
     .switch input:checked + .slider::before { transform: translateX(22px); }
 
-    /* Tiles Grid */
-    .tiles-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
+    .tiles-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
 
     .tile-item {
       display: flex;
@@ -237,12 +226,7 @@
       background: rgba(255, 255, 255, 0.06);
       transition: border-color 0.2s, opacity 0.2s;
     }
-
-    .tile-item.active {
-      border-color: var(--cyan);
-      background: rgba(34, 211, 238, 0.14);
-    }
-
+    .tile-item.active { border-color: var(--cyan); background: rgba(34, 211, 238, 0.14); }
     .tile-item.off { opacity: 0.58; }
 
     .tile-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
@@ -255,7 +239,6 @@
     .tile-meta { font-size: 11px; color: var(--muted); }
     .tile-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
 
-    /* Overrides list */
     .override-item {
       padding: 10px 12px;
       border-radius: 12px;
@@ -277,6 +260,13 @@
       text-align: left;
       word-break: break-all;
       margin-top: 3px;
+    }
+
+    .channels-scroll {
+      max-height: 240px;
+      overflow-y: auto;
+      margin: 10px 0 14px;
+      padding-left: 4px;
     }
 
     .status-box {
@@ -353,13 +343,13 @@
       <input id="ann" class="rtl-input" type="text" placeholder="مثال: Bonne Année 2027">
     </div>
 
-    <!-- 4. Tiles Manager (config.json) -->
+    <!-- 4. Tiles Manager -->
     <div class="card">
       <div class="section-title">
         <span>4. مربعات الواجهة (الدول والأقسام)</span>
         <span style="font-size:12px;color:var(--muted)" id="tilesCount">0 مفعّل</span>
       </div>
-      <p class="hint">فعّل فقط المربعات التي تريد ظهورها في بداية التطبيق ورتّبها بـ ⬆️ و⬇️.</p>
+      <p class="hint">اضغط "قراءة الإعدادات والقنوات" في الأعلى لتحميل المربعات، ثم فعّل فقط المربعات التي تريد ظهورها في البداية ورتّبها.</p>
       <div class="tiles-list" id="tilesList"></div>
 
       <div style="border-top:1px solid var(--border);padding-top:12px;margin-top:10px">
@@ -390,10 +380,37 @@
       </div>
     </div>
 
-    <!-- 5. Channel Logo & Servers Overrides (overrides.json) -->
+    <!-- 5. Channel Browser + Logo & Servers Overrides -->
     <div class="card">
-      <div class="section-title">5. تخصيص القنوات (شعار + سيرفرات إضافية)</div>
-      <p class="hint">غيّر شعار أي قناة أو أضف لها سيرفرات `.m3u8` إضافية دون المساس بباقي القنوات. تُحفظ في ملف <b>overrides.json</b>.</p>
+      <div class="section-title">5. جلب القنوات وتخصيص الشعار والسيرفرات</div>
+      <p class="hint">اختر دولة واضغط "جلب القنوات"، ثم اضغط "اختيار" بجانب أي قناة لتغيير شعارها أو إضافة سيرفرات إضافية لها في <b>overrides.json</b>.</p>
+
+      <div class="row" style="margin-top:0">
+        <select id="pickCountry" style="flex:1">
+          <option value="ma">🇲🇦 المغرب (ma)</option>
+          <option value="dz">🇩🇿 الجزائر (dz)</option>
+          <option value="tn">🇹🇳 تونس (tn)</option>
+          <option value="eg">🇪🇬 مصر (eg)</option>
+          <option value="sa">🇸🇦 السعودية (sa)</option>
+          <option value="ae">🇦🇪 الإمارات (ae)</option>
+          <option value="qa">🇶🇦 قطر (qa)</option>
+          <option value="kw">🇰🇼 الكويت (kw)</option>
+          <option value="jo">🇯🇴 الأردن (jo)</option>
+          <option value="lb">🇱🇧 لبنان (lb)</option>
+          <option value="iq">🇮🇶 العراق (iq)</option>
+          <option value="ly">🇱🇾 ليبيا (ly)</option>
+          <option value="fr">🇫🇷 فرنسا (fr)</option>
+          <option value="es">🇪🇸 إسبانيا (es)</option>
+          <option value="gb">🇬🇧 بريطانيا (gb)</option>
+          <option value="us">🇺🇸 أمريكا (us)</option>
+          <option value="de">🇩🇪 ألمانيا (de)</option>
+          <option value="it">🇮🇹 إيطاليا (it)</option>
+          <option value="tr">🇹🇷 تركيا (tr)</option>
+        </select>
+        <button class="btn btn-secondary" type="button" onclick="fetchCountryChannels()">جلب القنوات</button>
+      </div>
+
+      <div id="fetchedChannelsBox" class="channels-scroll"></div>
 
       <div class="field-group">
         <label for="ovName">اسم القناة الدقيق (كما يظهر في التطبيق)</label>
@@ -544,6 +561,53 @@
       renderTiles();
     }
 
+    // ---- CHANNEL PICKER ----
+    async function fetchCountryChannels() {
+      const code = document.getElementById("pickCountry").value;
+      const box = document.getElementById("fetchedChannelsBox");
+      box.innerHTML = `<p class="hint">جاري جلب قنوات ${code}...</p>`;
+      try {
+        const r = await fetch(`https://iptv-org.github.io/iptv/countries/${code}.m3u`);
+        const text = await r.text();
+        const lines = text.split(/\r?\n/);
+        const items = [];
+        for (let i = 0; i < lines.length; i++) {
+          const line = lines[i].trim();
+          if (line.startsWith("#EXTINF")) {
+            const name = line.substring(line.lastIndexOf(",") + 1).trim();
+            const logoMatch = line.match(/tvg-logo="([^"]*)"/);
+            const logo = logoMatch ? logoMatch[1] : "";
+            if (name) items.push({ name, logo });
+          }
+        }
+        if (!items.length) {
+          box.innerHTML = `<p class="hint">ما لقيت حتى قناة.</p>`;
+          return;
+        }
+        box.innerHTML = items.map(ch => `
+          <div class="tile-item" style="margin-bottom:6px">
+            <div class="tile-left">
+              ${ch.logo ? `<img src="${ch.logo}" style="width:28px;height:28px;object-fit:contain;border-radius:6px;background:rgba(255,255,255,0.12)" onerror="this.style.display='none'">` : ""}
+              <span class="tile-title">${ch.name}</span>
+            </div>
+            <button class="btn btn-link btn-small" style="margin:0" type="button"
+              onclick='pickChannel(${JSON.stringify(ch.name)}, ${JSON.stringify(ch.logo)})'>اختيار</button>
+          </div>
+        `).join("");
+      } catch (e) {
+        box.innerHTML = `<p class="hint">فشل الجلب: ${e.message}</p>`;
+      }
+    }
+
+    function pickChannel(name, logo) {
+      document.getElementById("ovName").value = name;
+      document.getElementById("ovLogo").value = logo || "";
+      updatePreview("ovLogo", "prevOvLogo");
+      tempSources = [...(overrides[name]?.extra_sources || [])];
+      renderTempSources();
+      showStatus("msgOv", "تم اختيار: " + name + " — زيد الشعار أو السيرفر ثم اضغط حفظ", true);
+    }
+
     // ---- OVERRIDES UI ----
     function renderTempSources() {
       const box = document.getElementById("tempSourcesList");
@@ -574,7 +638,7 @@
       const name = document.getElementById("ovName").value.trim();
       const logo_url = document.getElementById("ovLogo").value.trim();
       if (!name) {
-        showStatus("msgOv", "اكتب اسم القناة الدقيق أولاً", false);
+        showStatus("msgOv", "اكتب أو اختر اسم القناة أولاً", false);
         return;
       }
       overrides[name] = {
@@ -597,7 +661,6 @@
       tempSources = [...(o.extra_sources || [])];
       updatePreview("ovLogo", "prevOvLogo");
       renderTempSources();
-      window.scrollTo({ top: document.getElementById("ovName").offsetTop - 30, behavior: "smooth" });
     }
 
     function deleteOverride(name) {
