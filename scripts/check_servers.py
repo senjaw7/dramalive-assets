@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """
-Server health checker.
-- Checks sports + Arab-country channels first (daily priority).
-- Working servers move to the front, dead ones move to the back.
-- A server is only deleted after 3 failed checks in a row.
-- 401/403 = "blocked" (may work for users), never deleted for that.
+Server health checker with persistent memory.
+- Checks sports + Arab-country channels first.
+- Working servers move to the front, dead ones to the back.
+- Fail counts live in state/server_state.json, so they survive
+  the daily catalog rebuild.
+- A server is deleted after 3 failed checks in a row.
+- 401/403 = "blocked", never deleted for that.
 """
 
 from __future__ import annotations
@@ -21,6 +23,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG_DIR = ROOT / "catalog"
+STATE_FILE = ROOT / "state" / "server_state.json"
 
 MAX_CHECKS = int(os.environ.get("MAX_CHECKS", "1500"))
 WORKERS = 20
@@ -34,6 +37,21 @@ ARAB_COUNTRIES = {
 }
 SPORT_WORDS = ("sport", "sports", "football", "soccer", "رياضة", "كورة")
 
+def load_state() -> dict[str, Any]:
+    if STATE_FILE.exists():
+        try:
+            return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {}
+
+def save_state(state: dict[str, Any]) -> None:
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(
+        json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
 def is_priority(country_id: str, channel: dict[str, Any]) -> bool:
     if country_id in ARAB_COUNTRIES:
         return True
@@ -41,7 +59,6 @@ def is_priority(country_id: str, channel: dict[str, Any]) -> bool:
     return any(w in text for w in SPORT_WORDS)
 
 def check_server(server: dict[str, Any]) -> str:
-    """Returns: ok / blocked / dead"""
     url = server.get("url", "")
     if not url.startswith(("http://", "https://")):
         return "dead"
@@ -73,9 +90,10 @@ def main() -> int:
         print("[ERROR] catalog/ not found", file=sys.stderr)
         return 1
 
+    state = load_state()
     files = [p for p in sorted(CATALOG_DIR.glob("*.json")) if p.name != "index.json"]
     catalog: dict[str, dict[str, Any]] = {}
-    jobs: list[tuple[dict[str, Any], dict[str, Any]]] = []  # (channel, server)
+    jobs: list[dict[str, Any]] = []
 
     for path in files:
         try:
@@ -86,43 +104,64 @@ def main() -> int:
         catalog[path.stem] = data
         for channel in data.get("channels", []):
             if is_priority(path.stem, channel):
-                for server in channel.get("servers", []):
-                    jobs.append((channel, server))
+                jobs.extend(channel.get("servers", []))
 
     jobs = jobs[:MAX_CHECKS]
     print(f"[CHECK] Checking {len(jobs)} priority server(s)...")
 
     results: dict[int, str] = {}
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futures = {pool.submit(check_server, srv): id(srv) for _, srv in jobs}
+        futures = {pool.submit(check_server, srv): id(srv) for srv in jobs}
         for future in as_completed(futures):
             results[futures[future]] = future.result()
 
     ok = blocked = dead = removed = 0
-    for _, server in jobs:
+    seen_urls: set[str] = set()
+
+    for server in jobs:
+        url = server.get("url", "")
+        seen_urls.add(url)
         status = results.get(id(server), "dead")
-        server["lastChecked"] = TODAY
+        entry = state.get(url, {"failCount": 0})
+
         if status == "ok":
-            server["status"] = "ok"
-            server["failCount"] = 0
+            entry = {"status": "ok", "failCount": 0, "lastChecked": TODAY}
             ok += 1
         elif status == "blocked":
-            server["status"] = "blocked"
+            entry = {"status": "blocked",
+                     "failCount": int(entry.get("failCount", 0)),
+                     "lastChecked": TODAY}
             blocked += 1
         else:
-            server["status"] = "dead"
-            server["failCount"] = int(server.get("failCount", 0)) + 1
+            entry = {"status": "dead",
+                     "failCount": int(entry.get("failCount", 0)) + 1,
+                     "lastChecked": TODAY}
             dead += 1
 
-    # Clean, reorder, relabel, write back
+        state[url] = entry
+        server["status"] = entry["status"]
+        server["failCount"] = entry["failCount"]
+        server["lastChecked"] = TODAY
+
+    # Forget state for URLs no longer checked/present in priority set
+    # only if they vanished from the whole catalog.
+    all_urls = {
+        srv.get("url", "")
+        for data in catalog.values()
+        for ch in data.get("channels", [])
+        for srv in ch.get("servers", [])
+    }
+    state = {u: e for u, e in state.items() if u in all_urls}
+
     index_countries = []
     for cid, data in sorted(catalog.items()):
         channels_out = []
         for channel in data.get("channels", []):
             servers = []
             for srv in channel.get("servers", []):
-                if (srv.get("status") == "dead"
-                        and int(srv.get("failCount", 0)) >= MAX_FAILS
+                entry = state.get(srv.get("url", ""), {})
+                if (entry.get("status") == "dead"
+                        and int(entry.get("failCount", 0)) >= MAX_FAILS
                         and not srv.get("manual")):
                     removed += 1
                     continue
@@ -151,6 +190,7 @@ def main() -> int:
     (CATALOG_DIR / "index.json").write_text(
         json.dumps({"countries": index_countries}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8")
+    save_state(state)
 
     print(f"[DONE] ok={ok} blocked={blocked} dead={dead} removed={removed}")
     return 0
