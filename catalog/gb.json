@@ -408,6 +408,21 @@
       ]
     },
     {
+      "id": "gb_bbc_earth_turkiye",
+      "name": "BBC Earth Turkiye",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "group": "Turkiye",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://one.st23.lol/hls/bbc/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "gb_bbc_earth_us",
       "name": "BBC Earth US",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
@@ -1846,7 +1861,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1924,7 +1939,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -3501,8 +3516,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -3610,7 +3625,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },

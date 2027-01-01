@@ -16,7 +16,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -33,8 +33,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -51,8 +51,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -70,7 +70,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -88,7 +88,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -106,7 +106,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -124,7 +124,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -142,7 +142,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -159,8 +159,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -178,7 +178,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -195,8 +195,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -214,7 +214,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -232,7 +232,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -249,8 +249,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -267,8 +267,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -286,7 +286,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -304,7 +304,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -322,7 +322,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -340,7 +340,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -358,7 +358,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -376,7 +376,7 @@
           "referrer": "https://odysee.com/",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -394,7 +394,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -412,7 +412,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -430,7 +430,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -448,7 +448,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -466,7 +466,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -482,9 +482,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "status": "dead",
+          "failCount": 1,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -502,7 +502,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -520,7 +520,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -538,7 +538,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -556,7 +556,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -574,7 +574,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -592,7 +592,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -610,7 +610,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -628,7 +628,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -646,7 +646,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -664,7 +664,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -682,7 +682,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -700,25 +700,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "iq_kurdistan_tv",
-      "name": "Kurdistan TV",
-      "logo": "https://i.imgur.com/mjQptpc.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "ok",
-          "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -736,7 +718,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -754,7 +736,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -772,7 +754,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -790,7 +772,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -808,7 +790,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -826,7 +808,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -844,7 +826,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -862,7 +844,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -880,7 +862,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -898,7 +880,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -915,8 +897,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -934,7 +916,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -952,7 +934,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -968,9 +950,9 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -988,7 +970,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1006,7 +988,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1024,7 +1006,25 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "iq_zagros_24",
+      "name": "Zagros 24",
+      "logo": "https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png",
+      "group": "Iraq",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1042,7 +1042,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     }

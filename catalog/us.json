@@ -3168,21 +3168,6 @@
       ]
     },
     {
-      "id": "us_axn_white_united_states_portugal",
-      "name": "AXN White (United States) Portugal",
-      "logo": "https://i.imgur.com/47IKxmt.png",
-      "group": "Portugal",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "us_axs_tv",
       "name": "AXS TV",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AXS_TV_logo.svg/960px-AXS_TV_logo.svg.png",
@@ -3541,7 +3526,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -3559,7 +3544,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -3591,8 +3576,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -5537,7 +5522,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -5555,7 +5540,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -9007,8 +8992,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -9546,6 +9531,21 @@
         {
           "label": "سيرفر 1 (1080p)",
           "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "us_espn_7_latin_america",
+      "name": "ESPN 7 Latin America",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png",
+      "group": "Bolivia",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://190.60.32.178:8178/play/a0hs/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""
@@ -10631,7 +10631,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -10649,7 +10649,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -11042,7 +11042,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -11060,7 +11060,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -11078,7 +11078,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -11996,7 +11996,22 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "us_hbo_united_states",
+      "name": "HBO (United States)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
         }
       ]
     },
@@ -15748,8 +15763,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -18032,7 +18047,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -19947,6 +19962,21 @@
       ]
     },
     {
+      "id": "us_paramount_with_showtime",
+      "name": "Paramount+ with Showtime",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "us_paranormal_state",
       "name": "Paranormal State",
       "logo": "https://i.imgur.com/NmxhvAE.png",
@@ -21610,7 +21640,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -21641,9 +21671,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "status": "dead",
+          "failCount": 1,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -25576,7 +25606,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -25594,7 +25624,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -26212,7 +26242,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -28532,7 +28562,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -28790,7 +28820,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -28808,7 +28838,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -28946,7 +28976,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -30389,7 +30419,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -30512,7 +30542,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },

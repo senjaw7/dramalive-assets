@@ -1964,9 +1964,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },

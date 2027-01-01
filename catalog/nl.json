@@ -903,21 +903,6 @@
       ]
     },
     {
-      "id": "nl_nickelodeon_netherlands_hd_1080i",
-      "name": "Nickelodeon (Netherlands) HD (1080i)",
-      "logo": "https://i.imgur.com/E84jnP8.png",
-      "group": "Belgium",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "nl_noos_tv",
       "name": "NOOS TV",
       "logo": "https://i.imgur.com/X8xLcpT.png",

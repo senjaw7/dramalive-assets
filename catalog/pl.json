@@ -423,21 +423,6 @@
       ]
     },
     {
-      "id": "pl_filmbox_one_nederland",
-      "name": "FILMBOX+ One Nederland",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
-      "group": "Netherlands",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://46.149.191.219:9100/play/a015",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "pl_filmbox_one_ukraine_baltics_450p",
       "name": "FILMBOX+ One Ukraine & Baltics (450p)",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
@@ -1038,21 +1023,6 @@
       ]
     },
     {
-      "id": "pl_polsat_games_hd",
-      "name": "Polsat Games HD",
-      "logo": "https://i.imgur.com/OSCrBvh.png",
-      "group": "Poland",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "pl_polsat_jimjam",
       "name": "Polsat JimJam",
       "logo": "https://i.imgur.com/GjppUlg.png",
@@ -1155,8 +1125,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1173,8 +1143,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1191,8 +1161,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1915,7 +1885,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },

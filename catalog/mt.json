@@ -85,7 +85,7 @@
       "servers": [
         {
           "label": "سيرفر 1 (720p)",
-          "url": "https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8",
+          "url": "http://stream.smashmalta.com:25461/smash/public/19",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -100,7 +100,7 @@
       "servers": [
         {
           "label": "سيرفر 1 (720p)",
-          "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8",
+          "url": "http://stream.smashmalta.com:25461/smash/public/20",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -115,13 +115,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (720p)",
-          "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8",
+          "url": "http://stream.smashmalta.com:25461/smash/public/29",
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     }

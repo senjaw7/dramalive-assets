@@ -390,8 +390,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },

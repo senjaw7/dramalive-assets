@@ -16,7 +16,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -34,7 +34,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -52,7 +52,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -70,7 +70,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -88,7 +88,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -106,7 +106,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -124,7 +124,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -142,7 +142,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -160,7 +160,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -177,8 +177,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -196,7 +196,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -214,7 +214,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -232,7 +232,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -250,7 +250,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -267,8 +267,8 @@
           "userAgent": "",
           "referrer": "https://player.castr.com",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -280,13 +280,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+          "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -304,7 +304,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -322,7 +322,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -334,13 +334,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8",
+          "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "blocked",
+          "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     }

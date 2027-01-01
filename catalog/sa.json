@@ -16,7 +16,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -34,7 +34,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -52,7 +52,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -70,7 +70,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -88,7 +88,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -100,13 +100,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -124,7 +124,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -135,14 +135,14 @@
       "group": "Saudi Arabia",
       "servers": [
         {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
-          "quality": "1080p",
+          "label": "سيرفر 1 (720p)",
+          "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
+          "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -160,7 +160,7 @@
           "referrer": "https://rotana.net/",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -178,7 +178,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -190,13 +190,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -214,7 +214,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -225,14 +225,14 @@
       "group": "Saudi Arabia",
       "servers": [
         {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
-          "quality": "1080p",
+          "label": "سيرفر 1 (720p)",
+          "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
+          "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -250,7 +250,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -267,8 +267,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -286,7 +286,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -304,7 +304,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -322,7 +322,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -340,7 +340,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -358,7 +358,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -376,7 +376,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -394,7 +394,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -411,8 +411,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -430,7 +430,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -442,13 +442,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
+          "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -466,7 +466,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -484,7 +484,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -502,7 +502,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -520,79 +520,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "sa_ksa_sports_1",
-      "name": "KSA Sports 1",
-      "logo": "https://i.imgur.com/ONKNOAp.png",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "sa_ksa_sports_2",
-      "name": "KSA Sports 2",
-      "logo": "https://i.imgur.com/v8ULLqg.png",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "sa_ksa_sports_3",
-      "name": "KSA Sports 3",
-      "logo": "https://i.imgur.com/BXfCvez.png",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "sa_ksa_sports_4",
-      "name": "KSA Sports 4",
-      "logo": "https://i.imgur.com/TNZEKP6.png",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -610,7 +538,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -628,7 +556,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -646,7 +574,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -664,7 +592,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -682,7 +610,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -700,7 +628,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -718,7 +646,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -736,7 +664,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -754,7 +682,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -772,7 +700,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -790,7 +718,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -808,7 +736,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -825,8 +753,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -844,7 +772,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -862,7 +790,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -880,7 +808,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -898,7 +826,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -916,7 +844,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -934,7 +862,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -952,7 +880,7 @@
           "referrer": "https://rotana.net/",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -970,7 +898,7 @@
           "referrer": "https://rotana.net/",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -987,8 +915,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1006,7 +934,7 @@
           "referrer": "https://rotana.net/",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1024,7 +952,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1042,7 +970,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1060,7 +988,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1072,13 +1000,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1096,7 +1024,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1108,13 +1036,13 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     }

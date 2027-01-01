@@ -48,21 +48,6 @@
       ]
     },
     {
-      "id": "vn_box_hits",
-      "name": "Box Hits",
-      "logo": "https://i.imgur.com/kL9ubfw.png",
-      "group": "Vietnam",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "http://antm.dynu.net:14285/rtp/232.84.1.10:8034",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "vn_ca_mau_tv",
       "name": "Ca Mau TV",
       "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau%20HD/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau.png",
@@ -378,21 +363,6 @@
       ]
     },
     {
-      "id": "vn_music_box_sd",
-      "name": "Music Box SD",
-      "logo": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
-      "group": "Vietnam",
-      "servers": [
-        {
-          "label": "سيرفر 1 (SD)",
-          "url": "http://antm.dynu.net:14285/rtp/232.84.3.144:9588",
-          "quality": "SD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "vn_nghe_an_tv",
       "name": "Nghe An TV",
       "logo": "https://i.imgur.com/d9YEEwC.png",
@@ -436,7 +406,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -454,7 +424,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },

@@ -76,7 +76,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -94,7 +94,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -287,6 +287,36 @@
         {
           "label": "سيرفر 1",
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "il_disney_channel_israel",
+      "name": "Disney Channel (Israel)",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/3840px-2022_Disney_Channel_logo.svg.png",
+      "group": "Israel",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "il_disney_junior_israel",
+      "name": "Disney Junior (Israel)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "group": "Israel",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
@@ -864,6 +894,36 @@
       ]
     },
     {
+      "id": "il_nick_jr_israel",
+      "name": "Nick Jr. (Israel)",
+      "logo": "https://i.imgur.com/KT4tdQs.png",
+      "group": "Israel",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "il_nickelodeon_israel",
+      "name": "Nickelodeon (Israel)",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "group": "Israel",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "il_now_14",
       "name": "Now 14",
       "logo": "https://i.imgur.com/Iq2Kb69.png",
@@ -1008,6 +1068,21 @@
           "label": "سيرفر 1 (720p)",
           "url": "https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8",
           "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "il_teennick",
+      "name": "TeenNick",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
+      "group": "Israel",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8",
+          "quality": "Auto",
           "userAgent": "",
           "referrer": ""
         }

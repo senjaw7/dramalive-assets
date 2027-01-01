@@ -179,9 +179,9 @@
           "quality": "480p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
+          "status": "blocked",
           "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },

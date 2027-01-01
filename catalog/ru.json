@@ -869,9 +869,9 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -1968,8 +1968,8 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2026-12-31"
+          "failCount": 2,
+          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -5379,6 +5379,24 @@
       ]
     },
     {
+      "id": "ru_setanta_sports_1",
+      "name": "Setanta Sports 1",
+      "logo": "https://i.imgur.com/8ANUZAu.png",
+      "group": "Russia",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://45.195.139.56:8000/playlist.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
+        }
+      ]
+    },
+    {
       "id": "ru_seven",
       "name": "Seven",
       "logo": "https://i.imgur.com/GpCwqUF.png",
@@ -5842,7 +5860,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2026-12-31"
+          "lastChecked": "2027-01-01"
         }
       ]
     },

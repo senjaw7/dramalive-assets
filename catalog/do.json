@@ -1773,6 +1773,21 @@
       ]
     },
     {
+      "id": "do_marla_vision",
+      "name": "Marla Vision",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "do_mega_cine_tv",
       "name": "Mega Cine TV",
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg",
@@ -2231,6 +2246,21 @@
         {
           "label": "سيرفر 1 (720p)",
           "url": "https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_red_social_codi_tv",
+      "name": "Red Social Codi TV",
+      "logo": "https://i.imgur.com/Yb4lhpG.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://stream.procalive.com/red-social-codi/index.m3u8",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -3266,6 +3296,21 @@
         {
           "label": "سيرفر 1 (1080p)",
           "url": "https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "do_tv_daja",
+      "name": "TV Daja",
+      "logo": "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png",
+      "group": "Dominican Republic",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://stream1.28tv.online/DajaTVCanal48/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""
