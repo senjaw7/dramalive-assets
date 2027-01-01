@@ -75,24 +75,6 @@
       ]
     },
     {
-      "id": "ma_al_maghribia",
-      "name": "Al Maghribia",
-      "logo": "https://i.imgur.com/7GaahYh.png",
-      "group": "Morocco",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://185.9.2.18/chid_205/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "ma_arryadia",
       "name": "Arryadia",
       "logo": "https://i.imgur.com/XjzK3gZ.png",

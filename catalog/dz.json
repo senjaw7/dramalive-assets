@@ -57,42 +57,6 @@
       ]
     },
     {
-      "id": "dz_el_heddaf_tv",
-      "name": "El-Heddaf TV",
-      "logo": "https://i.imgur.com/cDkIDIA.png",
-      "group": "Algeria",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "dz_elwatania_tv_1080i",
-      "name": "Elwatania TV (1080i)",
-      "logo": "https://i.imgur.com/NKR8WFq.png",
-      "group": "Algeria",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "dz_tv2_algeria",
       "name": "TV2 (Algeria)",
       "logo": "https://i.imgur.com/VEb631f.png",

@@ -815,7 +815,7 @@
     {
       "id": "ca_ici_radio_canada_tele_cbaft_dt",
       "name": "Ici Radio-Canada Tele CBAFT-DT",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png",
       "group": "Canada",
       "servers": [
         {
@@ -845,7 +845,7 @@
     {
       "id": "ca_ici_radio_canada_tele_cbkft_dt",
       "name": "Ici Radio-Canada Tele CBKFT-DT",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ICI_Saskatchewan_logo_2018.svg/960px-ICI_Saskatchewan_logo_2018.svg.png",
       "group": "Canada",
       "servers": [
         {
@@ -920,7 +920,7 @@
     {
       "id": "ca_ici_radio_canada_tele_cbwft_dt",
       "name": "Ici Radio-Canada Tele CBWFT-DT",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/960px-ICI_Manitoba_logo_2018.svg.png",
       "group": "Canada",
       "servers": [
         {
@@ -1430,7 +1430,7 @@
     {
       "id": "ca_ntv_canada",
       "name": "NTV (Canada)",
-      "logo": "https://i.imgur.com/KQtQg5y.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG",
       "group": "Canada",
       "servers": [
         {

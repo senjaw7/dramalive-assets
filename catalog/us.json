@@ -558,21 +558,6 @@
       ]
     },
     {
-      "id": "us_abc",
-      "name": "ABC",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
-      "group": "United States",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "us_abc_kaal",
       "name": "ABC KAAL",
       "logo": "https://i.imgur.com/pvXZ8DX.png",
@@ -605,7 +590,7 @@
     {
       "id": "us_abc_kero_tv",
       "name": "ABC KERO-TV",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "logo": "https://i.imgur.com/CMANZWk.png",
       "group": "United States",
       "servers": [
         {
@@ -665,7 +650,7 @@
     {
       "id": "us_abc_kivi_tv",
       "name": "ABC KIVI-TV",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/KIVI-TV_Idaho_News_6_logo.png",
       "group": "United States",
       "servers": [
         {
@@ -680,7 +665,7 @@
     {
       "id": "us_abc_kmgh_tv",
       "name": "ABC KMGH-TV",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "logo": "https://i.imgur.com/MWvoICD.png",
       "group": "United States",
       "servers": [
         {
@@ -1040,7 +1025,7 @@
     {
       "id": "us_abc_wmar_tv",
       "name": "ABC WMAR-TV",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/db/2_ABC_WMAR_Baltimore.png",
       "group": "United States",
       "servers": [
         {
@@ -1055,7 +1040,7 @@
     {
       "id": "us_abc_wsb_tv",
       "name": "ABC WSB-TV",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/WSB-TV_2_logo.png",
       "group": "United States",
       "servers": [
         {
@@ -1085,7 +1070,7 @@
     {
       "id": "us_abc_wtvq_dt",
       "name": "ABC WTVQ-DT",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "logo": "https://i.imgur.com/XIoBeja.png",
       "group": "United States",
       "servers": [
         {
@@ -1130,7 +1115,7 @@
     {
       "id": "us_abc_wwsb",
       "name": "ABC WWSB",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "logo": "https://i.imgur.com/C6WKJwu.png",
       "group": "United States",
       "servers": [
         {
@@ -3564,24 +3549,6 @@
       ]
     },
     {
-      "id": "us_bek_sports_west",
-      "name": "BEK Sports West",
-      "logo": "https://i.imgur.com/1l3t5jd.png",
-      "group": "United States",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "us_bellator_mma",
       "name": "Bellator MMA",
       "logo": "https://i.imgur.com/VBKoLHk.png",
@@ -5151,7 +5118,7 @@
     {
       "id": "us_cbs_kiro_tv",
       "name": "CBS KIRO-TV",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "logo": "https://i.imgur.com/suvT0TN.png",
       "group": "United States",
       "servers": [
         {
@@ -5196,7 +5163,7 @@
     {
       "id": "us_cbs_kold_tv",
       "name": "CBS KOLD-TV",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/KOLD-TV_logo.svg/1920px-KOLD-TV_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "group": "United States",
       "servers": [
         {
@@ -5271,7 +5238,7 @@
     {
       "id": "us_cbs_kwtv_dt",
       "name": "CBS KWTV-DT",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/KWTV_9_logo_2010.svg/960px-KWTV_9_logo_2010.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "group": "United States",
       "servers": [
         {
@@ -5577,7 +5544,7 @@
     {
       "id": "us_cbs_wdbj",
       "name": "CBS WDBJ",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/WDBJ_%282012%29.svg/1920px-WDBJ_%282012%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "group": "United States",
       "servers": [
         {
@@ -5607,7 +5574,7 @@
     {
       "id": "us_cbs_wfsb",
       "name": "CBS WFSB",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/WFSB_3D_logo.svg/960px-WFSB_3D_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "group": "United States",
       "servers": [
         {
@@ -5622,7 +5589,7 @@
     {
       "id": "us_cbs_whio_tv",
       "name": "CBS WHIO-TV",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/WHIO_7_%282013%29.svg/1920px-WHIO_7_%282013%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "group": "United States",
       "servers": [
         {
@@ -8277,7 +8244,7 @@
     {
       "id": "us_detective_conan",
       "name": "Detective Conan",
-      "logo": "https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512",
+      "logo": "https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG.png?w=512",
       "group": "Spain",
       "servers": [
         {
@@ -8976,24 +8943,6 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "us_dsports",
-      "name": "DSports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
-      "group": "Argentina",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -10425,7 +10374,7 @@
     {
       "id": "us_fox_kmsp_tv",
       "name": "Fox KMSP-TV",
-      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "logo": "https://i.imgur.com/HCfd9BV.png",
       "group": "United States",
       "servers": [
         {
@@ -10455,7 +10404,7 @@
     {
       "id": "us_fox_kriv",
       "name": "Fox KRIV",
-      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "logo": "https://i.imgur.com/AZ8MWRp.jpg",
       "group": "United States",
       "servers": [
         {
@@ -10656,7 +10605,7 @@
     {
       "id": "us_fox_waga_tv",
       "name": "Fox WAGA-TV",
-      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "logo": "https://i.imgur.com/DcZoeGw.jpg",
       "group": "United States",
       "servers": [
         {
@@ -10836,7 +10785,7 @@
     {
       "id": "us_fox_wnyw",
       "name": "Fox WNYW",
-      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "logo": "https://i.imgur.com/zZd9Tkt.png",
       "group": "United States",
       "servers": [
         {
@@ -10866,7 +10815,7 @@
     {
       "id": "us_fox_wttg",
       "name": "Fox WTTG",
-      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "logo": "https://i.imgur.com/ktLKla7.png",
       "group": "United States",
       "servers": [
         {
@@ -11130,7 +11079,7 @@
     {
       "id": "us_fx_united_states",
       "name": "FX (United States)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+      "logo": "https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9093579/138c80c6dc73af87744353ee32f2fd18/284x160-Q75_138c80c6dc73af87744353ee32f2fd18.png",
       "group": "United States",
       "servers": [
         {
@@ -12918,7 +12867,7 @@
     {
       "id": "us_iholyfield_tv_whps_cd_614p",
       "name": "iHolyfield TV WHPS-CD (614p)",
-      "logo": "https://i.imgur.com/GBeBWNR.png",
+      "logo": "https://i.imgur.com/KW1iQ5W.png",
       "group": "United States",
       "servers": [
         {
@@ -15751,24 +15700,6 @@
       ]
     },
     {
-      "id": "us_marquee_sports_network",
-      "name": "Marquee Sports Network",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png",
-      "group": "United States",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "us_married_with_children",
       "name": "Married with Children",
       "logo": "https://i.imgur.com/L9Epmtf.png",
@@ -18054,7 +17985,7 @@
     {
       "id": "us_nbc_wbts_cd",
       "name": "NBC WBTS-CD",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/WBTS-LD_NBC_10_Boston_logo.png/960px-WBTS-LD_NBC_10_Boston_logo.png",
       "group": "United States",
       "servers": [
         {
@@ -18069,7 +18000,7 @@
     {
       "id": "us_nbc_wgba_tv",
       "name": "NBC WGBA-TV",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://i.imgur.com/bzgfmRL.png",
       "group": "United States",
       "servers": [
         {
@@ -18099,7 +18030,7 @@
     {
       "id": "us_nbc_wjar",
       "name": "NBC WJAR",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/WJAR_LOGO_NBC10_Solid_Calls_vert_blu.png/960px-WJAR_LOGO_NBC10_Solid_Calls_vert_blu.png",
       "group": "United States",
       "servers": [
         {
@@ -18114,7 +18045,7 @@
     {
       "id": "us_nbc_wkyc",
       "name": "NBC WKYC",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://i.imgur.com/zsZrW2K.png",
       "group": "United States",
       "servers": [
         {
@@ -18129,7 +18060,7 @@
     {
       "id": "us_nbc_wmaq_tv",
       "name": "NBC WMAQ-TV",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://i.imgur.com/wblxisu.png",
       "group": "United States",
       "servers": [
         {
@@ -18219,7 +18150,7 @@
     {
       "id": "us_nbc_wpxi",
       "name": "NBC WPXI",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://i.imgur.com/MNSBpDW.png",
       "group": "United States",
       "servers": [
         {
@@ -18249,7 +18180,7 @@
     {
       "id": "us_nbc_wtmj_tv",
       "name": "NBC WTMJ-TV",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://i.imgur.com/HC85eBq.png",
       "group": "United States",
       "servers": [
         {
@@ -18279,7 +18210,7 @@
     {
       "id": "us_nbc_wvit",
       "name": "NBC WVIT",
-      "logo": "https://i.imgur.com/nxY84W5.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/WVIT_Logo_2017.svg/960px-WVIT_Logo_2017.svg.png",
       "group": "United States",
       "servers": [
         {
@@ -20174,7 +20105,7 @@
     {
       "id": "us_pbs_kcet",
       "name": "PBS KCET",
-      "logo": "https://i.imgur.com/8c8isLj.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/KCET_2021_logo.svg/960px-KCET_2021_logo.svg.png",
       "group": "United States",
       "servers": [
         {
@@ -20189,7 +20120,7 @@
     {
       "id": "us_pbs_kets",
       "name": "PBS KETS",
-      "logo": "https://i.imgur.com/8c8isLj.png",
+      "logo": "https://i.imgur.com/dNBZLtD.png",
       "group": "United States",
       "servers": [
         {
@@ -20204,7 +20135,7 @@
     {
       "id": "us_pbs_khet",
       "name": "PBS KHET",
-      "logo": "https://i.imgur.com/8c8isLj.png",
+      "logo": "https://i.imgur.com/O5uOeQh.png",
       "group": "United States",
       "servers": [
         {
@@ -20309,7 +20240,7 @@
     {
       "id": "us_pbs_kmos_tv",
       "name": "PBS KMOS-TV",
-      "logo": "https://i.imgur.com/8c8isLj.png",
+      "logo": "https://i.imgur.com/2W1XVCO.png",
       "group": "United States",
       "servers": [
         {
@@ -20414,7 +20345,7 @@
     {
       "id": "us_pbs_wedq",
       "name": "PBS WEDQ",
-      "logo": "https://i.imgur.com/8c8isLj.png",
+      "logo": "https://i.imgur.com/FfEebzW.png",
       "group": "United States",
       "servers": [
         {
@@ -20429,7 +20360,7 @@
     {
       "id": "us_pbs_wjxt",
       "name": "PBS WJXT",
-      "logo": "https://i.imgur.com/8c8isLj.png",
+      "logo": "https://i.imgur.com/mrWo0P1.png",
       "group": "United States",
       "servers": [
         {
@@ -21672,7 +21603,7 @@
           "userAgent": "",
           "referrer": "",
           "status": "dead",
-          "failCount": 1,
+          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -23666,6 +23597,21 @@
         {
           "label": "سيرفر 1 (720p)",
           "url": "https://dt9mwqwe98q7o.cloudfront.net/master.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "us_rainport",
+      "name": "RAINPORT",
+      "logo": "https://r7ai.xyz/rainport/tv/logo.png",
+      "group": "International",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "https://r7ai.xyz/rainport/live.m3u8",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -27964,15 +27910,15 @@
       ]
     },
     {
-      "id": "us_tnt_united_states",
-      "name": "TNT (United States)",
+      "id": "us_tnt_united_states_480i",
+      "name": "TNT (United States) (480i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "group": "United States",
       "servers": [
         {
-          "label": "سيرفر 1 (720p)",
-          "url": "http://212.5.144.156/tnt/index.m3u8",
-          "quality": "720p",
+          "label": "سيرفر 1",
+          "url": "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8",
+          "quality": "Auto",
           "userAgent": "",
           "referrer": ""
         }
@@ -29133,7 +29079,7 @@
     {
       "id": "us_unimas_kftr_dt",
       "name": "UniMas KFTR-DT",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
+      "logo": "https://i.imgur.com/e3Z2wzG.png",
       "group": "United States",
       "servers": [
         {
@@ -29298,7 +29244,7 @@
     {
       "id": "us_univision_kmex_dt",
       "name": "Univision KMEX-DT",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
+      "logo": "https://i.imgur.com/D65iNay.png",
       "group": "United States",
       "servers": [
         {
@@ -30385,21 +30331,6 @@
           "label": "سيرفر 1 (1080p)",
           "url": "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8",
           "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "us_willow",
-      "name": "Willow",
-      "logo": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
-      "group": "United States",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8",
-          "quality": "720p",
           "userAgent": "",
           "referrer": ""
         }

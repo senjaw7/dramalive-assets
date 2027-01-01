@@ -365,7 +365,7 @@
     {
       "id": "cr_futv",
       "name": "FUTV",
-      "logo": "https://i.imgur.com/f8BkLql.png",
+      "logo": "https://premium.futvcr.com/assets/img/logo-premium.png",
       "group": "Costa Rica",
       "servers": [
         {
@@ -494,24 +494,6 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "cr_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_costa_rica_radio_turrialba_tv_sports",
-      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Costa Rica\",Radio Turrialba TV Sports",
-      "logo": "https://i.imgur.com/2ZcUXbE.png",
-      "group": "Costa Rica",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://live-stream.iblups.com/live/a5ae024a1bbc4a05a68debbc9d379db6bb6a6da3.m3u8",
-          "quality": "720p",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "referrer": "https://iblups.com/",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -713,7 +695,7 @@
     {
       "id": "cr_super_cable",
       "name": "Super Cable",
-      "logo": "https://i.imgur.com/KYtJp8F.png",
+      "logo": "https://i.postimg.cc/PJ46GHTH/SC.jpg",
       "group": "Costa Rica",
       "servers": [
         {

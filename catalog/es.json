@@ -3129,6 +3129,81 @@
       ]
     },
     {
+      "id": "es_rtve_cocina",
+      "name": "RTVE Cocina",
+      "logo": "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_rtve_la_moderna",
+      "name": "RTVE La Moderna",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_rtve_la_promesa",
+      "name": "RTVE La Promesa",
+      "logo": "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_rtve_saber_y_ganar",
+      "name": "RTVE Saber y Ganar",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "es_rtve_somos_cine",
+      "name": "RTVE Somos Cine",
+      "logo": "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png",
+      "group": "Spain",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "es_sal_television_cadiz",
       "name": "Sal Television Cadiz",
       "logo": "https://i.imgur.com/7ewYJ4Y.jpg",

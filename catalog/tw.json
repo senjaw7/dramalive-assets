@@ -535,24 +535,6 @@
       ]
     },
     {
-      "id": "tw_videoland_sports",
-      "name": "Videoland Sports",
-      "logo": "https://i.imgur.com/9FCjq5E.png",
-      "group": "Taiwan",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "tw_wxtv",
       "name": "WXTV",
       "logo": "https://i.imgur.com/s8tiTeb.png",

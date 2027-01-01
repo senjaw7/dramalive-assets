@@ -255,24 +255,6 @@
       ]
     },
     {
-      "id": "sa_alwesam_tv",
-      "name": "Alwesam TV",
-      "logo": "https://i.imgur.com/rtqVAxf.png",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://stream.addresses-sat.com/Alwesam/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "sa_asharq_discovery",
       "name": "Asharq Discovery",
       "logo": "https://i.imgur.com/Czxi7yk.png",
@@ -394,24 +376,6 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "sa_dr_pal_tv",
-      "name": "Dr Pal TV",
-      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://stream.cisk.tech/drpal/index.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -741,24 +705,6 @@
       ]
     },
     {
-      "id": "sa_nidae_alislam_radio",
-      "name": "Nidae AlIslam Radio",
-      "logo": "https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "sa_panorama_fm",
       "name": "Panorama FM",
       "logo": "https://i.imgur.com/JkDD3bK.png",
@@ -898,24 +844,6 @@
           "referrer": "https://rotana.net/",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "sa_rotana_fm_ksa",
-      "name": "Rotana FM KSA",
-      "logo": "https://rotanaradios.com/wp-content/uploads/2024/10/Asset-4.png",
-      "group": "Saudi Arabia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "rtmp://live.restream.io/pull/play_320121_94512612fd0e084bd284",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]

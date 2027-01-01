@@ -35,7 +35,7 @@
     {
       "id": "ar_a24",
       "name": "A24",
-      "logo": "https://i.imgur.com/LnXQkIU.png",
+      "logo": "https://i.ibb.co/TxJWSBds/A24-2025-svg.png",
       "group": "Argentina",
       "servers": [
         {
@@ -1667,24 +1667,6 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ar_fox_sports_hd",
-      "name": "Fox Sports HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
-      "group": "Argentina",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
         }
       ]
     },

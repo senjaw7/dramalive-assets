@@ -1139,8 +1139,8 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
+          "status": "dead",
+          "failCount": 1,
           "lastChecked": "2027-01-01"
         }
       ]

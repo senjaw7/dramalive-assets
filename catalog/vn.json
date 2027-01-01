@@ -395,7 +395,7 @@
     {
       "id": "vn_on_sports_hd",
       "name": "ON Sports HD",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png",
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports%20HD.png",
       "group": "Vietnam",
       "servers": [
         {
@@ -404,7 +404,7 @@
           "quality": "HD",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
+          "status": "blocked",
           "failCount": 0,
           "lastChecked": "2027-01-01"
         }
@@ -422,7 +422,7 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
+          "status": "blocked",
           "failCount": 0,
           "lastChecked": "2027-01-01"
         }

@@ -228,24 +228,6 @@
       ]
     },
     {
-      "id": "al_rtsh_sport",
-      "name": "RTSH Sport",
-      "logo": "https://i.imgur.com/J6NKXyJ.png",
-      "group": "Albania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://178.33.11.6:8696/live/rtshsport/playlist.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "al_syri",
       "name": "Syri",
       "logo": "https://i.imgur.com/EEHyKdL.jpeg",

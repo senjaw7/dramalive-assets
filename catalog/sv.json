@@ -18,24 +18,6 @@
       ]
     },
     {
-      "id": "sv_awapa_sports_tv",
-      "name": "Awapa Sports TV",
-      "logo": "https://i.imgur.com/MNw5cJH.jpg",
-      "group": "El Salvador",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "sv_canal_10_el_salvador",
       "name": "Canal 10 (El Salvador)",
       "logo": "https://i.imgur.com/y2ppMnY.png",

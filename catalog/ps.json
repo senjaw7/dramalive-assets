@@ -57,24 +57,6 @@
       ]
     },
     {
-      "id": "ps_fajer_tv_1",
-      "name": "Fajer TV 1",
-      "logo": "https://i.imgur.com/1xERxmB.png",
-      "group": "Palestine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://balance.footballii.ir/hls2/ozfest.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "ps_falastini_tv",
       "name": "Falastini TV",
       "logo": "https://i.imgur.com/6B3Cims.png",
@@ -196,24 +178,6 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "ps_nablus_tv",
-      "name": "Nablus TV",
-      "logo": "https://i.imgur.com/GoLhaDK.png",
-      "group": "Palestine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "http://htvmada.mada.ps:8888/nabluslive/index.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]

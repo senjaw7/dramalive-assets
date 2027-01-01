@@ -3557,8 +3557,8 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 2,
+          "status": "ok",
+          "failCount": 0,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -3575,7 +3575,7 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
+          "status": "blocked",
           "failCount": 1,
           "lastChecked": "2027-01-01"
         }
@@ -3593,7 +3593,7 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
+          "status": "blocked",
           "failCount": 1,
           "lastChecked": "2027-01-01"
         }
@@ -3611,8 +3611,8 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 2,
+          "status": "ok",
+          "failCount": 0,
           "lastChecked": "2027-01-01"
         }
       ]

@@ -237,24 +237,6 @@
       ]
     },
     {
-      "id": "jo_melody_fm",
-      "name": "Melody FM",
-      "logo": "https://i.imgur.com/J8omcNz.png",
-      "group": "Jordan",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "jo_radio_fann_jordan_studio",
       "name": "Radio Fann Jordan Studio",
       "logo": "https://cdn-profiles.tunein.com/s142626/images/logod.jpg",

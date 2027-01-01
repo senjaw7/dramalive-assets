@@ -228,42 +228,6 @@
       ]
     },
     {
-      "id": "pt_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_portugal_sport_tv6",
-      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Portugal\",Sport TV6",
-      "logo": "https://i.imgur.com/qmlQkyI.png",
-      "group": "Portugal",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://zntx.dyndns.org:8085/hls/stv6.m3u8",
-          "quality": "Auto",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "pt_like_gecko_chrome_149_0_0_0_safari_537_36_group_title_portugal_sport_tv7",
-      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Portugal\",Sport TV7",
-      "logo": "https://i.imgur.com/2HmCAm5.png",
-      "group": "Portugal",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://zntx.dyndns.org:8085/hls/stv7.m3u8",
-          "quality": "Auto",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "pt_mana_church_online",
       "name": "Mana Church Online",
       "logo": "https://i.imgur.com/FRDJSim.png",

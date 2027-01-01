@@ -1113,60 +1113,6 @@
       ]
     },
     {
-      "id": "pl_polsat_sport_1",
-      "name": "Polsat Sport 1",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Polsat_Sport_1_2024.svg/500px-Polsat_Sport_1_2024.svg.png",
-      "group": "Poland",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://57.128.210.196:8080/193/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "pl_polsat_sport_2",
-      "name": "Polsat Sport 2",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Polsat_Sport_2_2024.svg/500px-Polsat_Sport_2_2024.svg.png",
-      "group": "Poland",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://57.128.210.196:8080/195/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "pl_polsat_sport_3",
-      "name": "Polsat Sport 3",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Polsat_Sport_3_2024.svg/500px-Polsat_Sport_3_2024.svg.png",
-      "group": "Poland",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://57.128.210.196:8080/192/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "pl_polsat_viasat_history",
       "name": "Polsat Viasat History",
       "logo": "https://i.imgur.com/X16UGUf.png",

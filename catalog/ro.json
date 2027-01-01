@@ -752,8 +752,8 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
+          "status": "dead",
+          "failCount": 1,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -788,8 +788,8 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
+          "status": "dead",
+          "failCount": 1,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -824,8 +824,8 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
+          "status": "dead",
+          "failCount": 1,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -860,8 +860,8 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
+          "status": "dead",
+          "failCount": 1,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -2321,7 +2321,7 @@
       "servers": [
         {
           "label": "سيرفر 1 (576p)",
-          "url": "http://novapress.ro:2022/live/nova/playlist.m3u8",
+          "url": "https://xpander.ro:2026/live/nova/playlist.m3u8",
           "quality": "576p",
           "userAgent": "",
           "referrer": ""

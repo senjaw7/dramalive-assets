@@ -122,8 +122,8 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 2,
+          "status": "ok",
+          "failCount": 0,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -255,24 +255,6 @@
       ]
     },
     {
-      "id": "lb_nabaa_tv",
-      "name": "Nabaa TV",
-      "logo": "https://i.imgur.com/p8eRgSs.png",
-      "group": "Lebanon",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "http://31.14.40.237:1935/live/Nabaa/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "lb_nbn",
       "name": "NBN",
       "logo": "https://i.imgur.com/EefFcIk.png",
@@ -381,24 +363,6 @@
       ]
     },
     {
-      "id": "lb_noursat_english",
-      "name": "Noursat English",
-      "logo": "https://i.imgur.com/RC5Kw82.png",
-      "group": "Lebanon",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "lb_one_tv",
       "name": "One TV",
       "logo": "https://i.imgur.com/O4DuR9G.png",
@@ -471,24 +435,6 @@
       ]
     },
     {
-      "id": "lb_red_tv_lebanon",
-      "name": "Red TV Lebanon",
-      "logo": "https://i.imgur.com/bWwY885.png",
-      "group": "Lebanon",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "lb_senses_tv",
       "name": "Senses TV",
       "logo": "https://i.imgur.com/hnTx8eK.png",
@@ -554,8 +500,8 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
+          "status": "dead",
+          "failCount": 1,
           "lastChecked": "2027-01-01"
         }
       ]

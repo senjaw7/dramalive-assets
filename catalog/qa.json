@@ -176,8 +176,8 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 2,
+          "status": "ok",
+          "failCount": 0,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -250,24 +250,6 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "qa_libya_al_ahrar_tv",
-      "name": "Libya Al Ahrar TV",
-      "logo": "https://i.imgur.com/xkQKVGi.png",
-      "group": "Libya",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "https://player.castr.com",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]

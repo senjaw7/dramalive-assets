@@ -63,24 +63,6 @@
       ]
     },
     {
-      "id": "mo_tdm_sports",
-      "name": "TDM Sports",
-      "logo": "https://i.imgur.com/AsWLf8S.png",
-      "group": "Macao",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "mo_tdm_macau_satellite",
       "name": "TDM-Macau Satellite",
       "logo": "https://i.imgur.com/iIfZsD6.png",

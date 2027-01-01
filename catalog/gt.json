@@ -618,24 +618,6 @@
       ]
     },
     {
-      "id": "gt_multivision_sports",
-      "name": "Multivision Sports",
-      "logo": "https://i.imgur.com/wLjSSo2.jpg",
-      "group": "Guatemala",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "gt_nim_tv",
       "name": "Nim TV",
       "logo": "https://i.imgur.com/mBNOSzl.png",

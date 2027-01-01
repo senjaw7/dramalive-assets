@@ -245,7 +245,7 @@
     {
       "id": "in_aaj_tak_hd",
       "name": "Aaj Tak HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK_HD/images/LOGO_HD/image.png",
       "group": "India",
       "servers": [
         {
@@ -995,7 +995,7 @@
     {
       "id": "in_animal_planet_india_hd",
       "name": "Animal Planet (India) HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png",
+      "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnimalPlanetHD_Transparent_d36c0ee3-3e3f-4e0c-b3b2-23bfb3c3c2b0.png",
       "group": "India",
       "servers": [
         {
@@ -1145,7 +1145,7 @@
     {
       "id": "in_asianet_hd",
       "name": "Asianet HD",
-      "logo": "https://i.imgur.com/Wv7MOzg.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_HD/images/LOGO_HD/image.png",
       "group": "India",
       "servers": [
         {
@@ -1175,7 +1175,7 @@
     {
       "id": "in_asianet_news",
       "name": "Asianet News",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_NEWS/images/LOGO_HD/image.png",
+      "logo": "https://i.postimg.cc/8PpPrn4Z/asianetnews.jpg",
       "group": "India",
       "servers": [
         {
@@ -2037,7 +2037,7 @@
     {
       "id": "in_cnews_bharat",
       "name": "Cnews Bharat",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/C_News_Bharat.png",
+      "logo": "https://raw.githubusercontent.com/satish-kumar07/iptv-channel-logos/refs/heads/main/Cnews%20Bharat.png",
       "group": "India",
       "servers": [
         {
@@ -2127,7 +2127,7 @@
     {
       "id": "in_colors_marathi_hd",
       "name": "Colors Marathi HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_MARATHI/images/LOGO_HD/image.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_MARATHI_HD/images/LOGO_HD/image.png",
       "group": "India",
       "servers": [
         {
@@ -2187,7 +2187,7 @@
     {
       "id": "in_colors_tamil_hd",
       "name": "Colors Tamil HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL/images/LOGO_HD/image.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL_HD/images/LOGO_HD/image.png",
       "group": "India",
       "servers": [
         {
@@ -2655,7 +2655,7 @@
     {
       "id": "in_dd_sports_hd",
       "name": "DD Sports HD",
-      "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png",
       "group": "India",
       "servers": [
         {
@@ -2673,7 +2673,7 @@
     {
       "id": "in_dd_tamil_hd",
       "name": "DD Tamil HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TAMIL/images/LOGO_HD/image.png",
+      "logo": "https://dtil.tmsimg.com/assets/s142797_ld_h15_aa.png?lock=720x540",
       "group": "India",
       "servers": [
         {
@@ -3273,7 +3273,7 @@
     {
       "id": "in_etv_cinema_hd",
       "name": "ETV Cinema HD",
-      "logo": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV-cinema-HD-Logo_2000_X_1125_Transpharent.png",
       "group": "India",
       "servers": [
         {
@@ -3378,7 +3378,7 @@
     {
       "id": "in_etv_plus_hd",
       "name": "ETV Plus HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_PLUS/images/LOGO_HD/image.png",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV-plus-HD-Logo_2000_X_1125_Transpharent.png",
       "group": "India",
       "servers": [
         {
@@ -5328,7 +5328,7 @@
     {
       "id": "in_like_gecko_chrome_147_0_0_0_safari_537_36_group_title_india_dd_national_hd",
       "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"India\",DD National HD",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_NATIONAL_HD/images/LOGO_HD/LOGO_HD_image.png",
       "group": "India",
       "servers": [
         {
@@ -5778,7 +5778,7 @@
     {
       "id": "in_like_gecko_chrome_147_0_0_0_safari_537_36_group_title_india_mazhavil_manorama_hd",
       "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"India\",Mazhavil Manorama HD",
-      "logo": "https://i.imgur.com/fjgzW20.png",
+      "logo": "https://dtil.tmsimg.com/assets/s147769_ld_h15_aa.png?lock=720x540",
       "group": "India",
       "servers": [
         {
@@ -6138,7 +6138,7 @@
     {
       "id": "in_like_gecko_chrome_147_0_0_0_safari_537_36_group_title_india_safari_tv",
       "name": "like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"India\",Safari TV",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAFARI_TV/images/LOGO_HD/image.png",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/3c2e9882d1f4b1e5a93bf9194fdd21ec.png",
       "group": "India",
       "servers": [
         {
@@ -6843,7 +6843,7 @@
     {
       "id": "in_media_one",
       "name": "Media One",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MEDIA_ONE/images/LOGO_HD/image.png",
+      "logo": "https://i.postimg.cc/hvvjrVtR/Media_one.png",
       "group": "India",
       "servers": [
         {
@@ -7083,7 +7083,7 @@
     {
       "id": "in_movies_now_hd",
       "name": "Movies Now HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png",
+      "logo": "https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540",
       "group": "India",
       "servers": [
         {
@@ -7608,7 +7608,7 @@
     {
       "id": "in_news_malayalam_24x7",
       "name": "News Malayalam 24x7",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7/images/LOGO_HD/image.png",
+      "logo": "https://i.postimg.cc/5tYt2Yg1/channels4_profile_(4).jpg",
       "group": "India",
       "servers": [
         {
@@ -7863,7 +7863,7 @@
     {
       "id": "in_news18_kerala",
       "name": "News18 Kerala",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png",
+      "logo": "https://i.postimg.cc/XqPvDXrG/News18_Kerala.png",
       "group": "India",
       "servers": [
         {
@@ -9183,7 +9183,7 @@
     {
       "id": "in_raj_news_malayalam",
       "name": "Raj News Malayalam",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_MALAYALAM/images/LOGO_HD/image.png",
+      "logo": "https://i.postimg.cc/rFvm1067/Raj_News_Malayalam.png",
       "group": "India",
       "servers": [
         {
@@ -10383,7 +10383,7 @@
     {
       "id": "in_star_jalsha_hd",
       "name": "Star Jalsha HD",
-      "logo": "https://i.imgur.com/IlufzR5.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_JALSHA_HD/images/LOGO_HD/LOGO_HD_image.png",
       "group": "Bangladesh",
       "servers": [
         {
@@ -10398,7 +10398,7 @@
     {
       "id": "in_star_maa_hd",
       "name": "Star Maa HD",
-      "logo": "https://i.imgur.com/5c9PVS0.png",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MAA_HD/images/LOGO_HD/image.png",
       "group": "India",
       "servers": [
         {
@@ -10428,7 +10428,7 @@
     {
       "id": "in_star_pravah_hd",
       "name": "Star Pravah HD",
-      "logo": "https://i.imgur.com/ZT0u7AK.png",
+      "logo": "https://dtil.tmsimg.com/assets/s143834_ld_h15_aa.png?lock=720x540",
       "group": "India",
       "servers": [
         {
@@ -10461,7 +10461,7 @@
     {
       "id": "in_star_vijay_uk_396p",
       "name": "Star Vijay UK (396p)",
-      "logo": "https://i.imgur.com/dZtJHAe.png",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/iuxvzu.png",
       "group": "United Kingdom",
       "servers": [
         {
@@ -11271,7 +11271,7 @@
     {
       "id": "in_travelxp_4k_hdr",
       "name": "Travelxp 4K HDR",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+      "logo": "https://i.imgur.com/HUWEnc5.png",
       "group": "India",
       "servers": [
         {
@@ -11301,7 +11301,7 @@
     {
       "id": "in_travelxp_hd",
       "name": "Travelxp HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+      "logo": "https://dtil.tmsimg.com/assets/s144015_ld_h15_aa.png?lock=720x540",
       "group": "India",
       "servers": [
         {
@@ -12456,7 +12456,7 @@
     {
       "id": "in_zee_telugu_hd",
       "name": "Zee Telugu HD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022S99J.png?lock=720x540",
       "group": "India",
       "servers": [
         {

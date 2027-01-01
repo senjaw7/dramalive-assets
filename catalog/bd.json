@@ -378,24 +378,6 @@
       ]
     },
     {
-      "id": "bd_t_sports",
-      "name": "T Sports",
-      "logo": "https://i.imgur.com/2JzlorD.png",
-      "group": "Bangladesh",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "bd_vokta_tv",
       "name": "Vokta TV",
       "logo": "https://i.imgur.com/szAGBCU.png",

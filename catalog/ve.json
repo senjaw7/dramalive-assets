@@ -774,24 +774,6 @@
       ]
     },
     {
-      "id": "ve_sportsmax_news",
-      "name": "SportsMax News",
-      "logo": "https://i.imgur.com/IjN1Nhm.png",
-      "group": "Venezuela",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "ve_sun_channel",
       "name": "Sun Channel",
       "logo": "https://i.imgur.com/B26qL3e.png",

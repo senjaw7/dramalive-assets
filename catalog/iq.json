@@ -21,45 +21,9 @@
       ]
     },
     {
-      "id": "iq_afaq_tv",
-      "name": "Afaq TV",
-      "logo": "https://i.imgur.com/t7CaTu3.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "iq_afarin_baxcha",
-      "name": "Afarin Baxcha",
-      "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "iq_afarin_tv",
       "name": "Afarin TV",
-      "logo": "https://i.imgur.com/6MnXD7g.png",
+      "logo": "https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png",
       "group": "Iraq",
       "servers": [
         {
@@ -147,24 +111,6 @@
       ]
     },
     {
-      "id": "iq_al_janoub_tv",
-      "name": "Al Janoub TV",
-      "logo": "https://i.imgur.com/rxDh6W1.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://live.alissahost.net/hls/test.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "iq_al_rasheed_tv",
       "name": "Al Rasheed TV",
       "logo": "https://i.imgur.com/ltyRjPK.png",
@@ -178,24 +124,6 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "iq_al_sharqiya",
-      "name": "Al Sharqiya",
-      "logo": "https://i.imgur.com/mJIG5IV.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://185.9.2.18/chid_144/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -232,42 +160,6 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "iq_al_jawadain_tv",
-      "name": "Al-Jawadain TV",
-      "logo": "https://i.imgur.com/Eo3UYCK.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "iq_al_naeem_tv",
-      "name": "Al-Naeem TV",
-      "logo": "https://i.imgur.com/JyWjfIB.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://37.238.136.61/hls/stream.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -392,8 +284,8 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
+          "status": "dead",
+          "failCount": 1,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -482,8 +374,8 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
+          "status": "ok",
+          "failCount": 0,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -705,6 +597,24 @@
       ]
     },
     {
+      "id": "iq_kurdistan_tv",
+      "name": "Kurdistan TV",
+      "logo": "https://i.imgur.com/mjQptpc.png",
+      "group": "Iraq",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-01"
+        }
+      ]
+    },
+    {
       "id": "iq_kurdsat",
       "name": "Kurdsat",
       "logo": "https://i.imgur.com/UAbSwYA.png",
@@ -880,24 +790,6 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "iq_nrt_tv",
-      "name": "NRT TV",
-      "logo": "https://i.imgur.com/uGKGtbW.png",
-      "group": "Iraq",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://media.streambrothers.com:1936/8226/8226/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]

@@ -894,42 +894,6 @@
       ]
     },
     {
-      "id": "fr_eurosport_1_portugal",
-      "name": "Eurosport 1 Portugal",
-      "logo": "https://i.imgur.com/olQJgm7.png",
-      "group": "Portugal",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://185.228.163.146:8000/play/a03z/index.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "fr_eurosport_1_romania",
-      "name": "Eurosport 1 Romania",
-      "logo": "https://i.imgur.com/olQJgm7.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://89.44.231.73:7000/eurosport",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "fr_eurosport_1_russia",
       "name": "Eurosport 1 Russia",
       "logo": "https://i.imgur.com/olQJgm7.png",
@@ -943,24 +907,6 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "fr_eurosport_1_turkiye",
-      "name": "Eurosport 1 Turkiye",
-      "logo": "https://i.imgur.com/olQJgm7.png",
-      "group": "Turkiye",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -1074,42 +1020,6 @@
       ]
     },
     {
-      "id": "fr_eurosport_2_portugal",
-      "name": "Eurosport 2 Portugal",
-      "logo": "https://i.imgur.com/f56dHgR.png",
-      "group": "Portugal",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://185.228.163.146:8000/play/a048/index.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "fr_eurosport_2_romania",
-      "name": "Eurosport 2 Romania",
-      "logo": "https://i.imgur.com/f56dHgR.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://89.44.231.73:7000/eurosport2",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "fr_eurosport_2_russia",
       "name": "Eurosport 2 Russia",
       "logo": "https://i.imgur.com/f56dHgR.png",
@@ -1123,24 +1033,6 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "fr_eurosport_2_turkiye",
-      "name": "Eurosport 2 Turkiye",
-      "logo": "https://i.imgur.com/f56dHgR.png",
-      "group": "Turkiye",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
           "lastChecked": "2027-01-01"
         }
       ]
@@ -1256,7 +1148,7 @@
     {
       "id": "fr_france_24_english",
       "name": "France 24 English",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+      "logo": "https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",
       "group": "International",
       "servers": [
         {
@@ -2894,7 +2786,7 @@
     {
       "id": "fr_rmc_decouverte",
       "name": "RMC Decouverte",
-      "logo": "https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png",
+      "logo": "https://fr.themedialeader.com/wp-content/uploads/2026/01/RMCD-LOGO-BLANC-1LIGNE-COLOR-BG-2025-RVB.png",
       "group": "France",
       "servers": [
         {
@@ -3239,7 +3131,7 @@
     {
       "id": "fr_trace_brazuca_hd",
       "name": "Trace Brazuca HD",
-      "logo": "https://i.imgur.com/DFBocPu.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
       "group": "Brazil",
       "servers": [
         {
@@ -3638,6 +3530,21 @@
         {
           "label": "سيرفر 1 (1080p)",
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "fr_zenith",
+      "name": "Zenith",
+      "logo": "https://znth.tv/images/logo.png",
+      "group": "France",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""

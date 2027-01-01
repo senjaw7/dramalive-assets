@@ -1956,24 +1956,6 @@
       ]
     },
     {
-      "id": "ru_extreme_sports_channel",
-      "name": "Extreme Sports Channel",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
-      "group": "Russia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "http://46.32.176.50/extremesport/index.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "ru_fan",
       "name": "FAN",
       "logo": "https://i.imgur.com/mDeTbaF.png",
@@ -4301,7 +4283,7 @@
     {
       "id": "ru_oplot_tv_khartsyzsk",
       "name": "Oplot TV Khartsyzsk",
-      "logo": "https://i.imgur.com/RvUkId2.png",
+      "logo": "https://pic.rtbcdn.ru/user/2025-08-18/24/91/24919316f6594ce2542686d540894797.jpg",
       "group": "Russia",
       "servers": [
         {

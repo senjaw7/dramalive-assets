@@ -1014,24 +1014,6 @@
       ]
     },
     {
-      "id": "pk_pk_sports",
-      "name": "PK Sports",
-      "logo": "https://i.imgur.com/qtbSnrY.png",
-      "group": "Pakistan",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
       "id": "pk_pmi_tv",
       "name": "PMI TV",
       "logo": "https://i.imgur.com/SfyCwXj.png",
