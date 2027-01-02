@@ -269,9 +269,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "status": "dead",
+          "failCount": 1,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -531,21 +531,6 @@
       ]
     },
     {
-      "id": "ro_cinemaraton",
-      "name": "CineMaraton",
-      "logo": "https://i.imgur.com/BY8UZa0.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_cinemaraton_plus_1080i",
       "name": "Cinemaraton Plus (1080i)",
       "logo": "https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png",
@@ -696,51 +681,6 @@
       ]
     },
     {
-      "id": "ro_digi_24_hd_1080i",
-      "name": "Digi 24 HD (1080i)",
-      "logo": "https://i.imgur.com/qmRnD0M.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_digi_animal_world_hd_1080i",
-      "name": "Digi Animal World HD (1080i)",
-      "logo": "https://i.imgur.com/LUvGjAz.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444178",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_digi_life_hd_1080i",
-      "name": "Digi Life HD (1080i)",
-      "logo": "https://i.imgur.com/YhKpUkd.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444180",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_digi_sport_1_576i",
       "name": "Digi Sport 1 (576i)",
       "logo": "https://i.imgur.com/5zMxDYq.png",
@@ -752,27 +692,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "ro_digi_sport_1_hd_1080i",
-      "name": "Digi Sport 1 HD (1080i)",
-      "logo": "https://i.imgur.com/5zMxDYq.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": "",
-          "status": "blocked",
+          "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -788,27 +710,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "ro_digi_sport_2_hd_1080i",
-      "name": "Digi Sport 2 HD (1080i)",
-      "logo": "https://i.imgur.com/KWDUi3v.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": "",
-          "status": "blocked",
+          "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -824,27 +728,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "ro_digi_sport_3_hd_1080i",
-      "name": "Digi Sport 3 HD (1080i)",
-      "logo": "https://i.imgur.com/T1ci5UK.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": "",
-          "status": "blocked",
+          "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -860,24 +746,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "ro_digi_world_hd_1080i",
-      "name": "Digi World HD (1080i)",
-      "logo": "https://i.imgur.com/pGICS9K.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444179",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -912,21 +783,6 @@
       ]
     },
     {
-      "id": "ro_discovery_channel_romania_hd_1080i",
-      "name": "Discovery Channel (Romania) HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_disney_channel_romania_576i",
       "name": "Disney Channel (Romania) (576i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
@@ -950,21 +806,6 @@
         {
           "label": "سيرفر 1",
           "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_diva_1080i",
-      "name": "Diva (1080i)",
-      "logo": "https://i.imgur.com/bgBZgW0.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
@@ -1011,21 +852,6 @@
           "label": "سيرفر 1",
           "url": "http://91.235.165.117:8002/play/a014/index.m3u8",
           "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_e_romania_hd_1080i",
-      "name": "E! (Romania) HD (1080i)",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/ef/E%21_2022_%28Scarlet%29.svg/revision/latest?cb=20260709150437",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157",
-          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -1137,21 +963,6 @@
       ]
     },
     {
-      "id": "ro_film_now_hd_1080i",
-      "name": "Film Now HD (1080i)",
-      "logo": "https://i.imgur.com/sSoRvGz.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_food_network_romania_576i",
       "name": "Food Network (Romania) (576i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
@@ -1227,21 +1038,6 @@
       ]
     },
     {
-      "id": "ro_hbo_romania_hd_1080i",
-      "name": "HBO (Romania) HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_hbo_2_romania_576i",
       "name": "HBO 2 (Romania) (576i)",
       "logo": "https://i.imgur.com/53mBgZI.png",
@@ -1257,21 +1053,6 @@
       ]
     },
     {
-      "id": "ro_hbo_2_romania_hd_1080i",
-      "name": "HBO 2 (Romania) HD (1080i)",
-      "logo": "https://i.imgur.com/53mBgZI.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_hbo_3_romania_576i",
       "name": "HBO 3 (Romania) (576i)",
       "logo": "https://i.imgur.com/3QIHh2V.png",
@@ -1281,21 +1062,6 @@
           "label": "سيرفر 1",
           "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8",
           "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_hbo_3_romania_hd_1080i",
-      "name": "HBO 3 (Romania) HD (1080i)",
-      "logo": "https://i.imgur.com/3QIHh2V.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137",
-          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -1341,21 +1107,6 @@
           "label": "سيرفر 1",
           "url": "http://91.235.165.117:8001/play/a08t/index.m3u8",
           "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_history_romania_hd_1080i",
-      "name": "History (Romania) HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167",
-          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -1527,15 +1278,15 @@
       ]
     },
     {
-      "id": "ro_insula_non_stop_576i",
-      "name": "Insula non stop (576i)",
+      "id": "ro_insula_non_stop",
+      "name": "Insula non stop",
       "logo": "https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png",
       "group": "Romania",
       "servers": [
         {
-          "label": "سيرفر 1",
-          "url": "https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8",
-          "quality": "Auto",
+          "label": "سيرفر 1 (720p)",
+          "url": "https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8.m3u8",
+          "quality": "720p",
           "userAgent": "",
           "referrer": ""
         }
@@ -1587,21 +1338,6 @@
       ]
     },
     {
-      "id": "ro_jimjam_romania_576i",
-      "name": "JimJam (Romania) (576i)",
-      "logo": "https://i.imgur.com/ODhkYyx.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_job_tv",
       "name": "JOB TV",
       "logo": "https://i.imgur.com/UzcZNe3.png",
@@ -1632,21 +1368,6 @@
       ]
     },
     {
-      "id": "ro_kanal_d_romania_hd_1080i",
-      "name": "Kanal D (Romania) HD (1080i)",
-      "logo": "https://i.imgur.com/15ILp0P.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_kanal_d2_1080i",
       "name": "Kanal D2 (1080i)",
       "logo": "https://i.imgur.com/0SMSIm9.png",
@@ -1656,21 +1377,6 @@
           "label": "سيرفر 1",
           "url": "https://stream2.kanald.ro/iphone/knd2-live.m3u8",
           "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_kanal_d2_hd_1080i",
-      "name": "Kanal D2 HD (1080i)",
-      "logo": "https://i.imgur.com/0SMSIm9.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011",
-          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -1806,36 +1512,6 @@
           "label": "سيرفر 1 (720p)",
           "url": "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8",
           "quality": "720p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_magic_tv_romania_hd_1080i",
-      "name": "Magic TV (Romania) HD (1080i)",
-      "logo": "https://i.imgur.com/9izrr4d.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_maria_tv_576i",
-      "name": "Maria TV (576i)",
-      "logo": "https://i.ibb.co/yFWsxNc/channels4-profile.jpg",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444196",
-          "quality": "Auto",
           "userAgent": "",
           "referrer": ""
         }
@@ -2149,21 +1825,6 @@
       ]
     },
     {
-      "id": "ro_national_geographic_romania_hd_1080i",
-      "name": "National Geographic (Romania) HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_national_geographic_wild_romania_hd_1080i",
       "name": "National Geographic Wild (Romania) HD (1080i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
@@ -2374,21 +2035,6 @@
       ]
     },
     {
-      "id": "ro_prima_comedy",
-      "name": "Prima Comedy",
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444022",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_prima_news",
       "name": "Prima News",
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prima_News_logo_2022.svg/1280px-Prima_News_logo_2022.svg.png",
@@ -2417,7 +2063,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2435,7 +2081,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2453,7 +2099,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2471,40 +2117,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "ro_prima_sport_5_hd",
-      "name": "Prima Sport 5 HD",
-      "logo": "https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": "",
-          "status": "blocked",
-          "failCount": 0,
-          "lastChecked": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "ro_prima_tv_romania_hd",
-      "name": "Prima TV (Romania) HD",
-      "logo": "https://i.imgur.com/p2umWAT.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2747,7 +2360,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2902,14 +2515,14 @@
       ]
     },
     {
-      "id": "ro_skyshowtime_1_1080i",
-      "name": "SkyShowtime 1 (1080i)",
+      "id": "ro_skyshowtime_1",
+      "name": "SkyShowtime 1",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
       "group": "Romania",
       "servers": [
         {
           "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131",
+          "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
@@ -2917,14 +2530,14 @@
       ]
     },
     {
-      "id": "ro_skyshowtime_2_1080i",
-      "name": "SkyShowtime 2 (1080i)",
+      "id": "ro_skyshowtime_2",
+      "name": "SkyShowtime 2",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
       "group": "Romania",
       "servers": [
         {
           "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132",
+          "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
@@ -2990,7 +2603,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3008,7 +2621,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3096,21 +2709,6 @@
         {
           "label": "سيرفر 1",
           "url": "https://vdo.ssl-stream.com:3247/stream/play.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_telestar1",
-      "name": "Telestar1",
-      "logo": "https://i.imgur.com/BTKh5ef.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://dvb.tennet.ro/mobile_tv/telestar.m3u8",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
@@ -3596,7 +3194,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3676,21 +3274,6 @@
       ]
     },
     {
-      "id": "ro_viasat_explore_romania_hd_1080i",
-      "name": "Viasat Explore (Romania) HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ro_viasat_history_romania_576i",
       "name": "Viasat History (Romania) (576i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
@@ -3700,21 +3283,6 @@
           "label": "سيرفر 1",
           "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8",
           "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_viasat_history_romania_hd_1080i",
-      "name": "Viasat History (Romania) HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164",
-          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -3751,23 +3319,8 @@
       ]
     },
     {
-      "id": "ro_viasat_nature_romania_hd_1080i",
-      "name": "Viasat Nature (Romania) HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ro_warner_tv_romania_576i",
-      "name": "Warner TV (Romania) (576i)",
+      "id": "ro_warner_tv_576i",
+      "name": "Warner TV (576i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
       "group": "Romania",
       "servers": [

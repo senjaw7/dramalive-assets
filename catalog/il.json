@@ -76,7 +76,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -94,7 +94,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -180,9 +180,9 @@
       "group": "Israel",
       "servers": [
         {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543",
-          "quality": "Auto",
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8",
+          "quality": "1080p",
           "userAgent": "",
           "referrer": ""
         }

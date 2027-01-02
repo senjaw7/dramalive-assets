@@ -78,21 +78,6 @@
       ]
     },
     {
-      "id": "lt_lrt_klasika",
-      "name": "LRT Klasika",
-      "logo": "https://i.imgur.com/Fa8Vhu0.png",
-      "group": "Lithuania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://stream-live.lrt.lt/klasika/master.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "lt_lrt_lituanica",
       "name": "LRT Lituanica",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/960px-LRT_Lituanica_Logo_2022.svg.png",
@@ -101,66 +86,6 @@
         {
           "label": "سيرفر 1 (1080p)",
           "url": "https://stream-live.lrt.lt/lituanica/master.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "lt_lrt_opus",
-      "name": "LRT Opus",
-      "logo": "https://i.imgur.com/oLuZTMH.png",
-      "group": "Lithuania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://stream-live.lrt.lt/opus/master.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "lt_lrt_plius",
-      "name": "LRT Plius",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png",
-      "group": "Lithuania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://stream-live.lrt.lt/plius/master.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "lt_lrt_radijas",
-      "name": "LRT Radijas",
-      "logo": "https://i.imgur.com/gYoaqju.png",
-      "group": "Lithuania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://stream-live.lrt.lt/radijas/master.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "lt_lrt_tv",
-      "name": "LRT TV",
-      "logo": "https://i.imgur.com/FL2ZuGC.png",
-      "group": "Lithuania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""

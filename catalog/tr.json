@@ -543,6 +543,21 @@
       ]
     },
     {
+      "id": "tr_discovery_channel_turkiye",
+      "name": "Discovery Channel (Turkiye)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "group": "Turkiye",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://one.st23.lol/hls/discovery/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "tr_disney_jr_turkiye",
       "name": "Disney Jr. (Turkiye)",
       "logo": "https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png",
@@ -1482,6 +1497,36 @@
           "label": "سيرفر 1 (720p)",
           "url": "https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8",
           "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tr_national_geographic_turkiye",
+      "name": "National Geographic (Turkiye)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "group": "Turkiye",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://one.st23.lol/hls/natgeo/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "tr_national_geographic_wild_turkiye",
+      "name": "National Geographic Wild (Turkiye)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "group": "Turkiye",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "https://one.st23.lol/hls/natgeowild/index.m3u8",
+          "quality": "Auto",
           "userAgent": "",
           "referrer": ""
         }

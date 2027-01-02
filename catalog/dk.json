@@ -108,6 +108,24 @@
       ]
     },
     {
+      "id": "dk_tv_2_sport",
+      "name": "TV 2 Sport",
+      "logo": "https://i.imgur.com/76Zzs5R.png",
+      "group": "Denmark",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://57.128.184.116/stream/2586/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
       "id": "dk_tv_2_bornholm",
       "name": "TV 2/Bornholm",
       "logo": "https://i.imgur.com/cEOpXU6.png",

@@ -134,9 +134,9 @@
           "quality": "SD",
           "userAgent": "",
           "referrer": "https://crtv.cm/live/crtv-sport",
-          "status": "ok",
-          "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "status": "dead",
+          "failCount": 1,
+          "lastChecked": "2027-01-02"
         }
       ]
     },

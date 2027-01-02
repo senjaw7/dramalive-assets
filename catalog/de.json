@@ -205,7 +205,7 @@
       "servers": [
         {
           "label": "سيرفر 1 (720p)",
-          "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+          "url": "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -346,7 +346,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1744,7 +1744,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1762,7 +1762,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1780,7 +1780,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1798,7 +1798,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1816,7 +1816,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1834,7 +1834,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1925,21 +1925,6 @@
           "quality": "Auto",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "de_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_germany_one_germany_hd",
-      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Germany\",One (Germany) HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png",
-      "group": "Germany",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8",
-          "quality": "HD",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-          "referrer": "mcdn-one.ard.de"
         }
       ]
     },
@@ -2060,21 +2045,6 @@
           "quality": "HD",
           "userAgent": "Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A .260605.016; wy) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36",
           "referrer": "sr-live.ard-mcdn.de"
-        }
-      ]
-    },
-    {
-      "id": "de_like_gecko_verslon_4_0_chrome_161_0_8219_7_mobile_safari_537_36_group_title_germany_ard_alpha_hd",
-      "name": "like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Germany\",ARD-alpha HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
-      "group": "Germany",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
-          "quality": "HD",
-          "userAgent": "Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36",
-          "referrer": "mcdr.br.de"
         }
       ]
     },
@@ -2212,7 +2182,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -4472,7 +4442,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -5510,7 +5480,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -5613,21 +5583,6 @@
         {
           "label": "سيرفر 1 (720p)",
           "url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8",
-          "quality": "720p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "de_tagesschau24",
-      "name": "tagesschau24",
-      "logo": "https://i.imgur.com/LH0Gctv.png",
-      "group": "Germany",
-      "servers": [
-        {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -6128,7 +6083,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },

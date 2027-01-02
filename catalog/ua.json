@@ -273,21 +273,6 @@
       ]
     },
     {
-      "id": "ua_chp_info",
-      "name": "ChP info",
-      "logo": "https://i.imgur.com/2cYzroj.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ua_dacha",
       "name": "Dacha",
       "logo": "https://i.imgur.com/xq6p9BZ.png",
@@ -475,7 +460,7 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "https://tv.mediacp.eu:8081/happyradio/index.m3u8",
+          "url": "https://tv.happyradio.fm/live/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""
@@ -491,51 +476,6 @@
         {
           "label": "سيرفر 1 (576p)",
           "url": "http://46.175.163.130/ks_plus/index.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_history_ukraine",
-      "name": "History Ukraine",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://dtv.vol.net.ua/History_HD/index.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_history2_ukraine",
-      "name": "History2 Ukraine",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (360p)",
-          "url": "http://dtv.vol.net.ua/H2-HD/index.m3u8",
-          "quality": "360p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_hollywood_ukraine",
-      "name": "Hollywood Ukraine",
-      "logo": "https://i.imgur.com/eVqPfRk.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "http://dtv.vol.net.ua/Hollywood-HD/index.m3u8",
           "quality": "576p",
           "userAgent": "",
           "referrer": ""
@@ -717,6 +657,21 @@
           "label": "سيرفر 1",
           "url": "http://85.14.32.26:8800/udp/239.100.10.100:5000",
           "quality": "Auto",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "ua_like_gecko_chrome_149_0_0_0_safari_537_3_group_title_ukraine_national_geographic_wild_ukraine",
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Ukraine\",National Geographic Wild (Ukraine)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "group": "Ukraine",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://46.32.176.50/natgeowild/index.m3u8",
+          "quality": "720p",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
           "referrer": ""
         }
@@ -1083,30 +1038,15 @@
       ]
     },
     {
-      "id": "ua_m1_ukraine",
-      "name": "M1 (Ukraine)",
-      "logo": "https://i.imgur.com/wbRdUw8.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://dtv.vol.net.ua/M1-HD/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ua_mega_ukraine",
       "name": "Mega (Ukraine)",
       "logo": "https://i.imgur.com/Hsr0EvO.png",
       "group": "Ukraine",
       "servers": [
         {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://dtv.vol.net.ua/MEGA_HD/index.m3u8",
-          "quality": "1080p",
+          "label": "سيرفر 1 (720p)",
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8",
+          "quality": "720p",
           "userAgent": "",
           "referrer": ""
         }
@@ -1139,9 +1079,9 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": "",
-          "status": "dead",
-          "failCount": 1,
-          "lastChecked": "2027-01-01"
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1185,21 +1125,6 @@
           "label": "سيرفر 1 (720p)",
           "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8",
           "quality": "720p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_national_geographic_wild_ukraine",
-      "name": "National Geographic Wild (Ukraine)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8",
-          "quality": "1080p",
           "userAgent": "",
           "referrer": ""
         }
@@ -1290,21 +1215,6 @@
           "label": "سيرفر 1 (576p)",
           "url": "http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8",
           "quality": "576p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_one_planet",
-      "name": "One Planet",
-      "logo": "https://i.imgur.com/N7FBNjV.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://dtv.vol.net.ua/OnePlanet/index.m3u8",
-          "quality": "1080p",
           "userAgent": "",
           "referrer": ""
         }
@@ -1426,21 +1336,6 @@
           "url": "https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u8",
           "quality": "720p",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_prokino",
-      "name": "Prokino",
-      "logo": "https://i.imgur.com/Vm9nbi8.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (360p)",
-          "url": "http://dtv.vol.net.ua/ProKino/index.m3u8",
-          "quality": "360p",
-          "userAgent": "",
           "referrer": ""
         }
       ]
@@ -1606,21 +1501,6 @@
           "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8",
           "quality": "Auto",
           "userAgent": "curl/8.16.0",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_super",
-      "name": "Super+",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Super%2B_UA_%282024%29.svg/960px-Super%2B_UA_%282024%29.svg.png",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (360p)",
-          "url": "http://dtv.vol.net.ua/super_plus/index.m3u8",
-          "quality": "360p",
-          "userAgent": "",
           "referrer": ""
         }
       ]
@@ -1909,7 +1789,7 @@
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2199,36 +2079,6 @@
       ]
     },
     {
-      "id": "ua_upl_tv",
-      "name": "UPL.TV",
-      "logo": "https://s4.vcdn.biz/static/f/9219528031/image.jpg",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "http://dtv.vol.net.ua/UPL-TV/index.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_viasat_explore_ukraine",
-      "name": "Viasat Explore (Ukraine)",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f9/Viasat_Explore_2026_II.svg/revision/latest?cb=20260515082447",
-      "group": "Ukraine",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "http://dtv.vol.net.ua/Viasat-Explore/index.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "ua_viasat_kino_ukraine_balkan",
       "name": "Viasat Kino (Ukraine) Balkan",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
@@ -2238,21 +2088,6 @@
           "label": "سيرفر 1 (1080p)",
           "url": "http://176.61.157.250/TV1000/index.m3u8",
           "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "ua_viasat_kino_ukraine_romania_576i",
-      "name": "Viasat Kino (Ukraine) Romania (576i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189",
-          "quality": "Auto",
           "userAgent": "",
           "referrer": ""
         }

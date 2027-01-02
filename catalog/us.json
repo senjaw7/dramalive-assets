@@ -558,6 +558,21 @@
       ]
     },
     {
+      "id": "us_abc",
+      "name": "ABC",
+      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "us_abc_kaal",
       "name": "ABC KAAL",
       "logo": "https://i.imgur.com/pvXZ8DX.png",
@@ -3511,7 +3526,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3529,7 +3544,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -4861,15 +4876,15 @@
       ]
     },
     {
-      "id": "us_cartoon_network_united_states_not_24_7_geo_blocked",
-      "name": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
+      "id": "us_cartoon_network_united_states",
+      "name": "Cartoon Network (United States)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "group": "United States",
       "servers": [
         {
-          "label": "سيرفر 1 (720p)",
-          "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
-          "quality": "720p",
+          "label": "سيرفر 1",
+          "url": "http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8",
+          "quality": "Auto",
           "userAgent": "",
           "referrer": ""
         }
@@ -5489,7 +5504,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -5507,7 +5522,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -8639,7 +8654,7 @@
       "servers": [
         {
           "label": "سيرفر 1 (720p)",
-          "url": "http://212.5.144.156:8080/disney/index.m3u8",
+          "url": "https://sxcce.dpdns.org/live/31962.m3u8",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -9022,8 +9037,8 @@
       ]
     },
     {
-      "id": "us_e_united_states_east",
-      "name": "E! (United States) East",
+      "id": "us_e_east",
+      "name": "E! East",
       "logo": "https://i.imgur.com/TWFDkap.png",
       "group": "United States",
       "servers": [
@@ -9367,8 +9382,8 @@
       ]
     },
     {
-      "id": "us_espn_united_states",
-      "name": "ESPN (United States)",
+      "id": "us_espn",
+      "name": "ESPN",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
       "group": "United States",
       "servers": [
@@ -9376,21 +9391,6 @@
           "label": "سيرفر 1 (1080p)",
           "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
           "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "us_espn_united_states_hd",
-      "name": "ESPN (United States) HD",
-      "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
-      "group": "United States",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
-          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -9511,6 +9511,21 @@
           "label": "سيرفر 1 (1080p)",
           "url": "http://168.228.194.242:48002/play/a0of/index.m3u8",
           "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "us_espn_hd",
+      "name": "ESPN HD",
+      "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -10580,7 +10595,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -10598,7 +10613,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -10991,7 +11006,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -11009,7 +11024,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -11027,7 +11042,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -11945,7 +11960,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -15250,21 +15265,6 @@
       ]
     },
     {
-      "id": "us_llbn_tv_arabic",
-      "name": "LLBN TV Arabic",
-      "logo": "https://i.imgur.com/fbrQpC4.png",
-      "group": "United States",
-      "servers": [
-        {
-          "label": "سيرفر 1 (480p)",
-          "url": "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8",
-          "quality": "480p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "us_llbn_tv_chinese",
       "name": "LLBN TV Chinese",
       "logo": "https://i.imgur.com/C0jUDMn.png",
@@ -16930,6 +16930,21 @@
       ]
     },
     {
+      "id": "us_mtv_classic",
+      "name": "MTV Classic",
+      "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (480p)",
+          "url": "http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8",
+          "quality": "480p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "us_mtv_classic_br",
       "name": "MTV Classic BR",
       "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
@@ -17179,6 +17194,21 @@
           "label": "سيرفر 1 (1080p)",
           "url": "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8",
           "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "us_mtv_live_hd",
+      "name": "MTV Live HD",
+      "logo": "https://i.imgur.com/3UByLqb.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8",
+          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -17978,7 +18008,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -21571,7 +21601,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -21587,24 +21617,6 @@
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "us_pluto_tv_esportes",
-      "name": "Pluto TV Esportes",
-      "logo": "https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg",
-      "group": "Brazil",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": "",
-          "status": "dead",
-          "failCount": 2,
-          "lastChecked": "2027-01-01"
         }
       ]
     },
@@ -23193,6 +23205,21 @@
           "label": "سيرفر 1 (720p)",
           "url": "https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8",
           "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "us_pop_united_states",
+      "name": "Pop (United States)",
+      "logo": "https://i.imgur.com/XySNnh0.png",
+      "group": "United States",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://85.237.89.70:9590/uk-s/POP/index.m3u8",
+          "quality": "Auto",
           "userAgent": "",
           "referrer": ""
         }
@@ -25552,7 +25579,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -25570,7 +25597,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -26188,7 +26215,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -28508,7 +28535,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -28766,7 +28793,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -28784,7 +28811,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -28922,7 +28949,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -30350,7 +30377,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -30473,7 +30500,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },

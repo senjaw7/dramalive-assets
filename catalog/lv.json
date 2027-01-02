@@ -108,21 +108,6 @@
       ]
     },
     {
-      "id": "lv_sea_tv",
-      "name": "Sea TV",
-      "logo": "https://i.imgur.com/11dzVLi.png",
-      "group": "Latvia",
-      "servers": [
-        {
-          "label": "سيرفر 1 (360p)",
-          "url": "http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8",
-          "quality": "360p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "lv_tv_jurmala",
       "name": "TV Jurmala",
       "logo": "https://i.imgur.com/tQHkHD0.png",

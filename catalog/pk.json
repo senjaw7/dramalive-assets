@@ -61,7 +61,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -456,21 +456,6 @@
       ]
     },
     {
-      "id": "pk_god_stands_kids_club_tv_arabic",
-      "name": "God Stands Kids Club TV Arabic",
-      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
-      "group": "Pakistan",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "pk_god_stands_kids_club_tv_chinese",
       "name": "God Stands Kids Club TV Chinese",
       "logo": "https://i.imgur.com/FxDBbpz.jpeg",
@@ -509,21 +494,6 @@
         {
           "label": "سيرفر 1",
           "url": "https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "pk_god_stands_tv_arabic",
-      "name": "God Stands TV Arabic",
-      "logo": "https://i.imgur.com/EO6cYUI.png",
-      "group": "Pakistan",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
@@ -874,7 +844,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1102,7 +1072,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1240,7 +1210,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },

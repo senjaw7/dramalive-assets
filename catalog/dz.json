@@ -16,7 +16,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -34,7 +34,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -46,13 +46,31 @@
       "servers": [
         {
           "label": "سيرفر 1 (360p)",
-          "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+          "url": "https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8",
           "quality": "360p",
           "userAgent": "",
           "referrer": "",
           "status": "blocked",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "dz_el_heddaf_tv",
+      "name": "El-Heddaf TV",
+      "logo": "https://i.imgur.com/cDkIDIA.png",
+      "group": "Algeria",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "https://live.elheddaftv.com:8081/elheddaftvlv/index.fmp4.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -70,7 +88,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     }

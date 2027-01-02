@@ -147,7 +147,7 @@
     {
       "id": "br",
       "name": "البرازيل",
-      "count": 238,
+      "count": 181,
       "file": "catalog/br.json"
     },
     {
@@ -171,7 +171,7 @@
     {
       "id": "ca",
       "name": "كندا",
-      "count": 157,
+      "count": 156,
       "file": "catalog/ca.json"
     },
     {
@@ -255,19 +255,19 @@
     {
       "id": "cz",
       "name": "CZ",
-      "count": 111,
+      "count": 110,
       "file": "catalog/cz.json"
     },
     {
       "id": "de",
       "name": "ألمانيا",
-      "count": 412,
+      "count": 409,
       "file": "catalog/de.json"
     },
     {
       "id": "dk",
       "name": "DK",
-      "count": 11,
+      "count": 12,
       "file": "catalog/dk.json"
     },
     {
@@ -279,7 +279,7 @@
     {
       "id": "dz",
       "name": "الجزائر",
-      "count": 4,
+      "count": 5,
       "file": "catalog/dz.json"
     },
     {
@@ -297,7 +297,7 @@
     {
       "id": "eg",
       "name": "مصر",
-      "count": 15,
+      "count": 17,
       "file": "catalog/eg.json"
     },
     {
@@ -333,13 +333,13 @@
     {
       "id": "fr",
       "name": "فرنسا",
-      "count": 234,
+      "count": 233,
       "file": "catalog/fr.json"
     },
     {
       "id": "gb",
       "name": "بريطانيا",
-      "count": 268,
+      "count": 279,
       "file": "catalog/gb.json"
     },
     {
@@ -465,7 +465,7 @@
     {
       "id": "iq",
       "name": "العراق",
-      "count": 52,
+      "count": 51,
       "file": "catalog/iq.json"
     },
     {
@@ -483,7 +483,7 @@
     {
       "id": "it",
       "name": "إيطاليا",
-      "count": 320,
+      "count": 319,
       "file": "catalog/it.json"
     },
     {
@@ -561,7 +561,7 @@
     {
       "id": "lb",
       "name": "لبنان",
-      "count": 29,
+      "count": 30,
       "file": "catalog/lb.json"
     },
     {
@@ -579,7 +579,7 @@
     {
       "id": "lt",
       "name": "LT",
-      "count": 13,
+      "count": 8,
       "file": "catalog/lt.json"
     },
     {
@@ -591,7 +591,7 @@
     {
       "id": "lv",
       "name": "LV",
-      "count": 11,
+      "count": 10,
       "file": "catalog/lv.json"
     },
     {
@@ -735,7 +735,7 @@
     {
       "id": "nl",
       "name": "هولندا",
-      "count": 163,
+      "count": 162,
       "file": "catalog/nl.json"
     },
     {
@@ -789,13 +789,13 @@
     {
       "id": "pk",
       "name": "PK",
-      "count": 83,
+      "count": 81,
       "file": "catalog/pk.json"
     },
     {
       "id": "pl",
       "name": "PL",
-      "count": 132,
+      "count": 124,
       "file": "catalog/pl.json"
     },
     {
@@ -825,13 +825,13 @@
     {
       "id": "qa",
       "name": "قطر",
-      "count": 18,
+      "count": 17,
       "file": "catalog/qa.json"
     },
     {
       "id": "ro",
       "name": "RO",
-      "count": 249,
+      "count": 220,
       "file": "catalog/ro.json"
     },
     {
@@ -843,7 +843,7 @@
     {
       "id": "ru",
       "name": "روسيا",
-      "count": 477,
+      "count": 476,
       "file": "catalog/ru.json"
     },
     {
@@ -855,7 +855,7 @@
     {
       "id": "sa",
       "name": "السعودية",
-      "count": 54,
+      "count": 55,
       "file": "catalog/sa.json"
     },
     {
@@ -975,7 +975,7 @@
     {
       "id": "tr",
       "name": "تركيا",
-      "count": 167,
+      "count": 170,
       "file": "catalog/tr.json"
     },
     {
@@ -999,7 +999,7 @@
     {
       "id": "ua",
       "name": "UA",
-      "count": 151,
+      "count": 140,
       "file": "catalog/ua.json"
     },
     {
@@ -1011,7 +1011,7 @@
     {
       "id": "us",
       "name": "أمريكا",
-      "count": 2058,
+      "count": 2060,
       "file": "catalog/us.json"
     },
     {

@@ -678,8 +678,8 @@
       ]
     },
     {
-      "id": "hu_jimjam_hungary_czechia",
-      "name": "JimJam (Hungary) Czechia",
+      "id": "hu_jimjam_czechia",
+      "name": "JimJam Czechia",
       "logo": "https://i.imgur.com/ODhkYyx.png",
       "group": "Czech Republic",
       "servers": [
@@ -828,8 +828,8 @@
       ]
     },
     {
-      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_jimjam_hungary",
-      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",JimJam (Hungary)",
+      "id": "hu_like_gecko_chrome_120_0_0_0_safari_537_36_group_title_hungary_jimjam",
+      "name": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Hungary\",JimJam",
       "logo": "https://i.imgur.com/ODhkYyx.png",
       "group": "Hungary",
       "servers": [
@@ -901,7 +901,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1009,7 +1009,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1027,7 +1027,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1257,8 +1257,8 @@
       ]
     },
     {
-      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_m1_hungary_hd",
-      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",M1 (Hungary) HD",
+      "id": "hu_like_gecko_chrome_130_0_0_0_safari_537_36_group_title_hungary_m1_hd",
+      "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Hungary\",M1 HD",
       "logo": "https://i.imgur.com/r4tgKZK.png",
       "group": "Hungary",
       "servers": [

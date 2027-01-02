@@ -288,21 +288,6 @@
       ]
     },
     {
-      "id": "nl_docubox_romania_1080i",
-      "name": "DocuBox Romania (1080i)",
-      "logo": "https://i.imgur.com/pX4U9OG.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "nl_docubox_russia",
       "name": "DocuBox Russia",
       "logo": "https://i.imgur.com/pX4U9OG.png",

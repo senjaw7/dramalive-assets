@@ -151,7 +151,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2166,21 +2166,6 @@
       ]
     },
     {
-      "id": "it_mtv_italy",
-      "name": "MTV (Italy)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
-      "group": "Italy",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "it_nautical_channel",
       "name": "Nautical Channel",
       "logo": "https://i.imgur.com/2ByDyzL.png",
@@ -2466,8 +2451,8 @@
       ]
     },
     {
-      "id": "it_prima_tv_italy",
-      "name": "Prima TV (Italy)",
+      "id": "it_prima_tv",
+      "name": "Prima TV",
       "logo": "https://i.imgur.com/HE9c8Sk.png",
       "group": "Italy",
       "servers": [
@@ -3557,9 +3542,9 @@
           "quality": "1080p",
           "userAgent": "",
           "referrer": "",
-          "status": "ok",
-          "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "status": "dead",
+          "failCount": 1,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3575,9 +3560,9 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "blocked",
-          "failCount": 1,
-          "lastChecked": "2027-01-01"
+          "status": "dead",
+          "failCount": 2,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3593,9 +3578,9 @@
           "quality": "720p",
           "userAgent": "",
           "referrer": "",
-          "status": "blocked",
-          "failCount": 1,
-          "lastChecked": "2027-01-01"
+          "status": "dead",
+          "failCount": 2,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3613,7 +3598,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -4441,7 +4426,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },

@@ -18,66 +18,6 @@
       ]
     },
     {
-      "id": "gb_5action",
-      "name": "5Action",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/54/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "gb_5drama",
-      "name": "5Drama",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/33/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "gb_5star",
-      "name": "5STAR",
-      "logo": "https://i.imgur.com/PI11s9s.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/31/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "gb_5usa",
-      "name": "5USA",
-      "logo": "https://i.imgur.com/Pi7so2l.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/32/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "gb_aathavan_tv",
       "name": "Aathavan TV",
       "logo": "https://i.imgur.com/LEVEhTH.png",
@@ -243,21 +183,6 @@
       ]
     },
     {
-      "id": "gb_animal_planet_europe_romania_1080i",
-      "name": "Animal Planet Europe Romania (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152",
-          "quality": "Auto",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "gb_babytv",
       "name": "BabyTV",
       "logo": "https://i.imgur.com/4BDJ5FT.png",
@@ -309,9 +234,9 @@
       "group": "United Kingdom",
       "servers": [
         {
-          "label": "سيرفر 1",
-          "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd",
-          "quality": "Auto",
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8",
+          "quality": "1080p",
           "userAgent": "",
           "referrer": ""
         }
@@ -393,21 +318,6 @@
       ]
     },
     {
-      "id": "gb_bbc_earth_romania_hd_1080i",
-      "name": "BBC Earth Romania HD (1080i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-      "group": "Romania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (HD)",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174",
-          "quality": "HD",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "gb_bbc_earth_turkiye",
       "name": "BBC Earth Turkiye",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
@@ -438,14 +348,14 @@
       ]
     },
     {
-      "id": "gb_bbc_first_romania_1080i",
-      "name": "BBC First Romania (1080i)",
+      "id": "gb_bbc_first_romania_576i",
+      "name": "BBC First Romania (576i)",
       "logo": "https://i.imgur.com/UBoBYUI.png",
       "group": "Romania",
       "servers": [
         {
           "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175",
+          "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
@@ -462,6 +372,21 @@
           "label": "سيرفر 1 (1080p)",
           "url": "http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8",
           "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_bbc_news",
+      "name": "BBC News",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8",
+          "quality": "576p",
           "userAgent": "",
           "referrer": ""
         }
@@ -1773,21 +1698,6 @@
       ]
     },
     {
-      "id": "gb_disney_channel_emea",
-      "name": "Disney Channel EMEA",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "group": "Albania",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "http://5.57.74.130/Disney/index.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "gb_dmax_united_kingdom",
       "name": "DMAX (United Kingdom)",
       "logo": "https://i.imgur.com/CDsoyjN.png",
@@ -1861,7 +1771,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -1939,7 +1849,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -2109,6 +2019,36 @@
       ]
     },
     {
+      "id": "gb_film4_united_kingdom_hd",
+      "name": "Film4 (United Kingdom) HD",
+      "logo": "https://i.imgur.com/MTSgoGI.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_food_network_united_kingdom",
+      "name": "Food Network (United Kingdom)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "gb_foodxp",
       "name": "Foodxp",
       "logo": "https://i.imgur.com/zOWog5j.png",
@@ -2237,21 +2177,6 @@
         {
           "label": "سيرفر 1 (1080p)",
           "url": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "gb_great_tv",
-      "name": "GREAT! tv",
-      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4266.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/60/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""
@@ -2424,6 +2349,21 @@
       ]
     },
     {
+      "id": "gb_itv_quiz",
+      "name": "ITV Quiz",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/The_official_ITV_Quiz_logo.svg/960px-The_official_ITV_Quiz_logo.svg.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (720p)",
+          "url": "http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8",
+          "quality": "720p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "gb_itv1",
       "name": "ITV1",
       "logo": "https://i.imgur.com/xwPekCF.png",
@@ -2475,9 +2415,9 @@
       "group": "United Kingdom",
       "servers": [
         {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/25/index.m3u8",
-          "quality": "1080p",
+          "label": "سيرفر 1 (720p)",
+          "url": "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8",
+          "quality": "720p",
           "userAgent": "",
           "referrer": ""
         }
@@ -2754,6 +2694,21 @@
       ]
     },
     {
+      "id": "gb_like_gecko_chrome_158_0_0_0_safari_537_36_group_title_united_kingdom_more4",
+      "name": "like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"United Kingdom\",More4",
+      "logo": "https://i.imgur.com/cx5YcAU.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd",
+          "quality": "576p",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referrer": "https://olsp.live.dash.c4assets.com"
+        }
+      ]
+    },
+    {
       "id": "gb_master_chefs_academy_tv",
       "name": "Master Chefs Academy TV",
       "logo": "https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png",
@@ -2799,15 +2754,15 @@
       ]
     },
     {
-      "id": "gb_more4",
-      "name": "More4",
+      "id": "gb_more4_hd",
+      "name": "More4 HD",
       "logo": "https://i.imgur.com/cx5YcAU.png",
       "group": "United Kingdom",
       "servers": [
         {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/28/index.m3u8",
-          "quality": "1080p",
+          "label": "سيرفر 1 (HD)",
+          "url": "http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8",
+          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -3069,6 +3024,21 @@
       ]
     },
     {
+      "id": "gb_national_geographic_wild_united_kingdom_hd",
+      "name": "National Geographic Wild (United Kingdom) HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8",
+          "quality": "HD",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "gb_new_media_tv",
       "name": "New Media TV",
       "logo": "https://i.imgur.com/oKPQX1q.png",
@@ -3234,8 +3204,8 @@
       ]
     },
     {
-      "id": "gb_pop",
-      "name": "Pop",
+      "id": "gb_pop_united_kingdom",
+      "name": "Pop (United Kingdom)",
       "logo": "https://i.imgur.com/fGUlCY3.png",
       "group": "United Kingdom",
       "servers": [
@@ -3258,6 +3228,21 @@
           "label": "سيرفر 1 (1080p)",
           "url": "https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8",
           "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_quest_red",
+      "name": "Quest Red",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/400/160/skychb2411.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8",
+          "quality": "576p",
           "userAgent": "",
           "referrer": ""
         }
@@ -3339,21 +3324,6 @@
       ]
     },
     {
-      "id": "gb_really",
-      "name": "Really",
-      "logo": "https://i.imgur.com/lY5sFgo.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (576p)",
-          "url": "http://94.130.33.171:8089/55/index.m3u8",
-          "quality": "576p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "gb_revelation_tv",
       "name": "Revelation TV",
       "logo": "https://i.imgur.com/j5VwGmL.png",
@@ -3393,6 +3363,21 @@
           "label": "سيرفر 1 (1080p)",
           "url": "https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd",
           "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_s4c_hd",
+      "name": "S4C HD",
+      "logo": "https://i.imgur.com/vrcbnBv.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (HD)",
+          "url": "http://85.237.89.70:9590/uk-s/S4C/index.m3u8",
+          "quality": "HD",
           "userAgent": "",
           "referrer": ""
         }
@@ -3459,29 +3444,14 @@
       ]
     },
     {
-      "id": "gb_sky_arts",
-      "name": "Sky Arts",
-      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png",
+      "id": "gb_sky_history",
+      "name": "Sky History",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1875.png",
       "group": "Ireland",
       "servers": [
         {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/20/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "gb_sky_kids",
-      "name": "Sky Kids",
-      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
           "label": "سيرفر 1 (720p)",
-          "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8",
+          "url": "http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
@@ -3489,17 +3459,176 @@
       ]
     },
     {
-      "id": "gb_sky_mix",
-      "name": "Sky Mix",
-      "logo": "https://i.imgur.com/hHEz5rq.png",
+      "id": "gb_sky_nature",
+      "name": "Sky Nature",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1194.png",
       "group": "United Kingdom",
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/43/index.m3u8",
+          "url": "http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sci_fi",
+      "name": "Sky Sci-Fi",
+      "logo": "https://upload.wikimedia.org/wikipedia/de/thumb/1/1c/Sky_Sci-Fi_Logo_2026.svg/960px-Sky_Sci-Fi_Logo_2026.svg.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://85.237.89.70:9590/uk-s/SYFY/index.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports_cricket",
+      "name": "Sky Sports Cricket",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117/stream/838/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports_f1",
+      "name": "Sky Sports F1",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117/stream/840/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports_football",
+      "name": "Sky Sports Football",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117/stream/837/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports_golf",
+      "name": "Sky Sports Golf",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117:80/stream/839/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports_news",
+      "name": "Sky Sports News",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117/stream/1530/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports_nfl",
+      "name": "Sky Sports NFL",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117/stream/843/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports_racing",
+      "name": "Sky Sports Racing",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117/stream/845/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_sky_sports",
+      "name": "Sky Sports+",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://15.204.22.117/stream/1531/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3607,7 +3736,7 @@
           "referrer": "",
           "status": "ok",
           "failCount": 0,
-          "lastChecked": "2027-01-01"
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3754,10 +3883,82 @@
       "servers": [
         {
           "label": "سيرفر 1 (720p)",
-          "url": "http://94.130.33.171:8089/37/index.m3u8",
+          "url": "http://85.237.89.70:9590/uk-s/TLC/index.m3u8",
           "quality": "720p",
           "userAgent": "",
           "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_tnt_sports_1",
+      "name": "TNT Sports 1",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://57.128.184.116:80/stream/729/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_tnt_sports_2",
+      "name": "TNT Sports 2",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://57.128.184.116/stream/730/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_tnt_sports_3",
+      "name": "TNT Sports 3",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://57.128.184.116/stream/731/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gb_tnt_sports_4",
+      "name": "TNT Sports 4",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1",
+          "url": "http://57.128.184.116/stream/732/index.m3u8",
+          "quality": "Auto",
+          "userAgent": "",
+          "referrer": "",
+          "status": "ok",
+          "failCount": 0,
+          "lastChecked": "2027-01-02"
         }
       ]
     },
@@ -3844,7 +4045,22 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/49/index.m3u8",
+          "url": "https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8",
+          "quality": "1080p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
+      "id": "gb_u_alibi",
+      "name": "U&Alibi",
+      "logo": "https://i.imgur.com/uazjv8g.png",
+      "group": "Ireland",
+      "servers": [
+        {
+          "label": "سيرفر 1 (1080p)",
+          "url": "http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""
@@ -3867,21 +4083,6 @@
       ]
     },
     {
-      "id": "gb_u_drama",
-      "name": "U&Drama",
-      "logo": "https://i.imgur.com/cGBJx59.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/61/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
       "id": "gb_u_eden",
       "name": "U&Eden",
       "logo": "https://i.imgur.com/K1GKUug.png",
@@ -3897,6 +4098,21 @@
       ]
     },
     {
+      "id": "gb_u_gold",
+      "name": "U&Gold",
+      "logo": "https://i.imgur.com/SUwg1sn.png",
+      "group": "United Kingdom",
+      "servers": [
+        {
+          "label": "سيرفر 1 (576p)",
+          "url": "http://85.237.89.70:9590/uk-s/Gold/index.m3u8",
+          "quality": "576p",
+          "userAgent": "",
+          "referrer": ""
+        }
+      ]
+    },
+    {
       "id": "gb_u_w",
       "name": "U&W",
       "logo": "https://i.imgur.com/puBkpGj.png",
@@ -3904,22 +4120,7 @@
       "servers": [
         {
           "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/30/index.m3u8",
-          "quality": "1080p",
-          "userAgent": "",
-          "referrer": ""
-        }
-      ]
-    },
-    {
-      "id": "gb_u_yesterday",
-      "name": "U&Yesterday",
-      "logo": "https://i.imgur.com/r3pqSHl.png",
-      "group": "United Kingdom",
-      "servers": [
-        {
-          "label": "سيرفر 1 (1080p)",
-          "url": "http://94.130.33.171:8089/44/index.m3u8",
+          "url": "http://94.130.33.171:8089/46/index.m3u8",
           "quality": "1080p",
           "userAgent": "",
           "referrer": ""
@@ -3942,14 +4143,14 @@
       ]
     },
     {
-      "id": "gb_viasat_epic_drama_romania_1080i",
-      "name": "Viasat Epic Drama Romania (1080i)",
+      "id": "gb_viasat_epic_drama_romania_576i",
+      "name": "Viasat Epic Drama Romania (576i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
       "group": "Romania",
       "servers": [
         {
           "label": "سيرفر 1",
-          "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035",
+          "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8",
           "quality": "Auto",
           "userAgent": "",
           "referrer": ""
